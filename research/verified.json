@@ -38,7 +38,15 @@
    "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/documents/S-presso-Brochure.pdf",
    "https://www.globalncap.org/s/MarutiSuzukiS-Presso-2022-fact-sheet.pdf",
    "https://www.cardekho.com/maruti/s-presso/variants.htm"
-  ]
+  ],
+  "valueVariant": {
+   "name": "VXi Plus (O)",
+   "fuel": "petrol",
+   "transmission": "MT",
+   "price": 482400,
+   "reason": "Adds 7\" touchscreen with Android Auto/Apple CarPlay and steering audio controls over VXi (O)'s power windows and central locking",
+   "source": "https://www.autocarindia.com/car-news/maruti-suzuki-s-presso-which-variant-to-buy-414487"
+  }
  },
  "maruti-alto-k10": {
   "safety": {
@@ -79,7 +87,15 @@
    "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/documents/AltoK10-KV-Brochure.pdf",
    "https://www.globalncap.org/s/MarutiSuzuki-Alto-factsheet2023.pdf",
    "https://www.cardekho.com/maruti/alto-k10/variants.htm"
-  ]
+  ],
+  "valueVariant": {
+   "name": "VXi (O)",
+   "fuel": "petrol",
+   "transmission": "MT",
+   "price": 452400,
+   "reason": "Adds front power windows, remote central locking and audio over LXi; VXi+ asks ~₹47k more mainly for a touchscreen",
+   "source": "https://www.autocarindia.com/advice/is-the-alto-k10-vxi-plus-worth-the-extra-50000-449535"
+  }
  },
  "maruti-celerio": {
   "safety": {
@@ -121,7 +137,15 @@
    "https://www.globalncap.org/s/MarutiSuzuki-Celerio-factsheet-6airbags-2025.pdf",
    "https://www.globalncap.org/impact-archive/mixed-results-for-maruti-suzuki",
    "https://www.cardekho.com/maruti/celerio/variants.htm"
-  ]
+  ],
+  "valueVariant": {
+   "name": "ZXi",
+   "fuel": "petrol",
+   "transmission": "MT",
+   "price": 573400,
+   "reason": "Adds steering audio controls, keyless entry, tilt steering, rear wiper/washer and defogger over VXi for ~₹55k",
+   "source": "https://www.v3cars.com/maruti-arena-cars/celerio/which-variant-to-buy"
+  }
  },
  "maruti-wagon-r": {
   "safety": {
@@ -169,7 +193,15 @@
    "https://www.globalncap.org/s/Suzuki-Wagon-R-factsheet2023.pdf",
    "https://www.cardekho.com/maruti/wagon-r/variants.htm",
    "https://www.autocarindia.com/cars/maruti-suzuki/wagonr-flex-fuel"
-  ]
+  ],
+  "valueVariant": {
+   "name": "VXi 1.0",
+   "fuel": "petrol",
+   "transmission": "MT",
+   "price": 554400,
+   "reason": "1.0 engine is enough for most and it has nearly all of the 1.2 ZXi's kit bar steering audio controls, for ~₹44k less",
+   "source": "https://www.autocarindia.com/advice/which-wagon-r-variant-offers-the-best-value-for-money-440806"
+  }
  },
  "maruti-eeco": {
   "safety": {
@@ -211,7 +243,15 @@
    "https://www.globalncap.org/s/Maruti-Suzuki-Eeco-NO-Airbags.pdf",
    "https://www.globalncap.org/news/zero-stars-for-all-cars-in-latest-global-ncap-crash-tests",
    "https://www.cardekho.com/maruti/eeco/variants.htm"
-  ]
+  ],
+  "valueVariant": {
+   "name": "5 Seater AC",
+   "fuel": "petrol",
+   "transmission": "MT",
+   "price": 561300,
+   "reason": "6 airbags are standard on every Eeco, and this is the cheapest version with air-conditioning",
+   "source": "https://www.autocarindia.com/car-news/2025-maruti-eeco-gets-six-airbags-as-standard-435054"
+  }
  },
  "maruti-swift": {
   "safety": {
@@ -250,12 +290,12 @@
    }
   ],
   "valueVariant": {
-   "name": "ZXi Plus",
+   "name": "VXi",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 828900,
-   "reason": "Only ZXi+ has the rear parking camera; 6 airbags standard and wireless AA/CarPlay from VXi.",
-   "source": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/brochures/Swift%20Brochure%20-%20Vertical%20-%205th%20Oct.pdf"
+   "price": 667900,
+   "reason": "6 airbags std plus 7\" touchscreen with wireless AA/CarPlay; only the ZXi Plus adds a reverse camera, for ~₹1.6L more",
+   "source": "https://www.youtube.com/watch?v=PaLr2WLSLnQ"
   },
   "sources": [
    "https://www.marutisuzuki.com/swift",
@@ -304,8 +344,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 799900,
-   "reason": "6 airbags standard; Delta gets wireless AA/CarPlay but rear camera starts at Zeta (9-inch SmartPlay Pro+).",
-   "source": "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/newbaleno/download-brochure/The-Stunning-New-Baleno-Brochure.pdf"
+   "reason": "Adds rear camera and 9\" touchscreen over Delta; 6 airbags std and wireless AA/CarPlay; Autocar's recommended trim",
+   "source": "https://www.autocarindia.com/auto-features/2026-maruti-baleno-variants-and-features-explained-441020"
   },
   "sources": [
    "https://www.nexaexperience.com/baleno",
@@ -356,8 +396,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 827700,
-   "reason": "6 airbags standard, wireless AA/CarPlay from VXi, reverse parking camera from ZXi (ZXi+ gets 360 camera).",
-   "source": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/DZire-brochure_.pdf"
+   "reason": "Adds reverse camera, auto AC, auto LED headlamps, push-button start, wireless charger and TPMS over VXi",
+   "source": "https://www.indiacarnews.com/news/maruti-suzuki-dzire-which-variant-to-buy-54680/"
   },
   "sources": [
    "https://www.marutisuzuki.com/dzire",
@@ -408,12 +448,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Zeta Turbo",
-   "fuel": "mild-hybrid",
+   "name": "Delta Plus",
+   "fuel": "petrol",
    "transmission": "MT",
-   "price": 975900,
-   "reason": "6 airbags standard; wireless AA/CarPlay from Delta, but rear view camera only on Zeta and Alpha (turbo-only trims).",
-   "source": "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/fronx/documents/NEXA-Fronx-Brochure.pdf"
+   "price": 814500,
+   "reason": "Most-bought trim: adds auto LED headlamps and alloys to Delta's touchscreen with wireless AA/CarPlay; 6 airbags std",
+   "source": "https://www.v3cars.com/maruti-nexa-cars/fronx/which-variant-to-buy"
   },
   "sources": [
    "https://www.nexaexperience.com/fronx",
@@ -466,8 +506,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 864900,
-   "reason": "Cheapest with 6 airbags (std), 7in touchscreen with wireless AA/CarPlay (VXi+) and reverse camera (VXi Turbo; non-turbo needs ZXi).",
-   "source": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/brochures/new_brezza_brochure.pdf"
+   "reason": "Turbo engine, reverse camera and 7\" touchscreen with wireless AA/CarPlay at under ₹9L; ZXi Turbo adds sunroof for ~₹1.3L",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-2026-maruti-suzuki-brezza-should-you-buy-440839"
   },
   "sources": [
    "https://www.bncap.in/vehicle/maruti-brezza/",
@@ -517,8 +557,8 @@
    "fuel": "mild-hybrid",
    "transmission": "MT",
    "price": 1101500,
-   "reason": "Cheapest with 6 airbags (std), 7in SmartPlay Studio touchscreen with AA/CarPlay and rear parking camera (both ZXi+).",
-   "source": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/ertiga/document/Arena-Ertiga-Brochure.pdf"
+   "reason": "Well-equipped with 6 airbags std and alloys; ZXi Plus costs ~₹68k more mainly for cruise control, reverse camera and auto headlamps",
+   "source": "https://www.autocarindia.com/advice/should-i-buy-ertiga-zxi-mt-or-zxi-plus-mt-and-how-to-negotiate-with-dealers-5485"
   },
   "sources": [
    "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/ertiga/document/Arena-Ertiga-Brochure.pdf",
@@ -568,12 +608,12 @@
    }
   ],
   "valueVariant": {
-   "name": "VXi",
+   "name": "ZXi",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1184900,
-   "reason": "6 airbags std, 7in SmartPlay Pro with wireless AA/CarPlay (all), reverse camera from VXi.",
-   "source": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure-Mobile.pdf"
+   "price": 1361900,
+   "reason": "Adds 17\" alloys, LED fogs, auto headlamps, powered gesture tailgate and 10.25\" driver display over VXi's camera and cruise",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-maruti-victoris-should-you-consider-buying-437003"
   },
   "sources": [
    "https://www.bncap.in/vehicle/maruti-suzuki-victoris/",
@@ -624,8 +664,8 @@
    "fuel": "mild-hybrid",
    "transmission": "MT",
    "price": 1214700,
-   "reason": "6 airbags std; Delta adds 7in SmartPlay Pro touchscreen and reverse camera (Sigma has neither).",
-   "source": "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/documents/NEXA-Grand-Vitara-brochure.pdf"
+   "reason": "6 airbags standard; Delta adds 7in SmartPlay Pro touchscreen with Android Auto/CarPlay and reverse camera over base Sigma for ~₹1.4 lakh",
+   "source": "https://www.marutisuzuki.com/corporate/media/press-releases/2025/april/maruti-suzuki-grand-vitara-updated-with-6-airbags-as-standard-amp-new-premium-features"
   },
   "sources": [
    "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/documents/NEXA-Grand-Vitara-brochure.pdf",
@@ -673,8 +713,8 @@
    "fuel": "mild-hybrid",
    "transmission": "MT",
    "price": 1162300,
-   "reason": "Base Zeta already has 6 airbags, 7in SmartPlay Studio with AA/CarPlay and rear camera.",
-   "source": "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/xl6/Documents/NEXA-Xl6-Brochure.pdf"
+   "reason": "Base Zeta already gets 6 airbags, 7in SmartPlay Studio touchscreen with Android Auto/CarPlay and rear camera, for ~₹96k less than Alpha",
+   "source": "https://www.v3cars.com/maruti-nexa-cars/xl6/which-variant-to-buy"
   },
   "sources": [
    "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/xl6/Documents/NEXA-Xl6-Brochure.pdf",
@@ -715,12 +755,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Zeta",
+   "name": "Alpha",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1259000,
-   "reason": "Base Zeta already has 6 airbags, 7in SmartPlay Pro with wireless AA/CarPlay and rear view camera.",
-   "source": "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/jimny/documents/NEXA-Jimny-Brochure.pdf"
+   "price": 1345700,
+   "reason": "Over Zeta adds 9in touchscreen, auto climate control, auto LED headlamps, cruise control, push-button start and alloys for ~₹87k",
+   "source": "https://www.v3cars.com/maruti-nexa-cars/jimny/which-variant-to-buy"
   },
   "sources": [
    "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/jimny/documents/NEXA-Jimny-Brochure.pdf",
@@ -765,8 +805,8 @@
    "fuel": "ev",
    "transmission": "single-speed",
    "price": 1794000,
-   "reason": "7 airbags std and wireless AA/CarPlay on all; reverse camera starts at Zeta (Delta has sensors only).",
-   "source": "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/evitara/documents/e%20VITARA%20Web%20Brochure%20Sep%2726.pdf"
+   "reason": "Gets the bigger 61kWh battery and 174hp motor plus rear camera and wireless charger over Delta; 7 airbags standard",
+   "source": "https://www.autocarindia.com/auto-features/variants-and-features-of-maruti-e-vitara-explained-440239"
   },
   "sources": [
    "https://www.bncap.in/vehicle/maruti-suzuki-e-vitara/",
@@ -809,8 +849,8 @@
    "fuel": "strong-hybrid",
    "transmission": "e-CVT",
    "price": 2502400,
-   "reason": "Base Zeta+ already has 6 airbags, 8in touchscreen with AA/CarPlay and rear view camera.",
-   "source": "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/invicto/documents/NEXA-Invicto-Brochure.pdf"
+   "reason": "Same strong hybrid as Alpha+ for ~₹3.7 lakh less; 6 airbags, ESC, 8in touchscreen with Android Auto/CarPlay, rear camera, cruise",
+   "source": "https://www.v3cars.com/maruti-nexa-cars/invicto/which-variant-to-buy"
   },
   "sources": [
    "https://www.bncap.in/vehicle/maruti-suzuki-invicto/",
@@ -849,12 +889,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Excite",
+   "name": "Excite FC",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 899800,
-   "reason": "Max 2 airbags on all trims; Excite is cheapest with 10.25in touchscreen + wireless AA/CarPlay + reverse camera (Executive lacks both).",
-   "source": "https://s7ap1.scene7.com/is/content/mgmotor/mgmotor/documents/MG%20Comet%20EV%20-%20Brochure.pdf"
+   "price": 927000,
+   "reason": "Twin 10.25in screens, wireless Android Auto/CarPlay and rear camera, plus faster 7.4kW AC charging over Excite for ~₹27k",
+   "source": "https://www.autocarindia.com/cars/mg/comet/variants"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india",
@@ -894,9 +934,9 @@
    "name": "Select",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1240100,
-   "reason": "Sprint/Shine have only 2 airbags and no wireless AA/CP; Select MT is cheapest with 6 airbags, wireless AA/CarPlay touchscreen and reverse camera.",
-   "source": "https://s7ap1.scene7.com/is/content/mgmotor/brand/mgmotor/homepage/tools/brochures/MG%20Astor%20-%20Brochure.pdf"
+   "price": 1240000,
+   "reason": "Cheapest Astor with 6 airbags (Sprint/Shine get 2), plus wireless Android Auto/CarPlay touchscreen and reverse camera",
+   "source": "https://www.v3cars.com/mg-cars/astor/which-variant-to-buy"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/mgastor",
@@ -936,9 +976,9 @@
    "name": "Select Pro",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1494800,
-   "reason": "6 airbags standard; Select Pro is the first trim with 14in touchscreen + wireless AA/CarPlay and reverse camera (Style has neither).",
-   "source": "https://www.mgmotor.co.in/vehicles/mghector"
+   "price": 1495000,
+   "reason": "Adds 14in touchscreen with wireless Android Auto/CarPlay, rear camera, panoramic sunroof, LED headlamps and cruise over Style; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/2026-mg-hector-variants-and-features-explained-439969"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/mghector",
@@ -984,9 +1024,9 @@
    "name": "Exclusive 38",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1614800,
-   "reason": "6 airbags standard; Excite has touchscreen + wireless AA/CP but no camera (rear sensors only); Exclusive is the cheapest with a (360) camera.",
-   "source": "https://s7ap1.scene7.com/is/content/mgmotor/mgmotor/documents/MG%20Windsor%20EV%20-%20Brochure.pdf"
+   "price": 1615000,
+   "reason": "Over Excite adds a 15.6in touchscreen and 360 camera; wireless Android Auto/CarPlay and 6 airbags on all trims",
+   "source": "https://www.autocarindia.com/auto-features/mg-windsor-features-and-variants-explained-432824"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
@@ -1028,9 +1068,9 @@
    "name": "Sharp Pro 7S",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1799800,
-   "reason": "Entry 7-seater already has 6 airbags, 14in wireless AA/CarPlay screen and reverse camera.",
-   "source": "https://www.mgmotor.co.in/vehicles/mghector"
+   "price": 1749000,
+   "reason": "Cheapest 7-seat Hector Plus, yet gets 6 airbags, 14in wireless Android Auto/CarPlay touchscreen, rear camera and ventilated seats",
+   "source": "https://www.autocarindia.com/auto-features/2026-mg-hector-variants-and-features-explained-439969"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/mghector",
@@ -1070,8 +1110,8 @@
    "fuel": "ev",
    "transmission": "AT",
    "price": 1799000,
-   "reason": "Base Executive already has 6 airbags, 10.1in touchscreen with wired AA/CarPlay and reverse camera.",
-   "source": "https://s7ap1.scene7.com/is/content/mgmotor/mgmotor/documents/MG%20ZSEV%20-%20Brochure.pdf"
+   "reason": "Base trim already has 6 airbags, 10.1in touchscreen with Android Auto/CarPlay and rear camera; Excite Pro mainly adds a panoramic roof",
+   "source": "https://www.autocarindia.com/cars/mg/zs-ev/executive"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india",
@@ -1109,12 +1149,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Excite 7S",
+   "name": "Exclusive 7S",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1949800,
-   "reason": "Base Excite already has 6 airbags, 12.8in touchscreen with wireless AA/CarPlay and reverse camera.",
-   "source": "https://s7ap1.scene7.com/is/content/mgmotor/mgmotor/documents/MG%20Hector%20Tomahawk%20EV%20-%20Brochure.pdf"
+   "price": 2200000,
+   "reason": "Same 69.2kWh battery; over Excite adds 360 camera, panoramic sunroof, ventilated front seats, powered tailgate and auto wipers/lights",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-mg-hector-tomahawk-ev-should-you-buy-440968"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/hector-tomahawk/ev",
@@ -1152,9 +1192,9 @@
    "name": "Exclusive 7S",
    "fuel": "strong-hybrid",
    "transmission": "AT",
-   "price": 2569800,
-   "reason": "Lower of two trims; maker states 6 airbags + 360 camera on PHEV; touchscreen with AA/CarPlay assumed as on EV Exclusive (not confirmed for PHEV).",
-   "source": "https://www.cars24.com/news/auto/mg-hector-tomahawk-phev-full-price-list/"
+   "price": 2570000,
+   "reason": "Entry trim already has 6 airbags, 12.8in touchscreen with wireless Android Auto/CarPlay and 360 camera; Essence adds ADAS for ₹2.1 lakh",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-mg-hector-tomahawk-phev-should-you-buy-440970"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/hector-tomahawk/phev",
@@ -1192,12 +1232,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Savvy 4x2 7S",
+   "name": "Savvy 4x2 6S/7S",
    "fuel": "diesel",
    "transmission": "AT",
-   "price": 4349000,
-   "reason": "Single Savvy trim: 6 airbags, 12.3in touchscreen with wireless AA/CarPlay, reverse + 360 camera on all; 4x2 is the cheapest.",
-   "source": "https://s7ap1.scene7.com/is/content/mgmotor/mgmotor/documents/MG%20Majestor%20-%20Brochure.pdf"
+   "price": 4249000,
+   "reason": "Same 2.0 twin-turbo diesel and Savvy kit (6 airbags, 12.3in touchscreen, 360 camera) as the 4x4 for ₹2.5 lakh less",
+   "source": "https://www.youtube.com/watch?v=YFKp9oIuF1E"
   },
   "sources": [
    "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india",
@@ -1237,9 +1277,9 @@
    "name": "Presidential Limo",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 7994800,
-   "reason": "Only variant: 7 airbags, 31.24cm touchscreen, 360 camera; AA/CarPlay per CarDekho (not stated in maker brochure).",
-   "source": "https://mgmotor.scene7.com/is/content/mgmotor/mgselect/en/global/documents/mg-m9-brochure.pdf"
+   "price": 7995000,
+   "reason": "Only variant: 7 airbags, 31.24cm touchscreen and 360 camera, with the powered lounge-style middle-row seats",
+   "source": "https://www.youtube.com/watch?v=QZnAZMev8JY"
   },
   "sources": [
    "https://www.mgselect.co.in/m9",
@@ -1279,9 +1319,9 @@
    "name": "GT",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 8249800,
-   "reason": "Only variant: max 4 airbags, 7in touchscreen with wired AA/CarPlay, 360 camera.",
-   "source": "https://mgmotor.scene7.com/is/content/mgmotor/mgselect/en/global/documents/mg-cyberster-brochure.pdf"
+   "price": 8250000,
+   "reason": "Only variant: dual-motor electric roadster with electric scissor doors, 4 airbags and 360 camera",
+   "source": "https://www.youtube.com/watch?v=eMuS1S1nbnc"
   },
   "sources": [
    "https://www.mgselect.co.in/cyberster",
@@ -1328,8 +1368,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 786000,
-   "reason": "Cheapest with 6 airbags + wireless AA/CarPlay touchscreen + camera; Feel(O) has 6 airbags and touchscreen but no rear camera, Live(O) has camera but 2 airbags. Shine's 360 camera is a mandatory dealer accessory at extra cost.",
-   "source": "https://www.citroen.in/models/c3.html"
+   "reason": "6 airbags, 10.25in touchscreen with wireless AA/CarPlay, ESC, climate control and wireless charging for under ₹8 lakh",
+   "source": "https://www.autocarindia.com/cars/citroen/c3/variants"
   },
   "sources": [
    "https://www.citroen.in/models/c3.html",
@@ -1375,12 +1415,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Max",
+   "name": "Plus Turbo",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1134000,
-   "reason": "All variants have 6 airbags; Plus adds wireless AA/CarPlay but only reverse sensors; Max (NA) is cheapest with a camera (360, mandatory dealer accessory at extra cost).",
-   "source": "https://www.citroen.in/models/basalt.html"
+   "price": 1157000,
+   "reason": "110hp turbo engine with 10.2in touchscreen, wireless AA/CarPlay and 6 airbags; the balanced mid trim",
+   "source": "https://www.autocarindia.com/auto-features/which-citroen-basalt-x-variant-should-you-consider-buying-437106"
   },
   "sources": [
    "https://www.citroen.in/models/basalt.html",
@@ -1426,12 +1466,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Max",
+   "name": "X Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1162000,
-   "reason": "6 airbags standard; Plus has wireless AA/CarPlay but no camera; Max (NA, 5-seat) is cheapest with camera (360, mandatory dealer accessory at extra cost).",
-   "source": "https://www.citroen.in/models/aircross.html"
+   "price": 999000,
+   "reason": "6 airbags, 10.2in touchscreen and wireless AA/CarPlay for under ₹10 lakh; rear camera only on Max",
+   "source": "https://www.autocarindia.com/auto-features/which-citroen-aircross-x-variant-should-you-consider-buying-437572"
   },
   "sources": [
    "https://www.citroen.in/models/aircross.html",
@@ -1473,7 +1513,7 @@
    "fuel": "ev",
    "transmission": "AT",
    "price": 1336000,
-   "reason": "Only variant with 6 airbags; also has 26 cm touchscreen with wireless AA/CarPlay and rear camera.",
+   "reason": "Safety pick: only variant with 6 airbags; touchscreen with wireless AA/CarPlay and rear camera",
    "source": "https://www.citroen.in/content/dam/citroen/india/brochure-pdf/september-2026-brochure/EC3X_BROCHURE_Vertical_190826.pdf"
   },
   "sources": [
@@ -1520,8 +1560,8 @@
    "fuel": "diesel",
    "transmission": "AT",
    "price": 3732000,
-   "reason": "Single variant; 6 airbags, AA/CarPlay touchscreen, reversing camera standard.",
-   "source": "https://www.citroen.in/content/dam/citroen/india/brochure-pdf/c5.pdf"
+   "reason": "Only variant: 2.0 diesel automatic with 6 airbags, touchscreen with AA/CarPlay and reversing camera",
+   "source": "https://www.autocarindia.com/cars/citroen/c5-aircross/shine-diesel"
   },
   "sources": [
    "https://www.citroen.in/models/c5-aircross.html",
@@ -1564,8 +1604,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1079000,
-   "reason": "Cheapest trim with 10-inch touchscreen (wireless AA/CP) plus rear parking camera; 6 airbags standard. Signature has a 7-inch wired AA/CP screen but no camera.",
-   "source": "https://www.autocarindia.com/auto-features-amp/skoda-kylaq-variants-price-and-features-and-colours-explained-interior-exterior-433459"
+   "reason": "Adds 10\" touchscreen with wireless AA/CarPlay, rear camera and digital cluster over Signature; sunroof and 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/skoda-kylaq-variants-price-and-features-and-colours-explained-interior-exterior-433459"
   },
   "sources": [
    "https://www.skoda-auto.co.in/models/kylaq/kylaq",
@@ -1617,8 +1657,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1394000,
-   "reason": "Classic/Classic+ have a 7-inch wired AA/CP screen but only rear parking sensors; Signature is the first trim with a rear camera (and 10.1-inch wireless AA/CP screen). 6 airbags standard.",
-   "source": "https://www.timesdrive.in/news/skoda-slavia-facelift-variants-explained-which-trim-gets-what-article-156283393"
+   "reason": "Adds 10.1\" touchscreen with wireless AA/CarPlay, rear camera and 8\" digital cluster over Classic Plus; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-2026-skoda-slavia-should-you-buy-441140"
   },
   "sources": [
    "https://www.skoda-auto.co.in/models/slavia/slavia",
@@ -1671,8 +1711,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1469000,
-   "reason": "Classic+ has rear parking sensors only; Signature adds a rear camera with a 10.1-inch wireless AA/CP touchscreen. 6 airbags standard.",
-   "source": "https://www.autocarindia.com/auto-features-amp/which-variant-of-the-new-skoda-kushaq-should-you-buy-440354"
+   "reason": "Adds 10.1\" touchscreen with wireless AA/CarPlay, rear camera and 8\" digital cluster over Classic Plus; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-new-skoda-kushaq-should-you-buy-440354"
   },
   "sources": [
    "https://www.skoda-auto.co.in/models/kushaq/kushaq",
@@ -1719,8 +1759,8 @@
    "fuel": "petrol",
    "transmission": "DCT",
    "price": 3699000,
-   "reason": "Base trim already has 9 airbags, 10.4-inch touchscreen with AA/CP and a rear parking camera (no ADAS / 360 camera).",
-   "source": "https://www.autocarpro.in/news/skoda-kodiaq-lounge-launched-at-rs-3999-lakh-128840"
+   "reason": "Same 2.0 TSI 4x4 for ₹10 lakh less than L&K: 9 airbags, wireless AA/CarPlay, panoramic sunroof, heated seats (5 seats)",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-skoda-kodiaq-should-you-buy-440523"
   },
   "sources": [
    "https://www.skoda-auto.co.in/models/kodiaq/kodiaq",
@@ -1766,7 +1806,7 @@
    "fuel": "petrol",
    "transmission": "DCT",
    "price": 5669000,
-   "reason": "Single fully-loaded variant: 10 airbags, 13-inch touchscreen with wireless AA/CP, 360 camera.",
+   "reason": "Only variant, fully loaded: 10 airbags, 13\" touchscreen with wireless AA/CarPlay and 360 camera",
    "source": "https://www.autocarindia.com/car-news-amp/skoda-octavia-rs-second-batch-launched-at-rs-5669-lakh-440658"
   },
   "sources": [
@@ -1814,12 +1854,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Dynamic",
+   "name": "Premium",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 2499000,
-   "reason": "Base variant already has 6 airbags, 12.8in touchscreen with Apple CarPlay/Android Auto, and 360-degree camera.",
-   "source": "https://www.bydautoindia.com/bydatto3"
+   "price": 3035000,
+   "reason": "Bigger 60.48kWh battery (521km claimed vs 468km), 18in alloys, powered tailgate and 8 speakers over Dynamic; skips Superior's extras",
+   "source": "https://www.autocarindia.com/cars/byd/atto-3/variants"
   },
   "sources": [
    "https://www.bydautoindia.com/bydatto3",
@@ -1867,8 +1907,8 @@
    "fuel": "ev",
    "transmission": "AT",
    "price": 2790000,
-   "reason": "Cheapest variant on the maker page; 6 airbags, 12.8in touchscreen with CarPlay/Android Auto and 360-degree camera are standard.",
-   "source": "https://www.bydautoindia.com/bydemax7"
+   "reason": "Gets the bigger 71.8kWh battery, 12.8in rotating touchscreen, panoramic sunroof and ventilated front seats, ~₹1.4 lakh under Superior",
+   "source": "https://www.autocarindia.com/car-news/byd-emax-7-base-trim-now-called-comfort-prices-start-at-rs-2790-lakh-440111"
   },
   "sources": [
    "https://www.bydautoindia.com/bydemax7",
@@ -1918,12 +1958,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Dynamic Range",
+   "name": "Premium Range",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 4150000,
-   "reason": "Base variant has 9 airbags, 15.6in touchscreen with wireless CarPlay/Android Auto, 360-degree camera and full ADAS.",
-   "source": "https://www.bydautoindia.com/bydseal"
+   "price": 4620000,
+   "reason": "82.56kWh battery with the longest claimed range (650km vs 510km) and 0-100 in 5.9s; ~₹7.5 lakh under the AWD Performance",
+   "source": "https://www.autocarindia.com/auto-features/byd-seal-ev-price-variants-explained-430862"
   },
   "sources": [
    "https://www.bydautoindia.com/bydseal",
@@ -1975,8 +2015,8 @@
    "fuel": "ev",
    "transmission": "AT",
    "price": 4190000,
-   "reason": "Base variant has all airbags, 15.6in touchscreen with wireless CarPlay/Android Auto and 360-degree camera.",
-   "source": "https://www.bydautoindia.com/bydsealion7"
+   "reason": "~₹8 lakh under Premium yet keeps 11 airbags, Level 2 ADAS, 360 camera, wireless AA/CarPlay and glass roof; 520km claimed range",
+   "source": "https://www.autocarindia.com/car-news/entry-level-byd-sealion-7-dynamic-trim-launched-at-rs-41-90-lakh-440544"
   },
   "sources": [
    "https://www.bydautoindia.com/bydsealion7",
@@ -2021,8 +2061,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 514900,
-   "reason": "Only trim with 6 airbags and rear camera; 8in touchscreen with CarPlay/Android Auto is standard.",
-   "source": "https://cdn.group.renault.com/ren/in/kwid-my26/docs/Kwid_Brochure_Revised_03072026.pdf.asset.pdf/2fccc87f5b.pdf"
+   "reason": "Cheapest Kwid with 6 airbags (Evolution has 2) and a rear camera; 8in touchscreen with Android Auto/CarPlay is standard",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-2026-renault-kwid-should-you-buy-440747"
   },
   "sources": [
    "https://cdn.group.renault.com/ren/in/kwid-my26/docs/Kwid_Brochure_Revised_03072026.pdf.asset.pdf/2fccc87f5b.pdf",
@@ -2074,8 +2114,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 673605,
-   "reason": "6 airbags standard; Evolution adds 8in touchscreen with CarPlay/Android Auto and rear-view camera.",
-   "source": "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/triber-turbo-product-brochure.pdf.asset.pdf/c06d54e6d0.pdf"
+   "reason": "Cheapest Triber with 8\" touchscreen (AA/CarPlay), rear camera and steering controls; 6 airbags and ESC are standard",
+   "source": "https://www.autocarindia.com/auto-features/2025-renault-triber-facelift-variants-and-features-explained-436317"
   },
   "sources": [
    "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/triber-turbo-product-brochure.pdf.asset.pdf/c06d54e6d0.pdf",
@@ -2125,12 +2165,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Evolution",
+   "name": "Evolution Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 659000,
-   "reason": "6 airbags standard; Evolution adds 8in touchscreen with CarPlay/Android Auto and rear-view camera.",
-   "source": "https://cdn.group.renault.com/ren/in/kiger-my26/kiger-my26-product-brochure.pdf.asset.pdf/6d8341dec0.pdf"
+   "price": 703000,
+   "reason": "Adds wireless AA/CarPlay, auto climate control and push-button start to Evolution's 8\" screen and rear camera for ~₹44k; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/2025-renault-kiger-variant-wise-features-and-powertrain-options-explained-436836"
   },
   "sources": [
    "https://cdn.group.renault.com/ren/in/kiger-my26/kiger-my26-product-brochure.pdf.asset.pdf/6d8341dec0.pdf",
@@ -2185,8 +2225,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1169000,
-   "reason": "6 airbags standard; Evolution adds 10.1in openR link touchscreen with smartphone replication and rear-view camera.",
-   "source": "https://cdn.group.renault.com/ren/in/duster-adventure/brochures/duster-product-brochure-adv.pdf.asset.pdf/10f1f3b6bf.pdf"
+   "reason": "Adds 10.1\" touchscreen with wireless AA/CarPlay, rear camera, cruise control and 17\" alloys over base; 6 airbags std",
+   "source": "https://www.drivespark.com/four-wheelers/2026/renault-duster-2026-variants-ranked-best-model-to-buy-india-083081.html"
   },
   "sources": [
    "https://www.autocarindia.com/car-news-amp/renault-duster-scores-5-star-safety-rating-in-bncap-crash-tests-439512",
@@ -2226,7 +2266,15 @@
    "https://www.cardekho.com/tesla/model-y/specs",
    "https://www.cardekho.com/tesla/model-y/price-in-new-delhi",
    "https://www.rushlane.com/amp/tesla-model-y-entry-price-reduced-by-rs-9-lakhs-in-india-12547837.html"
-  ]
+  ],
+  "valueVariant": {
+   "name": "Premium RWD 5S",
+   "fuel": "ev",
+   "transmission": "AT",
+   "price": 5089000,
+   "reason": "₹11 lakh cheaper than Model Y L yet keeps 9 airbags, ADAS, 16\" screen, ventilated seats and ~500km WLTP range",
+   "source": "https://www.autocarindia.com/auto-features/which-tesla-model-y-variant-should-you-buy-440550"
+  }
  },
  "tata-tiago": {
   "safety": {
@@ -2269,9 +2317,9 @@
    "name": "Pure Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 609990,
-   "reason": "Cheapest with 6 airbags (std) + 8-inch touchscreen with wireless AA/CarPlay + reverse camera (also first trim with ESP)",
-   "source": "https://www.carwale.com/tata-cars/tiago/"
+   "price": 610000,
+   "reason": "Adds 8\" touchscreen with wireless AA/CarPlay, rear camera, ESP, cruise control and TPMS over Pure for ~₹53k; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-2026-tata-tiago-should-you-buy-440594"
   },
   "sources": [
    "https://www.globalncap.org/news/tata-achieves-another-high-rating-result-with-four-stars-for-the-tigortiago",
@@ -2320,9 +2368,9 @@
    "name": "Pure Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 674990,
-   "reason": "First trim with 8-inch touchscreen, wireless AA/CarPlay and reverse camera; 6 airbags std",
-   "source": "https://www.autocarindia.com/auto-features/which-tata-aeris-variant-should-you-buy-441116 ; https://www.carwale.com/tata-cars/aeris/"
+   "price": 675000,
+   "reason": "Adds 8\" touchscreen with wireless AA/CarPlay, rear camera, rear AC vents and cruise control over Pure; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/which-tata-aeris-variant-should-you-buy-441116"
   },
   "sources": [
    "https://www.autocarindia.com/auto-features/which-tata-aeris-variant-should-you-buy-441116",
@@ -2375,9 +2423,9 @@
    "name": "Pure Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 716990,
-   "reason": "First trim with 8-inch touchscreen, wireless AA/CarPlay, reverse camera; 6 airbags std",
-   "source": "https://www.carwale.com/tata-cars/punch/"
+   "price": 717000,
+   "reason": "Adds 8\" touchscreen with wireless AA/CarPlay, rear camera and cruise control over Pure for ~₹52k; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-2026-tata-punch-should-you-buy-440088"
   },
   "sources": [
    "https://www.cardekho.com/india-car-news/new-2026-tata-punch-facelift-secures-5star-rating-from-bharat-ncap-full-crash-test-report-decode-here-35564.htm",
@@ -2431,9 +2479,9 @@
    "name": "Pure",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 714990,
-   "reason": "First trim with 7-inch touchscreen with AA/CarPlay and reverse camera; 6 airbags + ESP std",
-   "source": "https://www.carwale.com/tata-cars/altroz/"
+   "price": 715000,
+   "reason": "Adds 7\" touchscreen with AA/CarPlay, rear camera, auto climate control, cruise control and auto LED headlamps over Smart; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/2025-tata-altroz-variant-wise-features-and-powertrains-explained-435460"
   },
   "sources": [
    "https://www.rushlane.com/tata-altroz-scores-5-star-safety-rating-in-bharat-ncap-crash-tests-12530479.html",
@@ -2477,12 +2525,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pure Plus 19.2",
+   "name": "Pure Plus 19",
    "fuel": "ev",
    "transmission": "AT",
    "price": 864000,
-   "reason": "First trim with 8-inch touchscreen, wireless AA/CarPlay, reverse camera; 6 airbags std (launch price was 8.49 lakh)",
-   "source": "https://www.carwale.com/tata-cars/tiago-ev/ ; https://www.autocarindia.com/auto-features/which-tata-tiago-ev-variant-should-you-buy-440592"
+   "reason": "Adds 8\" touchscreen with wireless AA/CarPlay, rear camera, steering controls and 65W USB-C over Smart; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/which-tata-tiago-ev-variant-should-you-buy-440592"
   },
   "sources": [
    "https://www.cardekho.com/india-car-news/new-tata-tiago-ev-facelift-launched-at-rs-699-lakh-heres-a-detailed-look-at-whats-new-36067.htm",
@@ -2532,12 +2580,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pure Plus",
+   "name": "Creative",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 906990,
-   "reason": "First trim with touchscreen + wireless AA/CarPlay + reverse camera (Smart Plus has wired AA/CP but no camera); 6 airbags + ESP std",
-   "source": "https://www.carwale.com/tata-cars/nexon/"
+   "price": 1017000,
+   "reason": "Adds 360 camera, auto climate control, cruise, push-button start and 16\" alloys to Pure Plus's 10.25\" wireless AA/CarPlay screen",
+   "source": "https://www.autocarindia.com/auto-features/2025-tata-nexon-price-variants-features-explained-429326"
   },
   "sources": [
    "https://www.cardekho.com/india-car-news/tata-nexon-crash-test-results-compared-bharat-ncap-vs-global-ncap-33360.htm",
@@ -2584,12 +2632,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Smart Plus 30",
+   "name": "Smart Plus 40",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1039000,
-   "reason": "First trim with 8-inch touchscreen (wired AA/CarPlay) and reverse camera; 6 airbags + ESP std",
-   "source": "https://www.carwale.com/tata-cars/punch-ev/"
+   "price": 1119000,
+   "reason": "Bigger 40kWh battery plus rear camera, hill-hold and auto-hold EPB (30kWh Smart+ has no camera); 8\" touchscreen, 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/variants-and-features-of-2026-tata-punch-ev-explained-440260"
   },
   "sources": [
    "https://www.cardekho.com/india-car-news/5stars-for-tata-punch-ev-facelift-at-bharat-ncap-find-out-how-the-esuv-performed-here-36403.htm",
@@ -2639,12 +2687,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pure X 1.2 Turbo Petrol",
+   "name": "Creative X Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1099000,
-   "reason": "Lowest trim with 6 airbags (std), 10.25in touchscreen with wireless AA/CP and HD reverse camera; Smart X has no touchscreen and only rear sensors",
-   "source": "https://www.autocarindia.com/car-news/tata-curvv-series-x-launched-at-rs-99-lakh-440646 ; https://www.carwale.com/tata-cars/curvv/colours/ (variant price list, fetched 2026-11-01) (lists Rs 11.00 lakh)"
+   "price": 1291000,
+   "reason": "Adds panoramic sunroof and 360 camera to the 10.25\" touchscreen with wireless AA/CarPlay; 6 airbags std",
+   "source": "https://www.autocarindia.com/cars/tata/curvv/variants"
   },
   "sources": [
    "https://www.bncap.in/vehicle/tata-curvv/",
@@ -2696,12 +2744,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pure 1.5 Petrol",
+   "name": "Pure",
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1314000,
-   "reason": "Smart+ lacks touchscreen and rear camera; Pure adds 10.25in touchscreen with wireless AA/CP and rear camera; 6 airbags std",
-   "source": "https://www.autocarindia.com/cars/tata/sierra/variants ; https://www.carwale.com/tata-cars/sierra/colours/ (variant price list, fetched 2026-11-01)"
+   "reason": "Cheapest Sierra with 10.25\" touchscreen, wireless AA/CarPlay, 8 speakers and rear camera (Smart+ has no screen); 6 airbags std",
+   "source": "https://www.autocarindia.com/cars/tata/sierra/variants"
   },
   "sources": [
    "https://www.bncap.in/vehicle/tata-sierra/",
@@ -2746,12 +2794,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Creative Plus MR (30 kWh)",
+   "name": "Fearless MR",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1249000,
-   "reason": "Base trim already has 6 airbags, ESP, 7-inch touchscreen with wired AA/CarPlay and reverse camera",
-   "source": "https://www.carwale.com/tata-cars/nexon-ev/"
+   "price": 1329000,
+   "reason": "Adds 10.25\" touchscreen and driver display with wireless AA/CarPlay, HD rear camera and LED projectors over Creative+ MR for ₹80k",
+   "source": "https://www.autocarindia.com/cars/tata/nexon-ev/variants"
   },
   "sources": [
    "https://www.businesstoday.in/technology/news/story/tata-nexonev-becomes-first-5-star-rated-ev-on-bharat-ncap-crash-test-433166-2024-06-13",
@@ -2796,12 +2844,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pure X 1.5 Turbo-GDi Petrol",
+   "name": "Pure X",
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1640000,
-   "reason": "Smart lacks touchscreen/camera; Pure X adds touchscreen with AA/CP, 360 camera and panoramic sunroof; 6 airbags std",
-   "source": "https://www.autocarindia.com/cars/tata/harrier/variants ; https://www.carwale.com/tata-cars/harrier/colours/ (variant price list, fetched 2026-11-01)"
+   "reason": "Adds panoramic sunroof, 360 camera, touchscreen with AA/CarPlay and powered folding mirrors over Smart; 6 airbags std",
+   "source": "https://www.autocarindia.com/cars/tata/harrier/variants"
   },
   "sources": [
    "https://www.bncap.in/vehicle/tata-safari-harrier/",
@@ -2847,12 +2895,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pure X 1.5 Turbo-GDi Petrol 7-seater",
+   "name": "Adventure X Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1685000,
-   "reason": "Smart lacks touchscreen/camera; Pure X adds 10.25in touchscreen with wireless AA/CP, 360 camera, panoramic sunroof; 6 airbags std",
-   "source": "https://www.autocarindia.com/cars/tata/safari/variants ; https://www.carwale.com/tata-cars/safari/colours/ (variant price list, fetched 2026-11-01)"
+   "price": 1815000,
+   "reason": "Pure X kit (360 camera, panoramic sunroof, wireless AA/CarPlay) plus Level 2 ADAS, auto-hold EPB and 18\" alloys; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/2025-tata-safari-variants-and-features-explained-429519"
   },
   "sources": [
    "https://www.bncap.in/vehicle/tata-safari-harrier/",
@@ -2897,8 +2945,8 @@
    "fuel": "ev",
    "transmission": "AT",
    "price": 1719000,
-   "reason": "Base and only lower trim; 6 airbags, 10.25in touchscreen with wireless AA/CP, 360 camera",
-   "source": "https://www.autocarindia.com/cars/tata/curvv-ev/variants ; https://www.cardekho.com/tata/curvv-ev/specs (Rs 17.19-19.69 lakh)"
+   "reason": "₹2.2 lakh below Empowered X with the same 55kWh battery; skips only ADAS, ventilated seats and JBL audio",
+   "source": "https://www.autocarindia.com/auto-features/tata-curvv-ev-price-variants-features-explained-432472"
   },
   "sources": [
    "https://www.bncap.in/vehicle/tata-curvv-ev/",
@@ -2948,12 +2996,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pure 63 RWD",
+   "name": "Pure S 63 RWD",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1879000,
-   "reason": "Base trim: 6 airbags, touchscreen with wireless AA/CP and rear parking camera per ZigWheels (CarDekho says AA/CP only from Pure S at Rs 19.99 lakh - conflict)",
-   "source": "https://www.zigwheels.com/news-features/general-news/2026-tata-sierra-ev-variants-explained-how-well-equipped-is-each-variant/58046/"
+   "price": 1999000,
+   "reason": "Adds panoramic sunroof to Pure's 12.3\" touchscreen with wireless AA/CarPlay, rear camera and 10.25\" driver display",
+   "source": "https://www.autocarindia.com/auto-features/which-tata-sierra-ev-variant-should-you-buy-440732"
   },
   "sources": [
    "https://www.cardekho.com/tata/tata-sierra-ev-specifications.htm",
@@ -3008,8 +3056,8 @@
    "fuel": "ev",
    "transmission": "AT",
    "price": 2229000,
-   "reason": "Adventure 65 rear camera is disputed (Autocar says Adventure S adds rear camera); Adventure S 65 has 6 airbags, 12.3in touchscreen with AA/CP, rear camera",
-   "source": "https://www.autocarindia.com/cars/tata/harrier-ev/variants ; https://www.autocarindia.com/cars/tata/harrier-ev/adventure-s-65 ; https://www.carwale.com/tata-cars/harrier-ev/colours/ (variant price list, fetched 2026-11-01)"
+   "reason": "For ₹50k over Adventure adds a panoramic sunroof and larger 12.3\" touchscreen; rear camera and 65kWh battery",
+   "source": "https://www.autocarindia.com/auto-features-amp/tata-harrier-ev-price-variants-features-explained-435849"
   },
   "sources": [
    "https://www.bncap.in/vehicle/tata-harrier-ev/",
@@ -3058,8 +3106,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 873000,
-   "reason": "Cheapest with 6 airbags (std), 9-inch SmartPlay Pro+ with wireless AA/CarPlay and rear-view camera (E has no screen; S has 7-inch screen but no camera).",
-   "source": "https://www.toyotabharat.com/showroom/glanza/ ; price https://www.carwale.com/toyota-cars/glanza/"
+   "reason": "Adds rear camera, 9\" touchscreen, auto climate control, wireless charger and 16\" alloys over S; 6 airbags std",
+   "source": "https://www.autocarindia.com/auto-features/which-toyota-glanza-variant-should-you-buy-441175"
   },
   "sources": [
    "https://www.toyotabharat.com/showroom/glanza/",
@@ -3108,12 +3156,12 @@
    }
   ],
   "valueVariant": {
-   "name": "G Turbo",
+   "name": "S Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1045000,
-   "reason": "Rear view camera only from G (E/S/S+ lack it); G has 6 airbags (std) and 7-inch SmartPlay Cast with wireless AA/CarPlay.",
-   "source": "https://www.toyotabharat.com/documents/brochures/urban-cruiser-taisor/e-brochure-uc-taisor.pdf ; price https://www.carwale.com/toyota-cars/taisor/"
+   "price": 868000,
+   "reason": "Mid-spec sweet spot: 6 airbags, 7-inch touchscreen with wireless AA/CarPlay, ESP, LED headlamps/DRLs and alloys; rear camera only from G Turbo",
+   "source": "https://www.v3cars.com/toyota-cars/taisor/which-variant-to-buy"
   },
   "sources": [
    "https://www.toyotabharat.com/documents/brochures/urban-cruiser-taisor/e-brochure-uc-taisor.pdf",
@@ -3160,8 +3208,8 @@
    "fuel": "mild-hybrid",
    "transmission": "MT",
    "price": 1193000,
-   "reason": "First grade with wireless AA/CarPlay touchscreen and rear parking camera; 6 airbags standard on all.",
-   "source": "https://www.toyotabharat.com/documents/brochures/e-brochure-rumion.pdf ; price https://www.carwale.com/toyota-cars/rumion/"
+   "reason": "Best value of the petrol manuals: wireless AA/CarPlay touchscreen and rear camera, ~₹77k less than V; 6 airbags standard",
+   "source": "https://www.91wheels.com/expert-review/toyota-rumion-variants-explained-which-is-the-best-variant"
   },
   "sources": [
    "https://www.toyotabharat.com/documents/brochures/e-brochure-rumion.pdf",
@@ -3211,12 +3259,12 @@
    }
   ],
   "valueVariant": {
-   "name": "S",
+   "name": "G (O)",
    "fuel": "mild-hybrid",
    "transmission": "MT",
-   "price": 1282000,
-   "reason": "Lowest listed maker grade: 6 airbags std, 7-inch SmartPlay Cast with AA/CarPlay and reverse parking camera.",
-   "source": "https://www.toyotabharat.com/showroom/urban-cruiser-hyryder/ ; price https://www.carwale.com/toyota-cars/hyryder/"
+   "price": 1487000,
+   "reason": "Adds 9-inch touchscreen, panoramic sunroof and ventilated front seats over S; 6 airbags standard",
+   "source": "https://www.autocarindia.com/car-news/toyota-urban-cruiser-hyryder-gets-new-awd-at-trim-more-features-435025"
   },
   "sources": [
    "https://www.toyotabharat.com/showroom/urban-cruiser-hyryder/",
@@ -3259,12 +3307,12 @@
    }
   ],
   "valueVariant": {
-   "name": "GX 7-seater",
-   "fuel": "petrol",
-   "transmission": "CVT",
-   "price": 1953000,
-   "reason": "Base GX already has 6 airbags, 8-inch display audio with AA/CarPlay and reverse parking camera.",
-   "source": "https://www.toyotabharat.com/documents/brochures/e-brochure-hycross.pdf ; price https://www.carwale.com/toyota-cars/innova-hycross/"
+   "name": "VX Hybrid 7-seater",
+   "fuel": "strong-hybrid",
+   "transmission": "e-CVT",
+   "price": 2676000,
+   "reason": "Cheapest strong-hybrid Hycross: far better city mileage than petrol GX, plus 360-degree camera; 6 airbags standard",
+   "source": "https://autocarindia.com/auto-features/toyota-innova-hycross-variants-and-features-explained-426477"
   },
   "sources": [
    "https://www.toyotabharat.com/documents/brochures/e-brochure-hycross.pdf",
@@ -3307,12 +3355,12 @@
    }
   ],
   "valueVariant": {
-   "name": "VX 7-seater",
+   "name": "GX Plus 7-seater",
    "fuel": "diesel",
    "transmission": "MT",
-   "price": 2493000,
-   "reason": "Only VX/ZX get more than 3 airbags (7); VX also has AA/CarPlay touchscreen and back monitor.",
-   "source": "https://www.toyotabharat.com/showroom/innova-crysta/ ; price https://www.carwale.com/toyota-cars/innova-crysta/ (SahiCar 25.24L)"
+   "price": 2141000,
+   "reason": "Adds rear camera, built-in dashcam, auto-fold mirrors and alloys over GX for ~₹1.5L; VX costs ~₹3.8L more",
+   "source": "https://www.toyotabharat.com/news/2024/tkm-introduces-innova-crysta-gx-as-a-new-standard-grade.html"
   },
   "sources": [
    "https://www.toyotabharat.com/showroom/innova-crysta/",
@@ -3354,8 +3402,8 @@
    "fuel": "ev",
    "transmission": "single-speed",
    "price": 2360000,
-   "reason": "Only grade on sale; 7 airbags, 10.1-inch screen with wireless AA/CarPlay, back camera + 360 camera.",
-   "source": "https://www.toyotabharat.com/showroom/urban-cruiser-ebella/ ; price https://www.carwale.com/toyota-cars/urban-cruiser-ebella/"
+   "reason": "Only variant on sale: 61kWh pack with 543km ARAI range, 10.25-inch touchscreen with wireless AA/CarPlay, 360 camera and Level 2 ADAS",
+   "source": "https://www.autocarindia.com/auto-features/6-things-you-need-to-know-about-the-toyota-urban-cruiser-ebella-440119"
   },
   "sources": [
    "https://www.toyotabharat.com/showroom/urban-cruiser-ebella/",
@@ -3393,12 +3441,12 @@
    }
   ],
   "valueVariant": {
-   "name": "GX 4x2 AT",
+   "name": "GX 4x4 AT",
    "fuel": "diesel",
    "transmission": "AT",
-   "price": 3199000,
-   "reason": "Cheapest grade; 7 airbags std, 8-inch touchscreen with wired Android Auto/Apple CarPlay, back camera (VX swaps it for PVM)",
-   "source": "https://www.toyotabharat.com/showroom/hilux/ ; price https://www.carwale.com/toyota-cars/hilux/ (Mumbai ex-showroom)"
+   "price": 3369000,
+   "reason": "Real 4x4 with low range and electronic diff lock for ~₹1.7L over 4x2, same 2.8 diesel auto; VX adds ~₹3L mostly comfort kit",
+   "source": "https://www.91wheels.com/expert-review/toyota-hilux-variants-explained-which-one-should-you-buy"
   },
   "sources": [
    "https://www.toyotabharat.com/showroom/hilux/",
@@ -3446,12 +3494,12 @@
    }
   ],
   "valueVariant": {
-   "name": "4x2 Diesel MT",
+   "name": "4x2 Diesel AT",
    "fuel": "diesel",
-   "transmission": "MT",
-   "price": 3540000,
-   "reason": "Diesel is the volume fuel; cheapest diesel with 7 airbags, 8-inch touchscreen with Android Auto/Apple CarPlay and reverse camera (petrol 4x2 AT at Rs 34.76 L has the same kit)",
-   "source": "https://www.carwale.com/toyota-cars/fortuner/ (Mumbai ex-showroom)"
+   "transmission": "AT",
+   "price": 3799000,
+   "reason": "Reviewers' pick: 2.8 diesel with auto makes 500Nm (420Nm in MT); same 7 airbags and touchscreen; most buyers don't need 4x4",
+   "source": "https://www.autocarindia.com/cars/toyota/fortuner/28-diesel-4x2-at"
   },
   "sources": [
    "https://www.carwale.com/toyota-cars/fortuner/",
@@ -3498,9 +3546,9 @@
    "name": "4x2 AT",
    "fuel": "diesel",
    "transmission": "AT",
-   "price": 4292000,
-   "reason": "Cheapest Legender; 7 airbags, 8-inch touchscreen with Android Auto/Apple CarPlay; rear camera assumed from Fortuner base kit (not explicitly confirmed)",
-   "source": "https://www.carwale.com/toyota-cars/fortuner-legender/ (Mumbai ex-showroom)"
+   "price": 4335000,
+   "reason": "Cheapest Legender and the one most buyers need: 204hp diesel auto, 7 airbags, touchscreen with AA/CarPlay; 4x4 costs ~₹2.2L more",
+   "source": "https://www.autocarindia.com/cars/toyota/fortuner/2.8l-diesel-4x2-at-legender"
   },
   "sources": [
    "https://www.carwale.com/toyota-cars/fortuner-legender/"
@@ -3540,8 +3588,8 @@
    "fuel": "strong-hybrid",
    "transmission": "e-CVT",
    "price": 4869000,
-   "reason": "Single equipment grade: 9 airbags, wireless AA/CarPlay, 360 panoramic monitor + back guide monitor",
-   "source": "https://www.toyotabharat.com/documents/brochures/e-brochure-camry-hybrid.pdf ; price https://www.carwale.com/toyota-cars/camry/"
+   "reason": "Single equipment grade with 9 airbags, wireless AA/CarPlay and 360 camera; Sprint Edition is the same car plus a cosmetic body kit",
+   "source": "https://autocarindia.com/auto-features/2025-toyota-camry-and-sprint-edition-differences-explained-433933"
   },
   "sources": [
    "https://www.toyotabharat.com/showroom/camry/specifications.html",
@@ -3583,8 +3631,8 @@
    "fuel": "strong-hybrid",
    "transmission": "e-CVT",
    "price": 11999000,
-   "reason": "Base grade has 6 airbags, 14-inch touchscreen with Apple CarPlay/Android Auto, panoramic view monitor",
-   "source": "https://www.toyotabharat.com/documents/brochures/e-brochure-vellfire.pdf ; price https://www.carwale.com/toyota-cars/vellfire/ (Rs 1.20 Cr Mumbai)"
+   "reason": "Same hybrid AWD powertrain; already has ottoman captain seats with massage, JBL audio, dual sunroof and ADAS; VIP costs ₹10L more",
+   "source": "https://www.autocarindia.com/car-news/new-toyota-vellfire-launched-at-rs-120-crore-428935"
   },
   "sources": [
    "https://www.toyotabharat.com/documents/brochures/e-brochure-vellfire.pdf",
@@ -3627,8 +3675,8 @@
    "fuel": "diesel",
    "transmission": "AT",
    "price": 21775000,
-   "reason": "Base ZX already has 10 airbags, AA/CarPlay infotainment and 360 PVM",
-   "source": "https://www.toyotabharat.com/showroom/land-cruiser-300/ ; price https://www.carwale.com/toyota-cars/land-cruiser/ (Rs 2.18 Cr Mumbai)"
+   "reason": "Same 3.3 V6 diesel and luxury kit; GR-S adds off-road diff locks and styling for ~₹7L more, which most owners won't use",
+   "source": "https://www.autocarindia.com/car-news/2025-toyota-land-cruiser-300-launched-at-rs-231-crore-434607"
   },
   "sources": [
    "https://www.toyotabharat.com/showroom/land-cruiser-300/",
@@ -3670,7 +3718,15 @@
    "https://www.hondacarindia.com/web-data/brochures/pdfs/04022025_Amaze%20Spec_Leaflet%20Rev%20copy.pdf",
    "https://www.carwale.com/honda-cars/amaze-2nd-gen/",
    "https://www.hondacarindia.com/honda-amaze-2g"
-  ]
+  ],
+  "valueVariant": {
+   "name": "S",
+   "fuel": "petrol",
+   "transmission": "MT",
+   "price": 599000,
+   "reason": "Old-gen Amaze in mid-spec S trim at ₹5.99 lakh, about ₹1.8 lakh less than the S CVT",
+   "source": "https://www.youtube.com/watch?v=f87ojjrLlpg"
+  }
  },
  "honda-amaze": {
   "safety": {
@@ -3705,9 +3761,9 @@
    "name": "VX",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 874000,
-   "reason": "V lacks a rear camera; VX is the lowest grade with 6 airbags (std), 8in touchscreen with wired+wireless AA/CarPlay and multi-angle rear camera (+LaneWatch).",
-   "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/29042026_Amaze_Brochure_1may26.pdf ; price: https://www.carwale.com/honda-cars/amaze/ (Rs 8.74 lakh, as of Nov 2026)"
+   "price": 865400,
+   "reason": "Nearly top-spec minus ADAS: 8in touchscreen with wireless AA/CarPlay, rear camera with LaneWatch and 6 airbags, ~₹74k under ZX",
+   "source": "https://www.v3cars.com/variant-explained/honda-amaze-variants-explained-which-one-to-buy"
   },
   "sources": [
    "https://www.carwale.com/news/honda-amaze-scores-5-star-bncap-rating/",
@@ -3748,12 +3804,12 @@
    }
   ],
   "valueVariant": {
-   "name": "V",
+   "name": "VX",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1229000,
-   "reason": "SV has no touchscreen or rear camera; V adds 8in touchscreen with wired+wireless AA/CarPlay and multi-angle rear camera; 6 airbags std.",
-   "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/All%20New%20Elevate%20Brochure_Latest.pdf ; price: https://www.autocarindia.com/auto-features-amp/which-variant-of-the-2026-honda-elevate-facelift-should-you-buy-441146"
+   "price": 1393000,
+   "reason": "Over V adds sunroof, LaneWatch camera, wireless charger and 17in alloys; keeps 8in wireless AA/CarPlay, rear camera, 6 airbags",
+   "source": "https://www.91wheels.com/expert-review/2026-honda-elevate-facelift-variants-explained-features-prices-and-the-best-pick"
   },
   "sources": [
    "https://www.hondacarindia.com/web-data/brochures/pdfs/All%20New%20Elevate%20Brochure_Latest.pdf",
@@ -3797,12 +3853,12 @@
    }
   ],
   "valueVariant": {
-   "name": "SV",
+   "name": "V",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1200000,
-   "reason": "Base SV already has 6 airbags, 8in touchscreen with wired AA/CarPlay and multi-angle rear camera.",
-   "source": "https://www.hondacarindia.com/web-data/brochures/The%20New%20City%20Brochure_21.pdf ; price: https://www.autocarindia.com/car-news/2026-honda-city-launched-at-rs-12-lakh-439789"
+   "price": 1350700,
+   "reason": "Adds Level 2 ADAS and wireless AA/CarPlay over SV for ~₹1.5 lakh; 6 airbags and multi-angle rear camera standard",
+   "source": "https://www.91wheels.com/expert-review/2026-honda-city-variants-explained-check-what-each-trim-offers"
   },
   "sources": [
    "https://www.hondacarindia.com/web-data/brochures/The%20New%20City%20Brochure_21.pdf",
@@ -3843,8 +3899,8 @@
    "fuel": "strong-hybrid",
    "transmission": "e-CVT",
    "price": 4799000,
-   "reason": "Single variant: 8 airbags, touchscreen with AA/CarPlay, 360 camera.",
-   "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/ZR-V%20Brochure_25July26.pdf ; price: https://www.rushlane.com/honda-zr-v-india-launch-price-rs-47-99-lakh-first-2-batches-all-booked-12551537.html"
+   "reason": "Only variant: 184PS strong hybrid with 8 airbags, Level 2 ADAS, 360 camera and panoramic sunroof",
+   "source": "https://www.autocarindia.com/car-news/honda-zr-v-launched-at-rs-48-lakh-440295"
   },
   "sources": [
    "https://www.hondacarindia.com/web-data/brochures/pdfs/ZR-V%20Brochure_25July26.pdf",
@@ -3891,9 +3947,9 @@
    "name": "Highline",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1346000,
-   "reason": "Comfortline lacks rear camera; Highline adds reversing camera and 10in touchscreen with wireless AA/CarPlay; 6 airbags std.",
-   "source": "https://gaadify.com/volkswagen-virtus-variants-explained-comfortline-highline-topline-gt-plus ; price: https://caronphone.com/news/volkswagen-india-revises-prices-for-taigun-and-virtus-at-the-start-of-2026/"
+   "price": 1351000,
+   "reason": "Adds 10.1-inch touchscreen with wireless AA/CarPlay, wireless charger, cruise and climate control, rear AC vents and alloys over Comfortline",
+   "source": "https://www.autocarindia.com/cars/volkswagen/virtus/variants"
   },
   "sources": [
    "https://www.globalncap.org/news/vw-skoda-shine-again-with-five-star-performance-but-maruti-suzuki-continues-to-disappoint-with-one-and-two-star-ratings",
@@ -3942,9 +3998,9 @@
    "name": "Highline",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1270000,
-   "reason": "Comfortline lacks a reversing camera; Highline adds camera and 10.1in VW Play touchscreen with wireless AA/CarPlay; 6 airbags std.",
-   "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/new-taigun/the-new-taigun-brochure.pdf ; price: https://www.cardekho.com/india-car-news/2026-volkswagen-taigun-facelift-launched-in-india-at-rs-11-lakh-full-price-list-variants-information-design-features-and-more-35888.htm"
+   "price": 1300000,
+   "reason": "Adds 10.1-inch touchscreen with wireless AA/CarPlay, rear camera and alloys over Comfortline; 6 airbags standard",
+   "source": "https://www.autocarindia.com/auto-features/which-volkswagen-taigun-facelift-variant-should-you-consider-440412"
   },
   "sources": [
    "https://www.globalncap.org/news/vw-taigun-and-skoda-kushaq-first-to-achieve-5-stars-in-global-ncaps-updated-crash-tests",
@@ -3985,12 +4041,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Life (5-seater)",
+   "name": "Life 5S",
    "fuel": "petrol",
    "transmission": "DCT",
    "price": 4199000,
-   "reason": "Base variant already has 9 airbags, 12.9-inch touchscreen with wired/wireless Android Auto & Apple CarPlay, rear-view camera with dynamic guidelines",
-   "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/tayron/tayron-brochure.pdf ; price https://www.volkswagen.co.in/en/models/tayron.html"
+   "reason": "Same 204hp 2.0 TSI, DSG and AWD as R-Line for ~₹5.75L less; gives up only the third row, 360 camera, HUD and matrix LEDs",
+   "source": "https://www.autocarindia.com/auto-features/volkswagen-tayron-life-vs-r-line-differences-similarities-explained-440782"
   },
   "sources": [
    "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/tayron/tayron-brochure.pdf",
@@ -4035,8 +4091,8 @@
    "fuel": "petrol",
    "transmission": "DCT",
    "price": 4711000,
-   "reason": "Single variant; 9 airbags, touchscreen with AA/CarPlay, 360 camera",
-   "source": "https://www.carwale.com/volkswagen-cars/tiguan-r-line/ (colours page, Rs 47.11 lakh)"
+   "reason": "Only variant: 204hp 2.0 TSI with AWD, 9 airbags, touchscreen with AA/CarPlay and 360 camera",
+   "source": "https://www.volkswagen.co.in/en/models/tiguan-r-line.html"
   },
   "sources": [
    "https://www.cardekho.com/volkswagen/tiguan-r-line/specs",
@@ -4079,9 +4135,9 @@
    "name": "GTI",
    "fuel": "petrol",
    "transmission": "DCT",
-   "price": 5090900,
-   "reason": "Single variant; 7 airbags, 12.9-inch touchscreen with wired/wireless AA/CarPlay, rear-view camera",
-   "source": "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/golf-gti/golf-gti-brochure.pdf ; https://www.volkswagen.co.in/en/models/golf-gti.html"
+   "price": 5091000,
+   "reason": "Only variant: 265hp 2.0 TSI with DSG, 7 airbags, 12.9-inch touchscreen with wireless AA/CarPlay, rear camera",
+   "source": "https://www.volkswagen.co.in/en/models/golf-gti.html"
   },
   "sources": [
    "https://www.volkswagen.co.in/idhub/content/dam/onehub_pkw/importers/in/models/golf-gti/golf-gti-brochure.pdf",
@@ -4121,12 +4177,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Sport 2WD MT",
+   "name": "Limited (O)",
    "fuel": "diesel",
    "transmission": "MT",
-   "price": 1799000,
-   "reason": "Base variant has 6 airbags, 8.4-inch touchscreen with wireless Android Auto/Apple CarPlay, reverse camera",
-   "source": "https://www.carwale.com/jeep-cars/compass/sport/ ; https://www.jeep-india.com/compass.html (Starting at 17.99 lakh, Sport has 6 airbags)"
+   "price": 2483000,
+   "reason": "Only ~₹1.2 lakh over Longitude (O) but brings 6 airbags; 10.1\" touchscreen with wireless AA/CarPlay, rear camera, panoramic sunroof",
+   "source": "https://www.autocarindia.com/cars/jeep/compass/limited-o-mt"
   },
   "sources": [
    "https://www.jeep-india.com/compass.html",
@@ -4170,12 +4226,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Longitude 4x2 MT (5-seater)",
+   "name": "Longitude Plus 4x2",
    "fuel": "diesel",
    "transmission": "MT",
-   "price": 2333000,
-   "reason": "Base variant has 6 airbags, 10.1-inch touchscreen with wireless AA/CarPlay, reverse camera",
-   "source": "https://www.carwale.com/jeep-cars/meridian/longitude/ ; https://www.jeep-india.com/meridian.html (Starting at 23.33 lakh)"
+   "price": 2630000,
+   "reason": "Cheapest 7-seat Meridian; adds panoramic sunroof, wireless charger and reclining 3rd row to 6 airbags, 10.1\" wireless AA/CarPlay, rear camera",
+   "source": "https://autocarindia.com/auto-features/jeep-meridian-facelift-price-features-variants-explained-433310"
   },
   "sources": [
    "https://www.jeep-india.com/meridian.html",
@@ -4222,8 +4278,8 @@
    "fuel": "petrol",
    "transmission": "AT",
    "price": 6300000,
-   "reason": "Base variant; 8 airbags, 10.1-inch touchscreen with AA/CarPlay, rear + 360 camera",
-   "source": "https://www.jeep-india.com/ (Starting at 63.00 lakh) ; https://www.cardekho.com/jeep/grand-cherokee/specs"
+   "reason": "Only variant sold in India; 2.0 turbo-petrol with 4x4, 8 airbags, ADAS and a fully loaded cabin",
+   "source": "https://www.jeep-india.com/grand-cherokee.html"
   },
   "sources": [
    "https://www.jeep-india.com/",
@@ -4265,9 +4321,9 @@
    "name": "Unlimited",
    "fuel": "petrol",
    "transmission": "AT",
-   "price": 6770000,
-   "reason": "Base variant; 6 airbags; touchscreen with AA/CarPlay and rear camera expected (not verified from maker)",
-   "source": "https://www.jeep-india.com/wrangler.html (Starting at 67.70 lakh) ; https://www.carwale.com/jeep-cars/wrangler/"
+   "price": 6620000,
+   "reason": "Same 2.0 turbo-petrol and 4x4 as the Rubicon for about ₹7 lakh less, and more fuel-efficient for daily on-road use",
+   "source": "https://www.autocarindia.com/cars/jeep/wrangler/variants"
   },
   "sources": [
    "https://www.jeep-india.com/wrangler.html",
@@ -4316,8 +4372,8 @@
    "fuel": "petrol",
    "transmission": "DCT",
    "price": 5180000,
-   "reason": "Base variant; 7 airbags, touchscreen with AA/CarPlay, rear camera",
-   "source": "https://www.carwale.com/mercedes-benz-cars/gla/ (51.80 lakh) ; https://www.cardekho.com/mercedes-benz/gla/specs"
+   "reason": "Cheapest way into a GLA, about ₹3.2 lakh below the 220d; 1.3 turbo-petrol suits mostly city driving",
+   "source": "https://www.autocarindia.com/cars/mercedes-benz/gla"
   },
   "sources": [
    "https://www.carwale.com/mercedes-benz-cars/gla/",
@@ -4366,11 +4422,11 @@
   ],
   "valueVariant": {
    "name": "C 200",
-   "fuel": "mild-hybrid (petrol)",
+   "fuel": "mild-hybrid",
    "transmission": "AT",
-   "price": 6120000,
-   "reason": "Base petrol; 7 airbags, touchscreen with AA/CarPlay, rear camera",
-   "source": "https://www.carwale.com/mercedes-benz-cars/c-class/ (61.20 lakh; CarDekho shows 59.90 lakh - conflict)"
+   "price": 5990000,
+   "reason": "About ₹5.7 lakh less than the C 300, which mainly adds a 258hp engine and AMG Line styling; same luxury cabin",
+   "source": "https://www.autocarindia.com/car-reviews/mercedes-c-300-review-quickest-non-amg-c-class-432536"
   },
   "sources": [
    "https://www.carwale.com/mercedes-benz-cars/c-class/",
@@ -4415,12 +4471,12 @@
    }
   ],
   "valueVariant": {
-   "name": "GLC 300 4MATIC",
-   "fuel": "mild-hybrid (petrol)",
+   "name": "GLC 300 / 220d 4MATIC",
+   "fuel": "mild-hybrid",
    "transmission": "AT",
    "price": 7700000,
-   "reason": "Both variants 77.00 lakh; petrol picked; 7 airbags, 11.9-inch touchscreen with AA/CarPlay, rear + 360 camera",
-   "source": "https://www.carwale.com/mercedes-benz-cars/glc/ ; https://www.cardekho.com/mercedes-benz/glc/specs"
+   "reason": "Only variant listed: 7 airbags, 11.9in touchscreen with Android Auto/CarPlay, 360 camera and 4MATIC AWD as standard",
+   "source": "https://www.youtube.com/watch?v=I6H09U-jQTg"
   },
   "sources": [
    "https://www.carwale.com/mercedes-benz-cars/glc/",
@@ -4463,12 +4519,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Earth",
+   "name": "Wind",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1819000,
-   "reason": "Base Earth has 7 airbags, 12.9-inch touchscreen with wireless AA/CarPlay and 360 camera",
-   "source": "https://www.91wheels.com/expert-review/vinfast-vf-6-variants-explained-heres-what-you-get-with-each-variant ; price https://www.carwale.com/vinfast-cars/vf6/"
+   "price": 1959000,
+   "reason": "For ~₹1.4L over Earth adds Level 2 ADAS, ventilated front seats, HUD, dual-zone climate and a stronger 204hp motor",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-vinfast-vf6-should-you-consider-buying-437087"
   },
   "sources": [
    "https://www.rushlane.com/vinfast-vf6-and-vf7-bharat-ncap-crash-results-out-get-5-star-ratings-12538500.html",
@@ -4516,12 +4572,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Earth",
+   "name": "Wind 70",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 2299000,
-   "reason": "Base Earth has 7 airbags, 12.9-inch touchscreen with wireless AA/CarPlay and 360 camera",
-   "source": "https://caronphone.com/news/vinfast-vf7-variant-wise-features-explained/ ; price https://www.carwale.com/vinfast-cars/vf7/"
+   "price": 2589000,
+   "reason": "Bigger 70.8kWh pack with the longest 532km ARAI range, plus Level 2 ADAS, ventilated seats and 204hp over Earth",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-vinfast-vf7-should-you-consider-buying-437084"
   },
   "sources": [
    "https://www.rushlane.com/vinfast-vf6-and-vf7-bharat-ncap-crash-results-out-get-5-star-ratings-12538500.html",
@@ -4564,7 +4620,15 @@
    "https://www.rushlane.com/vinfast-vf-mpv-7-launch-price-rs-24-49-lakh-517-km-range-7-seater-12544201.html",
    "https://www.carwale.com/vinfast-cars/vf-mpv-7/",
    "https://www.autocarpro.in/analysis/vinfast-indias-best-selling-model-in-q1-fy2027-is-seven-seater-limo-green-mpv-133763"
-  ]
+  ],
+  "valueVariant": {
+   "name": "VF MPV 7",
+   "fuel": "ev",
+   "transmission": "AT",
+   "price": 2449000,
+   "reason": "The private-buyer version: two-tone cabin and fuller kit on the same 60kWh, 204hp platform; Limo Green is the fleet-spec taxi model",
+   "source": "https://www.autocarindia.com/car-news/vinfast-limo-green-to-be-sold-separately-to-fleet-operators-439355"
+  }
  },
  "hyundai-grand-i10-nios": {
   "safety": {
@@ -4606,8 +4670,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 692900,
-   "reason": "Cheapest trim with rear camera and 8-inch touchscreen with Android Auto/CarPlay (Corporate has a 6.75-inch screen without AA/CP or camera); 6 airbags standard; also gets ESC.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/grand-i10-nios.pdf"
+   "reason": "Cheapest trim with 8in touchscreen with Android Auto/CarPlay and rear camera, plus ESC; 6 airbags standard",
+   "source": "https://www.autocarindia.com/cars/hyundai/grand-i10-nios/variants"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/grand-i10-nios.pdf",
@@ -4655,12 +4719,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HX 3",
+   "name": "HX4",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 633600,
-   "reason": "Base HX 2 lacks touchscreen and rear camera; HX 3 adds 8-inch touchscreen with wireless AA/CP and rear camera; 6 airbags standard.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/exter.pdf"
+   "price": 731600,
+   "reason": "Adds rear AC vents, all power windows, electric ORVMs and TPMS over HX3; keeps 6 airbags, ESC, 8in wireless AA/CarPlay and rear camera",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-hyundai-exter-facelift-should-you-buy-440372"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/exter.pdf",
@@ -4699,12 +4763,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Sportz",
+   "name": "Sportz (O)",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 785200,
-   "reason": "First trim with rear camera and 8-inch touchscreen with wireless AA/CP; 6 airbags + ESC standard on all trims.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20.pdf"
+   "price": 838700,
+   "reason": "Sportz kit (6 airbags, 8in wireless AA/CarPlay, rear camera) plus electric sunroof and 7-speaker Bose audio for ~₹53k more",
+   "source": "https://www.autocarindia.com/auto-features/hyundai-i20-facelift-price-variants-explained-429314"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20.pdf",
@@ -4754,8 +4818,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 777200,
-   "reason": "First trim with rear camera, 8-inch touchscreen with AA/CP (wired) and ESC; 6 airbags standard.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/aura.pdf"
+   "reason": "Adds 8\" touchscreen with Android Auto/CarPlay, rear camera and cruise control over S; 6 airbags and ESC are standard",
+   "source": "https://svb1.cartoq.com/buying-advice/hyundai-aura-whats-the-most-value-for-money-variant"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/aura.pdf",
@@ -4803,12 +4867,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HX 4",
+   "name": "HX 5 Turbo",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 899900,
-   "reason": "HX 2 has the 10.25-inch touchscreen with wireless AA/CP but no rear camera; HX 4 (1.2 MT only) adds the rear camera; 6 airbags standard.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/venue.pdf"
+   "price": 993100,
+   "reason": "1.0 turbo with sunroof, rear camera, 10.25\" touchscreen with wireless Android Auto/CarPlay and 6 airbags for under ₹10 lakh",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-new-hyundai-venue-should-you-buy-438491"
   },
   "sources": [
    "https://www.bncap.in/vehicle/hyundai-venue/",
@@ -4852,8 +4916,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 932200,
-   "reason": "Base N6 already has rear camera, 8-inch touchscreen with wireless AA/CP, 6 airbags and ESC.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20-n-line.pdf"
+   "reason": "Same 1.0 turbo and sporty N Line tuning as N8 for ~₹1.3 lakh less, with rear camera, wireless Android Auto/CarPlay and 6 airbags",
+   "source": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/features"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20-n-line.pdf",
@@ -4892,12 +4956,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HX 3",
+   "name": "HX 6",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1089900,
-   "reason": "HX 2 lacks rear camera and AA/CP; HX 3 adds rear camera and wireless AA/CP touchscreen; 6 airbags standard.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/bayon.pdf"
+   "price": 1356900,
+   "reason": "Adds panoramic sunroof to 10.25\" touchscreen with wireless Android Auto/CarPlay, rear camera and 6 airbags; best price-feature balance",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-hyundai-bayon-should-you-buy-441232"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/bayon.pdf",
@@ -4940,8 +5004,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1066100,
-   "reason": "Base N6 already has rear camera, wireless AA/CP touchscreen, 6 airbags and ESC.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/venue-n-line.pdf"
+   "reason": "Gets the 1.0 turbo, sporty N Line styling, rear camera, wireless Android Auto/CarPlay touchscreen and 6 airbags at ~₹4.8 lakh below N10",
+   "source": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/highlights"
   },
   "sources": [
    "https://www.bncap.in/vehicle/hyundai-venue/",
@@ -4991,12 +5055,12 @@
    }
   ],
   "valueVariant": {
-   "name": "EX(O)",
+   "name": "S (O)",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1314200,
-   "reason": "EX has 8-inch touchscreen with wireless AA/CP but no rear camera; EX(O) adds rear camera (and panoramic sunroof); 6 airbags standard.",
-   "source": "https://www.hyundai.com/in/en/find-a-car/creta/price"
+   "price": 1420700,
+   "reason": "Adds rear camera, LED auto headlamps, dual-zone climate, cruise control and keyless go over EX(O); 8\" wireless AA/CarPlay, 6 airbags",
+   "source": "https://www.autocarindia.com/auto-features/hyundai-creta-facelift-price-variants-features-explained-430371"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/creta.pdf",
@@ -5039,12 +5103,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HX 6",
+   "name": "HX6 Plus",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1325200,
-   "reason": "HX 4 has the 8-inch touchscreen with wireless AA/CP but no rear camera; HX 6 adds the rear camera; 6 airbags standard (7 only on HX 10).",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/verna.pdf"
+   "price": 1387200,
+   "reason": "Adds ventilated front seats, leatherette and 8-speaker Bose over HX6, which brings rear camera, sunroof and wireless Android Auto/CarPlay",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-2026-hyundai-verna-should-you-buy-440325"
   },
   "sources": [
    "https://www.globalncap.org/news/hyundai-verna-joins-indias-constellation-of-five-star-cars",
@@ -5093,8 +5157,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1681300,
-   "reason": "Executive has a rear camera but no touchscreen or AA/CP (basic TFT display); Prestige adds the 10.25-inch touchscreen with AA/CP (wireless via adapter); 6 airbags standard.",
-   "source": "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/alcazar.pdf"
+   "reason": "Adds 10.25\" touchscreen with Android Auto/CarPlay, panoramic sunroof and wireless charger to Executive's rear camera and 6 airbags",
+   "source": "https://www.autocarindia.com/auto-features/hyundai-alcazar-facelift-price-variants-features-explained-432815"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/alcazar.pdf",
@@ -5136,12 +5200,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Executive (42 kWh)",
+   "name": "Executive (O) LR (51.4 kWh)",
    "fuel": "ev",
    "transmission": "single-speed",
-   "price": 1802800,
-   "reason": "Base trim already has rear camera, 10.25-inch touchscreen with wireless AA/CP and 6 airbags.",
-   "source": "https://www.hyundai.com/in/en/find-a-car/creta-electric/price"
+   "price": 1999900,
+   "reason": "Cheapest way into the 51.4 kWh long-range pack (510 km claimed) at about the price of the 42 kWh Premium; 6 airbags, 10.25\" touchscreen",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-hyundai-creta-electric-should-you-consider-buying-434300"
   },
   "sources": [
    "https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/creta-ev.pdf",
@@ -5183,7 +5247,7 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 1903300,
-   "reason": "Single trim; already has rear camera, touchscreen with wireless AA/CP (via adapter) and 6 airbags.",
+   "reason": "Only trim; the manual is the cheapest way into the 160PS 1.5 turbo-petrol N Line, with sportier suspension and 6 airbags",
    "source": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/price"
   },
   "sources": [
@@ -5225,7 +5289,7 @@
    "fuel": "ev",
    "transmission": "single-speed",
    "price": 5570600,
-   "reason": "Single variant; wireless AA/CP touchscreen, surround-view camera, 6 airbags, L2 ADAS.",
+   "reason": "Only variant sold in India; long-range RWD with L2 ADAS, 6 airbags and the full feature list",
    "source": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/price"
   },
   "sources": [
@@ -5280,12 +5344,12 @@
    }
   ],
   "valueVariant": {
-   "name": "REVX EDGE",
+   "name": "AX5",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 939000,
-   "reason": "Cheapest variant with 6 airbags (standard), 26.03 cm touchscreen with wireless Android Auto/wired CarPlay and rear-view camera (launched Sept 2026).",
-   "source": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dwb727fefa/X3XO/Press-Note-Mahindra-Expands-XUV-3XO-REVX-Line-up.pdf"
+   "price": 1000000,
+   "reason": "Autocar's pick across powertrains: 6 airbags, 10.25\" touchscreen with wireless AA/CarPlay, rear camera and sunroof at ~₹10L",
+   "source": "https://www.autocarindia.com/auto-features/mahindra-xuv-3xo-price-variants-features-explained-431425"
   },
   "sources": [
    "https://www.bncap.in/vehicle/mahindra-xuv-3xo/",
@@ -5326,7 +5390,15 @@
   ],
   "sources": [
    "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dwd7498646/Bolero/BoleroBrochure_220926.pdf"
-  ]
+  ],
+  "valueVariant": {
+   "name": "B6 Opt",
+   "fuel": "diesel",
+   "transmission": "MT",
+   "price": 969000,
+   "reason": "Adds fog and cornering lamps, rear wiper/washer and driver info display over B6's touchscreen; only skips B8's alloys and leatherette",
+   "source": "https://www.autocarindia.com/auto-features/which-2025-mahindra-bolero-variant-should-you-consider-buying-437606"
+  }
  },
  "mahindra-bolero-neo": {
   "safety": {
@@ -5357,12 +5429,12 @@
    }
   ],
   "valueVariant": {
-   "name": "N10 (R)",
+   "name": "N10 R",
    "fuel": "diesel",
    "transmission": "MT",
    "price": 1000000,
-   "reason": "Lowest variant with 22.8 cm touchscreen and rear-view camera (both from N10 per brochure) and the max 2 airbags; Android Auto/CarPlay (wired) reported by Autocar/CarDekho but not stated in brochure.",
-   "source": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw702a971a/NEO/BoleroNeo-Brochure-19-Dec.pdf"
+   "reason": "Adds 9\" touchscreen, rear camera, ISOFIX, cruise control, alloys and fog lamps over N8 for ~₹31k",
+   "source": "https://www.autocarindia.com/auto-features/which-mahindra-bolero-neo-variant-should-you-consider-buying-437607"
   },
   "sources": [
    "https://www.globalncap.org/s/Mahindra-Bolero-Neo-fact-sheet-2024.pdf",
@@ -5416,8 +5488,8 @@
    "fuel": "diesel",
    "transmission": "MT",
    "price": 1399000,
-   "reason": "Only ZXT gets the 4 extra side/curtain airbags (6 total) and rear-view camera; LXT/ZXT have touchscreen with wireless AA/wired CarPlay. Diesel chosen as Thar is diesel-led; cheapest ZXT petrol is RWD AT Rs 16.09L.",
-   "source": "https://www.carwale.com/mahindra-cars/thar/zxt/"
+   "reason": "Safety pick: only ZXT adds 6 airbags and a rear camera, ~₹1L over LXT; touchscreen with wireless AA, cruise control",
+   "source": "https://www.autocarindia.com/auto-features/which-variant-of-2026-mahindra-thar-og-should-you-buy-441096"
   },
   "sources": [
    "https://www.globalncap.org/s/SaferCarsForIndia-Thar-factsheet-fw3m.pdf",
@@ -5460,12 +5532,12 @@
    }
   ],
   "valueVariant": {
-   "name": "MX3 2WD Diesel",
+   "name": "MX5 RWD Diesel",
    "fuel": "diesel",
    "transmission": "MT",
-   "price": 1639000,
-   "reason": "6 airbags std; MX3 is the first trim with rear camera and HD touchscreen with wireless AA (MX1 lacks camera). Diesel MT chosen; MX3 petrol is AT-only at Rs 15.39L.",
-   "source": "https://www.carwale.com/mahindra-cars/thar-roxx/mx3/"
+   "price": 1707000,
+   "reason": "6 airbags std; adds sunroof and 18\" alloys over MX3's 10.25\" touchscreen with wireless AA and rear camera",
+   "source": "https://www.youtube.com/watch?v=_L-gxNm50Ls"
   },
   "sources": [
    "https://www.bncap.in/vehicle/mahindra-thar-roxx/",
@@ -5506,7 +5578,15 @@
   "sources": [
    "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dwe52246f8/SCRC/Scorpio-Classic-Brochure_SV.pdf",
    "https://www.carwale.com/mahindra-cars/scorpio/"
-  ]
+  ],
+  "valueVariant": {
+   "name": "S11 7-seater captain",
+   "fuel": "diesel",
+   "transmission": "MT",
+   "price": 1748000,
+   "reason": "Adds 9\" touchscreen, cruise control, auto climate control, projector headlamps, keyless entry and alloys over the bare S",
+   "source": "https://www.carlelo.com/blog/scorpio-classic-which-variant-is-most-value-for-money"
+  }
  },
  "mahindra-scorpio-n": {
   "safety": {
@@ -5542,12 +5622,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Z8 S 2WD Diesel 7-seater",
+   "name": "Z8S Diesel",
    "fuel": "diesel",
-   "transmission": "MT",
-   "price": 1889000,
-   "reason": "Z8S is the first trim with 6 airbags; it also has 31.24 cm touchscreen with wireless AA/CarPlay and rear+front camera. Diesel chosen; petrol Z8S MT is Rs 17.79L.",
-   "source": "https://www.carwale.com/mahindra-cars/scorpio-n/z8-s/"
+   "transmission": "AT",
+   "price": 1989000,
+   "reason": "First trim with 6 airbags; adds 12.3\" touchscreen with wireless CarPlay, front and rear cameras and LED projectors",
+   "source": "https://www.autocarindia.com/auto-features/which-2026-mahindra-scorpio-n-variant-should-you-buy-440881"
   },
   "sources": [
    "https://www.globalncap.org/s/MahindraScorpio-N-2022-fact-sheet.pdf",
@@ -5587,12 +5667,12 @@
    }
   ],
   "valueVariant": {
-   "name": "AX5 39.4 kWh (no charger)",
+   "name": "AX7 L",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1389000,
-   "reason": "Base AX5 already has 6 airbags, twin 26.03 cm screens with wireless AA/CarPlay and rear-view camera.",
-   "source": "https://www.carwale.com/mahindra-cars/xuv-3xo-ev/"
+   "price": 1496000,
+   "reason": "~₹1.07L over AX5 adds panoramic sunroof, 360° camera, Level 2 ADAS, leatherette and Harman Kardon audio",
+   "source": "https://www.autocarindia.com/auto-features/which-mahindra-xuv-3xo-ev-variant-should-you-buy-440062"
   },
   "sources": [
    "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw485a2dcf/X3XO/29-06-MM-3XO-EV-BROCHURE_R3.pdf",
@@ -5635,12 +5715,12 @@
    }
   ],
   "valueVariant": {
-   "name": "AX3 2WD Diesel 7-seater",
+   "name": "AX Diesel",
    "fuel": "diesel",
    "transmission": "MT",
-   "price": 1687000,
-   "reason": "6 airbags std; AX adds 12.3-inch screen with wireless AA/CarPlay, AX3 adds the reverse camera. Diesel chosen; AX3 petrol MT is Rs 16.37L.",
-   "source": "https://www.carwale.com/mahindra-cars/xuv-7xo/"
+   "price": 1536000,
+   "reason": "Loaded base trim: 6 airbags, ESC, 12.3\" triple screens with wireless AA/CarPlay; AX5 mainly adds sunroof and camera",
+   "source": "https://www.youtube.com/watch?v=hjADB9utxmo"
   },
   "sources": [
    "https://www.bncap.in/vehicle/mahindra-xuv-7xo/",
@@ -5683,12 +5763,12 @@
    }
   ],
   "valueVariant": {
-   "name": "EL Pro 34.5 kWh",
+   "name": "EL Pro 34.5",
    "fuel": "ev",
    "transmission": "AT",
    "price": 1674000,
-   "reason": "EL Pro is the only trim with 6 airbags, 26.04 cm touchscreen with wireless AA/CarPlay and rear-view camera; 34.5 kWh is the cheapest EL Pro.",
-   "source": "https://auto.mahindra.com/suv/xuv400/X400.html"
+   "reason": "Only trim with 6 airbags, 10.25\" touchscreen and digital cluster; 34.5 kWh is the cheapest way to get them",
+   "source": "https://www.autocarindia.com/auto-features/updated-mahindra-xuv400-price-variants-explained-430327"
   },
   "sources": [
    "https://www.bncap.in/vehicle/mahindra-xuv-400/",
@@ -5737,12 +5817,12 @@
    }
   ],
   "valueVariant": {
-   "name": "ONE 59 kWh",
+   "name": "Two 59",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1945000,
-   "reason": "Base ONE already has 6 airbags, wireless AA/CarPlay touchscreen and rear-view camera with sensors.",
-   "source": "https://www.mahindraelectricsuv.com/"
+   "price": 2095000,
+   "reason": "Adds Level 2 ADAS with adaptive cruise, Harman Kardon audio with Dolby Atmos, leather upholstery and front sensors over Pack One",
+   "source": "https://www.v3cars.com/variant-explained/mahindra-be-6-variants-explained-which-one-to-buy"
   },
   "sources": [
    "https://www.bncap.in/vehicle/mahindra-be-6/",
@@ -5791,12 +5871,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pack ONE Above 59 kWh 7-seater",
+   "name": "Pack One Above 59 7S",
    "fuel": "ev",
    "transmission": "AT",
    "price": 2065000,
-   "reason": "Base trim already has 6 airbags, wireless AA/CarPlay and reverse camera (plus openable panoramic sunroof).",
-   "source": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw597b9db1/XEV-9s/PDFs/XEV9S_BROCHURE.pdf"
+   "reason": "Base trim already has 6 airbags, panoramic sunroof, 12.3\" screens with wireless AA/CarPlay and cruise; Pack Two costs ~₹4.5L more",
+   "source": "https://www.autocarindia.com/auto-features/mahindra-xev-9s-which-variant-to-buy-explained-with-price-and-features-439324"
   },
   "sources": [
    "https://www.mahindraelectricsuv.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw597b9db1/XEV-9s/PDFs/XEV9S_BROCHURE.pdf",
@@ -5838,12 +5918,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Pack ONE 59 kWh",
+   "name": "Pack Two 59",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 2190000,
-   "reason": "Base Pack ONE has 6 airbags, wireless AA/CarPlay and reverse camera.",
-   "source": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dweb0d1969/MXV9/XEV9e_BROCHURE_R1_20260428.pdf"
+   "price": 2490000,
+   "reason": "Adds panoramic roof, 19\" alloys, Level 2 ADAS, 16-speaker Harman Kardon, dual-zone AC and leatherette over Pack One",
+   "source": "https://www.autocarindia.com/auto-features/mahindra-xev-9e-price-variants-and-features-explained-434484"
   },
   "sources": [
    "https://www.bncap.in/vehicle/mahindra-xev-9e/",
@@ -5893,12 +5973,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HTK(O) 1.2",
+   "name": "HTK (O)",
    "fuel": "petrol",
    "transmission": "MT",
    "price": 889000,
-   "reason": "Cheapest trim with 8in touchscreen + wireless Android Auto/Apple CarPlay + rear view camera; 6 airbags standard on all trims.",
-   "source": "https://www.cardekho.com/kia/sonet/variants.htm"
+   "reason": "Adds sunroof, 8\" touchscreen with wireless Android Auto/CarPlay, rear camera and auto AC over HTE for ~₹1.4 lakh; 6 airbags standard",
+   "source": "https://www.kia.com/in/our-vehicles/sonet/specs/compare-trims.html"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/sonet.html",
@@ -5945,12 +6025,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HTK(EX) Turbo",
+   "name": "HTK Plus Turbo",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 982000,
-   "reason": "First trim with rear view camera; 10.25in touchscreen with wireless AA/CarPlay and 6 airbags are standard from HTE.",
-   "source": "https://www.cardekho.com/kia/syros/variants.htm"
+   "price": 1076000,
+   "reason": "Adds panoramic sunroof, sliding/reclining rear seats and cruise control; rear camera, 10.25\" wireless AA/CarPlay and 6 airbags included",
+   "source": "https://www.91wheels.com/expert-review/2026-kia-syros-variants-explained-check-what-each-trim-offers"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/syros.html",
@@ -6002,12 +6082,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HTE 1.5",
+   "name": "HTX",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1125000,
-   "reason": "Base trim already has 6 airbags, 10.25in touchscreen with wireless AA/CarPlay and rear view camera.",
-   "source": "https://www.cardekho.com/kia/seltos/variants.htm"
+   "price": 1592000,
+   "reason": "Adds 12.3\" touchscreen, 8-speaker Bose, dual-zone climate and ventilated front seats; rear camera, wireless AA/CarPlay, 6 airbags standard",
+   "source": "https://www.autocarindia.com/auto-features/new-kia-seltos-variants-and-features-explained-439635"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/seltos.html",
@@ -6060,12 +6140,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HTE(O) 1.5",
+   "name": "HTE (O) Turbo",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1235000,
-   "reason": "Cheapest trim with 8in touchscreen + Android Auto/Apple CarPlay; CarDekho lists rear parking camera here (Kia's own trim list does not mention a rear camera below 360-camera trims - verify); 6 airbags standard.",
-   "source": "https://www.cardekho.com/kia/carens-clavis/variants.htm"
+   "price": 1322000,
+   "reason": "Cheapest listed trim with 8\" touchscreen, wireless Android Auto/CarPlay and rear camera; 6 airbags standard, punchy 1.5 turbo",
+   "source": "https://www.autocarindia.com/auto-features/which-kia-carens-clavis-variant-should-you-buy-435307"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/carens-clavis.html",
@@ -6112,12 +6192,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HTK+ 42 kWh",
+   "name": "HTX 42",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 1500000,
-   "reason": "First trim with rear view camera; 30in trinity panel touchscreen and 6 airbags standard.",
-   "source": "https://www.cardekho.com/kia/syros-ev/variants.htm"
+   "price": 1600000,
+   "reason": "Adds panoramic sunroof and sliding, reclining rear seats over HTK Plus, keeping rear camera, cruise control and 12.3\" wireless AA/CarPlay",
+   "source": "https://www.autocarindia.com/auto-features/kia-syros-ev-variants-and-features-explained-440806"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/syros-ev.html",
@@ -6161,12 +6241,12 @@
    }
   ],
   "valueVariant": {
-   "name": "HTX 42 kWh",
+   "name": "HTX 42",
    "fuel": "ev",
    "transmission": "AT",
    "price": 2054000,
-   "reason": "Lowest trim where Kia lists a camera (360 camera); 6 airbags and 26.62in dual display standard. Lower trims' rear camera not confirmed.",
-   "source": "https://www.cardekho.com/kia/carens-clavis-ev/variants.htm"
+   "reason": "Adds Level 2 ADAS, 360-degree camera and blind-spot monitor to the panoramic sunroof trim for ~₹50k more; 12.25\" touchscreen",
+   "source": "https://www.autocarindia.com/auto-features/kia-carens-clavis-ev-which-variant-should-you-buy-436180"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html",
@@ -6197,12 +6277,12 @@
    "wheelbase": 2820
   },
   "valueVariant": {
-   "name": "HTE 7-seater Diesel",
+   "name": "HTK",
    "fuel": "diesel",
    "transmission": "DCT",
-   "price": 2799000,
-   "reason": "Base trim has 7 airbags, 12.3in touchscreen with Apple CarPlay/Android Auto and rear view camera (introductory price).",
-   "source": "https://www.autocarindia.com/car-news/kia-sorento-launched-at-rs-2799-lakh-440657"
+   "price": 3249000,
+   "reason": "Adds 360 camera, 12-speaker Bose, OTA and LED projectors to sunroof and ventilated seats; 12.3\" screen and 7 airbags from base",
+   "source": "https://www.autocarindia.com/auto-features/which-kia-sorento-variant-should-you-buy-441012"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/sorento.html",
@@ -6246,8 +6326,8 @@
    "fuel": "diesel",
    "transmission": "AT",
    "price": 5965000,
-   "reason": "Only variant; fully loaded (8 airbags, touchscreen with AA/CarPlay, 360 camera).",
-   "source": "https://www.cardekho.com/kia/carnival"
+   "reason": "Only variant sold in India; fully loaded with powered lounge 2nd-row seats, 8 airbags, ADAS and dual 12.3\" screens",
+   "source": "https://www.kia.com/in/our-vehicles/carnival/showroom.html"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/carnival.html",
@@ -6289,9 +6369,9 @@
    "name": "GT-Line AWD",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 6597000,
-   "reason": "Only variant sold; fully loaded.",
-   "source": "https://www.zigwheels.com/kia-cars/ev6/on-road-price-indi/"
+   "price": 6598000,
+   "reason": "Only variant sold in India; dual-motor AWD with 84 kWh battery, ADAS and a fully loaded feature list",
+   "source": "https://www.kia.com/in/our-vehicles/ev6/showroom.html"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/ev6.html",
@@ -6334,8 +6414,8 @@
    "fuel": "ev",
    "transmission": "AT",
    "price": 13000000,
-   "reason": "Only variant sold; fully loaded.",
-   "source": "https://www.evfy.in/ecars/kia/kia-ev9/kia-ev9-gt-line"
+   "reason": "Only variant sold in India; 3-row dual-motor AWD flagship with every feature fitted as standard",
+   "source": "https://www.kia.com/in/our-vehicles/ev9/showroom.html"
   },
   "sources": [
    "https://www.kia.com/in/our-vehicles/ev9.html",
@@ -6379,8 +6459,8 @@
    "fuel": "petrol",
    "transmission": "DCT",
    "price": 4580000,
-   "reason": "Base trim already has 6 airbags, wireless AA/CarPlay and a 360/rear camera",
-   "source": "https://www.autocarindia.com/cars/bmw/2-series-gran-coupe"
+   "reason": "Same 156hp 1.5 turbo-petrol and 7-speed DCT as M Sport Pro for ~₹3 lakh less; Pro mainly adds sport seats, ambient light and HUD",
+   "source": "https://www.autocarindia.com/cars/bmw/2-series-gran-coupe/variants"
   },
   "sources": [
    "https://www.autocarindia.com/cars/bmw/2-series-gran-coupe",
@@ -6423,12 +6503,12 @@
    }
   ],
   "valueVariant": {
-   "name": "sDrive18i xLine",
+   "name": "X1 LWB (sDrive)",
    "fuel": "petrol",
    "transmission": "DCT",
-   "price": 5090000,
-   "reason": "Cheaper of the two standard-X1 trims; 6 airbags, AA/CarPlay touchscreen and reversing camera are standard",
-   "source": "https://www.autocarindia.com/cars/bmw/x1"
+   "price": 4990000,
+   "reason": "₹3 lakh cheaper than the X1 diesel yet 116mm longer for more rear room, with 8 airbags, 360 camera and panoramic glass roof",
+   "source": "https://www.autocarindia.com/cars/bmw/x1-lwb"
   },
   "sources": [
    "https://www.autocarindia.com/cars/bmw/x1",
@@ -6470,8 +6550,8 @@
    "name": "eDrive20L M Sport",
    "fuel": "ev",
    "transmission": "AT",
-   "price": 5470000,
-   "reason": "Only variant: 8 airbags, wireless AA/CarPlay, rear + 360 camera",
+   "price": 5240000,
+   "reason": "Only variant: long-wheelbase electric BMW with 8 airbags, ADAS and 10.7in touchscreen",
    "source": "https://www.autocarindia.com/cars/bmw/ix1-lwb/edrive20l"
   },
   "sources": [
@@ -6518,9 +6598,9 @@
    "name": "330Li M Sport",
    "fuel": "petrol",
    "transmission": "AT",
-   "price": 6270000,
-   "reason": "Cheaper variant; 6 airbags, wireless AA/CarPlay and camera standard",
-   "source": "https://www.autocarindia.com/cars/bmw/3-series-lwb"
+   "price": 6060000,
+   "reason": "Cheaper than the 320Ld with the same features and a smoother 258hp petrol; diesel only pays off with heavy highway use",
+   "source": "https://www.autocarindia.com/advice/bmw-330li-m-sport-vs-320ld-447361"
   },
   "sources": [
    "https://www.autocarindia.com/cars/bmw/3-series-lwb",
@@ -6564,12 +6644,12 @@
    }
   ],
   "valueVariant": {
-   "name": "Visia+",
+   "name": "N Connecta",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 626000,
-   "reason": "Second trim adds 9-inch touchscreen with wireless AA/CarPlay and rear camera; 6 airbags standard",
-   "source": "https://www.nissan.in/vehicles/new/magnite.html"
+   "price": 750000,
+   "reason": "6 airbags std; adds 7in digital cluster, auto climate control and 6-speaker Arkamys audio to the wireless AA/CarPlay screen and rear camera",
+   "source": "https://www.v3cars.com/nissan-cars/magnite/which-variant-to-buy"
   },
   "sources": [
    "https://www.nissan.in/vehicles/new/magnite.html",
@@ -6614,8 +6694,8 @@
    "fuel": "petrol",
    "transmission": "MT",
    "price": 738400,
-   "reason": "Cheapest trim with the 8-inch wireless AA/CarPlay screen and rear camera (Acenta has the screen but no camera); 6 airbags standard",
-   "source": "https://www.nissan.in/vehicles/new/gravite.html"
+   "reason": "Cheapest trim with the 8-inch wireless AA/CarPlay screen and rear camera, plus rear wiper and defogger; 6 airbags standard",
+   "source": "https://www.autocarindia.com/auto-features/which-trim-of-the-2026-nissan-gravite-should-you-buy-440243"
   },
   "sources": [
    "https://www.nissan.in/vehicles/new/gravite.html",
@@ -6660,11 +6740,11 @@
    }
   ],
   "valueVariant": {
-   "name": "Visia+ T160",
+   "name": "N-Connecta T160",
    "fuel": "petrol",
    "transmission": "MT",
-   "price": 1114000,
-   "reason": "Second trim adds 9-inch wireless AA/CarPlay screen and rear camera with dynamic guidelines; 6 airbags standard",
+   "price": 1369000,
+   "reason": "Adds panoramic sunroof, dual-zone climate and 10.25in digital cluster to the 10.1in wireless AA/CarPlay screen and rear camera",
    "source": "https://www.autocarindia.com/auto-features/which-variant-of-the-nissan-tekton-should-you-buy-440773"
   },
   "sources": [
@@ -6711,8 +6791,8 @@
    "fuel": "mild-hybrid",
    "transmission": "CVT",
    "price": 4820000,
-   "reason": "Single variant; 7 airbags, AA/CarPlay touchscreen, rear + 360 camera",
-   "source": "https://www.cardekho.com/nissan/x-trail/specs"
+   "reason": "Only variant: 7-seat mild-hybrid with 7 airbags, touchscreen with Android Auto/CarPlay and 360 camera",
+   "source": "https://www.youtube.com/watch?v=rqQ0zqUaz_w"
   },
   "sources": [
    "https://www.cardekho.com/nissan/x-trail/specs",
@@ -6754,8 +6834,8 @@
    "fuel": "petrol",
    "transmission": "DCT",
    "price": 4688000,
-   "reason": "Base trim; 8 airbags and wireless AA/CarPlay standard (rear camera listed model-wide by CarDekho, not confirmed per trim)",
-   "source": "https://www.autocarindia.com/cars/audi/a4"
+   "reason": "Same 40 TFSI petrol and gearbox as Technology for ~₹9 lakh less; Technology mainly adds memory seats, virtual cockpit and 360 camera",
+   "source": "https://www.autocarindia.com/cars/audi/a4/variants"
   },
   "sources": [
    "https://www.autocarindia.com/cars/audi/a4",
@@ -6796,12 +6876,52 @@
    "fuel": "petrol",
    "transmission": "DCT",
    "price": 5199000,
-   "reason": "Base trim has wireless AA/CarPlay, reversing camera, panoramic roof; airbag count (6 vs 9) unconfirmed",
-   "source": "https://www.autocarindia.com/cars/audi/q3"
+   "reason": "Same 204hp turbo-petrol, DCT and quattro AWD as Zenith for ₹4 lakh less",
+   "source": "https://www.autocarindia.com/car-news/2026-audi-q3-launched-in-india-at-rs-5199-lakh-441067"
   },
   "sources": [
    "https://www.autocarindia.com/cars/audi/q3",
    "https://www.cardekho.com/audi/q3/specs"
   ]
+ },
+ "denza-d9": {
+  "valueVariant": {
+   "name": "Premium",
+   "fuel": "ev",
+   "transmission": "AT",
+   "price": 9000000,
+   "reason": "Only variant: 7-seat luxury electric MPV with 3D surround-view camera and powered third-row seats",
+   "source": "https://www.electrive.com/2026/11/17/denza-enters-india-simultaneously-launches-d9-and-z9-gt/"
+  }
+ },
+ "denza-z9-gt": {
+  "valueVariant": {
+   "name": "Premium",
+   "fuel": "ev",
+   "transmission": "AT",
+   "price": 15680000,
+   "reason": "Only variant: tri-motor electric GT with 1,100+hp, 0-100 in 2.7s and 670km claimed range",
+   "source": "https://www.autocarindia.com/auto-features/denza-z9-gt-all-you-need-to-know-441306"
+  }
+ },
+ "mercedes-benz-glc-electric": {
+  "valueVariant": {
+   "name": "GLC 400 4MATIC",
+   "fuel": "ev",
+   "transmission": "AT",
+   "price": 7850000,
+   "reason": "Only variant: dual-motor 4MATIC AWD electric GLC",
+   "source": "https://www.youtube.com/watch?v=gwsAu8MT8yw"
+  }
+ },
+ "volvo-ex90": {
+  "valueVariant": {
+   "name": "Ultra AWD",
+   "fuel": "ev",
+   "transmission": "AT",
+   "price": 12600000,
+   "reason": "Only variant: 106kWh dual-motor AWD with 625km WLTP range, 9 airbags, ADAS and 14.5-inch touchscreen",
+   "source": "https://ackodrive.com/news/volvo-ex-90-electric-three-row-suv-launched-in-india-at-1-26-crore/"
+  }
  }
 }
