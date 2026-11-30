@@ -10690,7 +10690,7 @@
   "launched": "2023-01",
   "lastUpdate": "2026-01",
   "price": {
-   "min": 5220000,
+   "min": 5090000,
    "max": 5290000
   },
   "seats": [
@@ -10781,7 +10781,8 @@
   "sources": [
    "https://www.cardekho.com/bmw-cars",
    "https://www.carwale.com/bmw-cars/x1/",
-   "https://www.cardekho.com/bmw/x1"
+   "https://www.cardekho.com/bmw/x1",
+   "https://www.carwale.com/bmw-cars/x1/price-in-mumbai/"
   ],
   "verifiedOn": "2026-11"
  },
@@ -10794,8 +10795,8 @@
   "launched": "2025-01",
   "lastUpdate": null,
   "price": {
-   "min": 4990000,
-   "max": 4990000
+   "min": 5270000,
+   "max": 5270000
   },
   "seats": [
    5
@@ -10866,7 +10867,8 @@
   "oemUrl": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
   "sources": [
    "https://www.cardekho.com/bmw-cars",
-   "https://www.zigwheels.com/bmw-cars/x1/"
+   "https://www.zigwheels.com/bmw-cars/x1/",
+   "https://www.carwale.com/bmw-cars/ix1-lwb/price-in-mumbai/"
   ],
   "verifiedOn": "2026-11"
  },
@@ -11388,6 +11390,435 @@
    "https://www.zigwheels.com/denza-cars/",
    "https://id.tradingview.com/news/moodys:900df715c7039:0-byd-denza-d9-spotted-in-india-ahead-of-november-13-launch-expected-price-features-and-what-buyers-can-expect/?mobileapp_new=true",
    "https://autonews.gasgoo.com/articles/news/denza-enters-india-with-z9-gt-d9-flagship-models-launched-2122883299458080769"
+  ],
+  "verifiedOn": "2026-11"
+ },
+ {
+  "id": "mini-cooper-se",
+  "brand": "Mini",
+  "model": "Cooper SE",
+  "body": "hatchback",
+  "segment": "luxury",
+  "launched": "2026-11",
+  "lastUpdate": null,
+  "price": {
+   "min": 5390000,
+   "max": 5640000
+  },
+  "seats": null,
+  "dims": {
+   "length": 3858,
+   "width": 1756,
+   "height": 1460,
+   "wheelbase": 2526,
+   "groundClearance": null,
+   "boot": 210,
+   "kerbWeight": null,
+   "fuelTank": null,
+   "turningRadius": null
+  },
+  "safety": {
+   "agency": null,
+   "adult": null,
+   "child": null,
+   "year": null,
+   "airbagsStd": 6,
+   "airbagsMax": 9,
+   "esc": true,
+   "adas": "L2"
+  },
+  "powertrains": [
+   {
+    "engine": "Front-axle-mounted electric motor",
+    "cc": null,
+    "powerPs": 218,
+    "torqueNm": 330,
+    "transmissions": null,
+    "efficiency": 402,
+    "batteryKwh": 54.2,
+    "priceFrom": 5390000,
+    "fuel": "ev"
+   }
+  ],
+  "variants": [
+   {
+    "name": "Cooper SE Electric",
+    "fuel": "ev",
+    "transmission": "AT",
+    "price": 5390000
+   },
+   {
+    "name": "Cooper SE Paul Smith Edition",
+    "fuel": "ev",
+    "transmission": "AT",
+    "price": 5640000
+   }
+  ],
+  "features": [
+   "6-airbags",
+   "panoramic-glass-roof",
+   "360-camera",
+   "wireless-carplay",
+   "wireless-android-auto",
+   "cruise-control",
+   "adas",
+   "hud",
+   "heated-front-seats",
+   "powered-front-seats",
+   "harman-kardon-sound-system",
+   "connected-car-tech",
+   "tpms",
+   "dynamic-stability-control",
+   "9.4-inch-oled-touchscreen"
+  ],
+  "highlights": [
+   "Second-gen all-electric Mini Cooper SE launched in India",
+   "54.2 kWh battery with 402 km WLTP range",
+   "218 hp and 330 Nm torque",
+   "L2 ADAS features",
+   "9.4-inch circular OLED touchscreen",
+   "Available in Paul Smith Edition"
+  ],
+  "weaknesses": [
+   "No direct rivals in India as a 2-door electric hatchback",
+   "Pricing puts it in territory of larger EVs with more range",
+   "CBU import"
+  ],
+  "serviceCost": null,
+  "resale": null,
+  "network": null,
+  "wiki": "Mini Hatch",
+  "oemUrl": null,
+  "sources": [
+   "https://www.team-bhp.com/news/2026-mini-cooper-se-electric-launched-rs-5390-lakh",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8lY_Sv7v-6opdfAqSFQQVXHl8XEJ23JtmtJA482sE7ftFCNi7pWr8qhspemaeZKMfp95wFLTXqkmvbkE8dg2f9ZxaqSfxQ_Fcmgg-o37TWwIkzD5EIk7INZxOmAsN7AiVoGp3gsszlwQsLWkPRQnxhA7qrr0TODF7EbFdyWMdurSupxjk33afW08ZaX4_H3A4=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCZL5xvIDlc576I2Wp_pE0-fmbz3EW7UuHOLUIps73JIrr22vn07vqtFDLM_6vrDJI8A6cBui1c3peg5l2nQkN6KkuWMqWg-4tUO2zNiJuZfdg_q-XMBjwu8M_eHqozJPTShbSeR7lBGwvdSiieHQACZzEmhPtEX8sWtpulAQLisFqWLn1BpmR7wp4Wy1XnkDP_fCGzIGjTotpxTMN0svdAeKh6egDMFCH1fU3S_s_FZsVgXkciWdzhxZielt9419w==",
+   "https://www.carlelo.com/news/new-mini-cooper-se-launched",
+   "https://www.v3cars.com/news/mini-cooper-se-launched-india-price-specs",
+   "https://www.overdrive.in/news-cars-auto/2026-mini-cooper-se-electric-launched-at-rs-53-90-lakh/",
+   "https://www.motoroids.com/news/new-mini-cooper-se-launched-in-india-at-rs-53-90-lakh/",
+   "https://www.autocarindia.com/cars/mini/cooper-electric",
+   "https://www.team-bhp.com/news/mini-cooper-se-electric-pre-bookings-open-india",
+   "https://www.cardekho.com/mini/cooper-se",
+   "https://www.autocarindia.com/car-news/second-gen-mini-cooper-electric-to-launch-on-november-27-441233",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY0UT9Z0pB3lVLRUyZMAOgj5fLCTSCx9VfpDCNASx6FP5pP1QuijCyXalCfgM7ZK2SeYEdz46WZfCGZH2C-EIjTVWe8u2lsG_xzoj8-9bPuvnKAjBvyHvWRzHlooGs6dM2a7082fubzzItCkEOi637ig==",
+   "https://caronphone.com/mini-cars/cooper-se/range",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsM0w4RmyR4MgeynaHQfoPTb1mK21cyuSVjwZclNuyQUiVP9gtjS2E9LWkYzxwM69TeuB8FiL18AS3w8m3ZxSo7o0oiOizrNNmj0eldEzIKwXmMBBBUlkGhlGK0OcUHl_qj8FclHExQXZVbOhYPqOtWUKNOtKNKv8KT-LR9eOCl7DD6LZjlakw",
+   "https://www.overdrive.in/news-cars-auto/mini-commences-bookings-for-new-se-electric-and-paul-smith-editions/",
+   "https://auto.timesofindia.com/news/cars/new-mini-cooper-se-india-launch-today-402-km-range-215-bhp-motor-and-paul-smith-editions/articleshow/136213110.cms",
+   "https://www.team-bhp.com/forum/electric-cars/314399-mini-cooper-se-electric-pre-bookings-open-india.html",
+   "https://www.ndtvprofit.com/business/mini-cooper-se-launch-expected-price-range-design-features-and-specifications-12383106",
+   "https://www.cardekho.com/news/general/mini-cooper-se-paul-smith-editions-of-cooper-s-se-cooper-convertible-s-launched-37037.htm",
+   "https://thatsmyev.com/news/2026-mini-cooper-se-electric-launched-india-price-range-specs-faq",
+   "https://auto.timesofindia.com/news/cars/new-mini-cooper-se-india-launch-on-november-27-battery-range-features-and-what-to-expect/articleshow/135462022.cms",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2g5u0fO3onfvSvIgKPz-Z0oEK1QXPyXKuXQXTJ03PqYIV_Y8BmPOXF9b--swsBX6L_wW24udUbz2uCUVhzMswkj6rFPeg2Slc-nlJUO7KSlMJqG1f1tp7RYBcXt0w8H5KNYJEkoi1N14YzvNOEuF4lJEuI9dyAGxOsaSk=",
+   "https://auto.hindustantimes.com/auto/electric-vehicles/secondgeneration-mini-cooper-electric-to-launch-in-india-on-november-27-41793852971058.html",
+   "https://autos.maxabout.com/news/second-generation-mini-cooper-se-india-launch-reported-for-27-november",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjBknDbIuh1ADvG7j4nwXra9isxvHd1id3n-JFbR1oRgCRn4jwbOqPsxM-srwzsogqqWNzWC1XE2H19nYocQkydjqpeIcv2eZc3a-tIAOhDUZ-5aXOSuRYG79WIjcqYnzXfVWrKJzh4diiBJwGWpND4X6m8AH4RDnXoHjuABILM6G1xnNzj1zVk_h9N213OspCUvbRVw6q7lPBRuM-ofXN4z54D0-kuwuuRzVr16ekVbfL00ee7A=",
+   "https://www.cars24.com/news/auto/2026-mini-cooper-se-launched-in-india-at-rs-53-90/",
+   "https://mycarjunction.com/news/new-mini-cooper-se-launched-india-price-402km-range",
+   "https://www.businesstoday.in/latest/photo/rs50-lakh-for-a-tiny-electric-car-mini-cooper-se-has-a-surprise-under-the-bonnet-569963-2026-11-27",
+   "https://www.youtube.com/watch?v=h9zGwrI2qOU",
+   "https://www.cardekho.com/cars/Mini",
+   "https://carhp.in/cars/mini/cooper-se",
+   "https://www.carandbike.com/mini-cars/cooper-se/safety-rating"
+  ],
+  "verifiedOn": "2026-11"
+ },
+ {
+  "id": "maruti-fronx-facelift",
+  "brand": "Maruti Suzuki",
+  "model": "Fronx facelift",
+  "body": "compact-suv",
+  "segment": "compact",
+  "launched": "2026-11",
+  "lastUpdate": null,
+  "price": {
+   "min": 785000,
+   "max": 1397000
+  },
+  "seats": [
+   5
+  ],
+  "dims": {
+   "length": 3995,
+   "width": 1765,
+   "height": 1550,
+   "wheelbase": 2520,
+   "groundClearance": 190,
+   "boot": null,
+   "kerbWeight": null,
+   "fuelTank": null,
+   "turningRadius": null
+  },
+  "safety": {
+   "agency": null,
+   "adult": null,
+   "child": null,
+   "year": null,
+   "airbagsStd": 6,
+   "airbagsMax": null,
+   "esc": true,
+   "adas": "L2"
+  },
+  "powertrains": [
+   {
+    "engine": "1.2L Z12E Petrol",
+    "cc": 1197,
+    "powerPs": 84,
+    "torqueNm": 112,
+    "transmissions": [
+     "5-speed manual",
+     "5-speed AMT"
+    ],
+    "efficiency": 24,
+    "batteryKwh": null,
+    "priceFrom": 785000,
+    "fuel": "petrol"
+   },
+   {
+    "engine": "1.0L BoosterJet Turbo Petrol",
+    "cc": 998,
+    "powerPs": 100,
+    "torqueNm": 148,
+    "transmissions": [
+     "5-speed manual",
+     "6-speed automatic"
+    ],
+    "efficiency": 22,
+    "batteryKwh": null,
+    "priceFrom": 1223000,
+    "fuel": "petrol"
+   },
+   {
+    "engine": "1.2L Z12E CNG",
+    "cc": 1197,
+    "powerPs": 77,
+    "torqueNm": 99,
+    "transmissions": [
+     "5-speed manual"
+    ],
+    "efficiency": 29,
+    "batteryKwh": null,
+    "priceFrom": 1064000,
+    "fuel": "cng"
+   }
+  ],
+  "variants": [
+   {
+    "name": "Petrol MT",
+    "fuel": "petrol",
+    "transmission": "MT",
+    "price": 785000
+   },
+   {
+    "name": "Petrol AMT",
+    "fuel": "petrol",
+    "transmission": "AT",
+    "price": 874000
+   },
+   {
+    "name": "CNG MT",
+    "fuel": "cng",
+    "transmission": "MT",
+    "price": 1064000
+   },
+   {
+    "name": "Turbo Petrol MT",
+    "fuel": "petrol",
+    "transmission": "MT",
+    "price": 1223000
+   },
+   {
+    "name": "Turbo Petrol AT",
+    "fuel": "petrol",
+    "transmission": "AT",
+    "price": 1397000
+   }
+  ],
+  "features": [
+   "ventilated-seats",
+   "electronic-parking-brake",
+   "rear-disc-brakes",
+   "adas",
+   "larger-touchscreen",
+   "digital-instrument-cluster",
+   "wireless-charger",
+   "360-camera",
+   "hud",
+   "front-parking-sensors",
+   "revised-grille-bumpers",
+   "clarion-audio-system",
+   "cruise-control",
+   "automatic-climate-control",
+   "wireless-carplay"
+  ],
+  "highlights": [
+   "Expected L2 ADAS",
+   "New 1.2L Z12E petrol engine",
+   "Ventilated front seats and electronic parking brake",
+   "Revised styling and interior upgrades"
+  ],
+  "weaknesses": [
+   "Expected price increase over current model"
+  ],
+  "serviceCost": null,
+  "resale": null,
+  "network": null,
+  "wiki": "Suzuki Fronx",
+  "oemUrl": null,
+  "sources": [
+   "https://www.carwale.com/maruti-suzuki-cars/fronx-facelift/",
+   "https://www.six.ind.in/new-cars/maruti-suzuki/fronx-facelift",
+   "https://www.zigwheels.com/maruti-suzuki-cars/fronx-facelift/",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcHNcIGW1BLMYfMvcWNtJxTQtewRJHO6f2_wuL4hA2CkhcvjWhpizhEMjf9Yf-l5G1MDWPiW15Mpeo7CGZNdAFQFsaUkWpSVyig5w-VApXKV4RB5GcgWo30Et8erh1TMSFMmP63c_TgbRBQxxyotA-DFD2qX2IdWqIfzS0gVMlHhBtchycDODGzO71ip1UJIlqmPw_A==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfcmk7gPTEqW_rckZxeRQZIFktwoOeClS9QZHDOZiegf9oJccYJwXL2Nt-COUj1xYvfGUWm3b7aIUNcb3VumvP0CM42Gq3U06Wmf_vLc9wwHbZBLIlZH3GNtRtC3wT3TWXkFbSNDsFrTFAYGgivJ9WaHgYIbt10AntFFe3mH5ic5ybzO8xOvAjL-4C9X6--g2s=",
+   "https://www.rushlane.com/2027-maruti-fronx-facelift-interiors-spied-more-features-confirmed-12561937.html",
+   "https://www.carlelo.com/news/2027-maruti-fronx-facelift-top-5-changes",
+   "https://www.cardekho.com/maruti/fronx",
+   "https://www.team-bhp.com/new-cars/maruti-suzuki/fronx/",
+   "https://www.cardekho.com/news/general/new-maruti-suzuki-fronx-facelift-spied-all-the-changes-explained-in-detail-36889.htm",
+   "https://www.autocarindia.com/cars/maruti-suzuki/fronx-facelift/price-in-baruipur",
+   "https://www.autocarindia.com/cars/maruti-suzuki/fronx-facelift/turbo-petrol-at",
+   "https://www.team-bhp.com/news/maruti-suzuki-fronx-facelift-spied-feature-updates",
+   "https://auto.hindustantimes.com/auto/cars/maruti-suzuki-fronx-facelift-spotted-testing-likely-to-get-new-engine-41795684722600.html",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsQRTD__J8_O1O3v1EUfrxbX0RM0OfLGAc_t4tDo8QDxA-6Yok5S-GPuGlsLxsym78sL0V9J5bNG0sEeYAUXgaXM5hc1N_A0jsdClo93NndmA3_JCVZShnQiUMAD5mUA26epreQ8hbE1IEDXnrlhYQOJ9aLc0A3jNTy5Cl7n_Z17AS9nZwzTA3yMTh_x1i2DUinUp2bo22xCDWe5wc6_wbtdYZgryNlWRr6OZMYTvQJ7q33uZQ-rZE49oUhlgGvP-5RhC_qYw=",
+   "https://www.indiacarnews.com/news/upcoming-maruti-rs-7-lakh-suv-to-get-adas-ventilated-seats-more-69383/",
+   "https://www.livemint.com/auto-news/maruti-fronx-facelift-spotted-with-new-cabin-features-updated-engine-safety-upgrades-what-buyers-can-expect-11795582115816.html",
+   "https://www.carwale.com/maruti-suzuki-cars/fronx/",
+   "https://www.autox.com/new-cars/maruti-suzuki/fronx-facelift/",
+   "https://www.youtube.com/watch?v=KhReZ404jXw"
+  ],
+  "verifiedOn": "2026-11"
+ },
+ {
+  "id": "audi-rs5-sportback",
+  "brand": "Audi",
+  "model": "RS5 Sportback",
+  "body": "sedan",
+  "segment": "luxury",
+  "launched": "2021-08",
+  "lastUpdate": null,
+  "price": {
+   "min": 10400000,
+   "max": 11300000
+  },
+  "seats": [
+   5
+  ],
+  "dims": {
+   "length": 4783,
+   "width": 1866,
+   "height": 1409,
+   "wheelbase": 2832,
+   "groundClearance": 135,
+   "boot": 465,
+   "kerbWeight": 1865,
+   "fuelTank": 58,
+   "turningRadius": null
+  },
+  "safety": {
+   "agency": "EuroNCAP",
+   "adult": 5,
+   "child": 5,
+   "year": 2023,
+   "airbagsStd": 6,
+   "airbagsMax": 6,
+   "esc": true,
+   "adas": "L2"
+  },
+  "powertrains": [
+   {
+    "engine": "2.9L Bi-Turbo TFSI V6",
+    "cc": 2894,
+    "powerPs": 450,
+    "torqueNm": 600,
+    "transmissions": [
+     "automatic"
+    ],
+    "efficiency": 10.8,
+    "batteryKwh": null,
+    "priceFrom": 10400000,
+    "fuel": "petrol"
+   }
+  ],
+  "variants": [
+   {
+    "name": "Sportback",
+    "fuel": "petrol",
+    "transmission": "AT",
+    "price": 10400000
+   }
+  ],
+  "features": [
+   "Matrix LED Headlights",
+   "Audi Virtual Cockpit Plus",
+   "MMI Navigation plus with MMI touch",
+   "Panoramic Glass sunroof",
+   "Front Sports seats with massage function",
+   "3-zone climate control",
+   "Alcantara leather upholstery",
+   "Quattro all-wheel drive",
+   "Cruise control",
+   "360-degree camera",
+   "ventilated-seats",
+   "Apple CarPlay",
+   "ADAS",
+   "19-inch alloy wheels"
+  ],
+  "highlights": [
+   "Powerful 2.9L twin-turbo V6 engine",
+   "0-100 km/h in 3.9 seconds",
+   "Quattro all-wheel drive",
+   "Everyday usability with performance",
+   "Sportback body style"
+  ],
+  "weaknesses": [
+   "High price tag",
+   "Steep maintenance costs",
+   "Lower fuel economy",
+   "Low ground clearance",
+   "Stiff ride"
+  ],
+  "serviceCost": 4,
+  "resale": 2,
+  "network": 2,
+  "wiki": "Audi RS5",
+  "oemUrl": null,
+  "sources": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ7BmnsqywH1UgjDxo02X29k9p4-di4xrfvFNVpO10wyCtbmEJ31NgfLuyGRszuBFPUd11RDtY3bJcHiFr15BmD4W1sRjbwc2xPrWquEYCoYoKiFAKWlbUtsPqxrS-tYe4uZCogbiHAksoOAE=",
+   "https://carhp.in/cars/audi/rs5",
+   "https://www.carwale.com/audi-cars/rs5/sportback/",
+   "https://www.drivespark.com/cars/audi/rs5/sportback/",
+   "https://www.evoindia.com/article/audi-rs5-sportback-launched",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHltTCQvSgOzwcPknoIS3assKky6y0UNipnYokNEn42b1DzfWAIfVp8Pb1R2S9sYUFxSxYvDEC5l6S6WodPtKyNW9VNnQHrzt41f3WaMMJdbj5gsNJ6NMVJ_-6VE1ECxuJoWX6VXJEUS-upby4Tieavx6HYYRNw",
+   "https://www.cars24.com/new-cars/audi/rs5/specifications/",
+   "https://autos.maxabout.com/cars/audi/rs5",
+   "https://www.autocarindia.com/car-news/2021-audi-rs5-india-launch-on-august-9-comes-as-a-4-door-sportback-421604",
+   "https://www.thehindu.com/life-and-style/motoring/2021-audi-rs5-sportback-india-launch-on-august-9/article35699347.ece",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLwVY7OuKlz-ndD9KU1kdJL-2q9Buy8nn7PCDE2OOYYvIWll5eOOjo1ci5Dk0WF_zsdfet8wVTnVs5ffyWOKMUh2ncPhhJsvAWbi5LknlDEZBx3Y5Z_VDZSbRrfmlDgfySZ-Zock4I-lE=",
+   "https://www.team-bhp.com/new-cars/audi/rs5/price-in-new-delhi/",
+   "https://www.carandbike.com/news/2021-audi-rs5-india-launch-date-confirmed-2500334",
+   "https://thisweekindia.news/audi-india-launches-its-strong-and-striking-audi-rs-5-sportback-in-india/",
+   "https://auto.hindustantimes.com/auto/cars/audi-rs-5-sportback-to-launch-in-india-tomorrow-things-to-know-41628411167108.html",
+   "https://www.cartrade.com/news/2021-audi-rs5-sportback-to-be-launched-in-india-on-9-august/",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1BEoj8kaL-BLK_kC1KTNuH4FK6-W-oKupKNz5GDf0Cd0NK1W2bp1qNdV_QJ7s5uZBQihtNHwK4Sal6SkxBeVdFsZe32w9eVJozdDbrLg7S1xo_n8qDwBNKmTW3TTyhMIUjvOdFZYh",
+   "https://www.carbike360.com/cars/audi/rs5/sportback",
+   "https://www.cardekho.com/carmodels/Audi/Audi_RS5",
+   "https://ackodrive.com/cars/audi-rs5/",
+   "https://www.cardekho.com/audi/audi-rs5-specifications.htm",
+   "https://www.team-bhp.com/new-cars/audi/rs5/specifications/",
+   "https://www.carandbike.com/audi-cars/rs5/specifications",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf1CJrq0vyT_Akn-pnVHGbe1ccLhO7ftjGImC0dCnwWqt_zUm627xSKUeBt7EcPs_ayvEy8ZzVFZqJDMMXWqH96r6tkg9o1K97lqrtNxDbhDYAmOkPntatwrg4aRF2vtQS_guDCEaNlrN0aIoBqvLiAXL4n3dYvzGEU7M4CRk2T2FwsQ=",
+   "https://www.zigwheels.com/audi-cars/rs5/specifications/",
+   "https://www.yallamotor.com/news/2025-audi-rs5-sportback-safety-ratings-and-features-35025",
+   "https://vahandetails.com/cars/audi/rs5",
+   "https://www.autox.com/new-cars/audi/rs5/safety-rating/",
+   "https://www.cartrade.com/audi-cars/rs5/faqs/what-is-the-boot-space-of-audi-rs5/",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMgJ1diZclgkGUt-mydxkpO6mxTNfqTvQDMS2MfeJFYUs2iIx1swFNdOss6CnXgPT8aUOoA_pkR_2l4qcP4vq2tqltIhtDrOYAJ0CEDxE6xcs0zolAMk1LOwAF7vL8fXafMmrL5TFPCDfcAgpKMEMDJzQ==",
+   "https://www.cartrade.com/audi-cars/rs5/sportback/",
+   "https://www.six.ind.in/new-cars/audi/rs5",
+   "https://auto.hindustantimes.com/auto/cars/audi-rs-5-sportback-launched-at-rs-1-04-crore-check-out-details-here-41628487785796.html"
   ],
   "verifiedOn": "2026-11"
  }
