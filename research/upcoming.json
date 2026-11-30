@@ -1,15 +1,5 @@
 [
   {
-    "id": "mini-cooper-se", "brand": "MINI", "model": "Cooper SE (2nd gen)", "body": "hatchback",
-    "expected": "2026-11", "price": null,
-    "fuels": ["ev"], "status": "confirmed",
-    "rivals": ["bmw-ix1", "byd-atto-3", "mg-cyberster"],
-    "waitAdvice": "If you want a small premium EV, the new-generation Cooper SE launches on 27 Nov alongside a Paul Smith Edition. Wait for the price; the old model sold for about ₹53–55L.",
-    "notes": "Launch reported for 27 Nov 2026. Global spec: 54.2 kWh, 218 hp / 330 Nm front motor, 402 km WLTP, 95 kW DC charging. No India price announced yet.",
-    "wiki": "Mini Hatch",
-    "sources": ["https://www.autocarindia.com/car-news/upcoming-car-launches-in-november-2026-441173", "https://www.timesdrive.in/news/new-mini-cooper-se-india-launch-on-november-27-expected-price-range-battery-features-and-more-article-156449342"]
-  },
-  {
     "id": "tata-safari-ev", "brand": "Tata", "model": "Safari EV", "body": "suv",
     "expected": "2026-Q4", "price": { "min": null, "max": null },
     "fuels": ["ev"], "status": "confirmed",
@@ -18,16 +8,6 @@
     "notes": "Part of Tata's FY2027 plan. Expected to carry over the Harrier EV's 65/75 kWh packs and RWD/AWD layouts. It missed the Diwali 2026 window; as of 7 Nov 2026 Tata had given no date, and newer reports point to early 2027. Aggregator price guess is about ₹32L.",
     "wiki": null,
     "sources": ["https://www.autocarindia.com/car-news/tata-to-launch-2-new-models-4-facelifts-in-fy2027-439754", "https://www.carlelo.com/news/tata-safari-ev-7-seater-launching-by-diwali-2026", "https://www.carlelo.com/news/next-gen-tata-nexon-and-safari-ev-launch-expected-in-early-2027"]
-  },
-  {
-    "id": "toyota-innova-hycross", "brand": "Toyota", "model": "Innova Hycross facelift", "body": "mpv",
-    "expected": "2026-11", "price": { "min": 2000000, "max": 3500000 },
-    "fuels": ["petrol", "strong-hybrid"], "status": "confirmed",
-    "rivals": ["kia-carens-clavis", "mahindra-xuv-7xo", "maruti-invicto", "tata-safari"],
-    "waitAdvice": "If you're about to book an Innova Hycross, wait about three weeks: the facelift is reported for 25 Nov 2026 with a new nose and a 12.3-inch screen. Don't take pre-facelift stock without a big discount.",
-    "notes": "Autocar India (3 Nov 2026) reports a 25 Nov launch; other outlets say 26 Nov. Toyota had not officially announced the date. Already launched in Indonesia. Expected: new grille, headlamps and bumpers, 12.3-inch touchscreen, 12.3-inch digital cluster on hybrids, and possibly a flex-fuel (E30+) strong hybrid. Price range is Autocar India's estimate. The Maruti Invicto will likely follow.",
-    "wiki": "Toyota Innova",
-    "sources": ["https://www.autocarindia.com/car-news/toyota-innova-hycross-facelift-to-launch-on-november-25-441225", "https://carhp.in/car-news/toyota-innova-hycross-facelift-to-launch-on-november-26-flex-fuel-hybrid-expected", "https://www.autocarindia.com/car-news/updated-toyota-innova-hycross-launched-in-indonesia-441193"]
   },
   {
     "id": "volkswagen-virtus-facelift", "brand": "Volkswagen", "model": "Virtus facelift", "body": "sedan",
@@ -98,16 +78,6 @@
     "notes": "Spied testing. Listings say mid-Dec 2026 at ₹14–17L (earlier expected Nov 2025). As of 7 Nov 2026 there was no Citroen announcement; the latest Basalt news is the petrol X Comfort Edition (Jul 2026).",
     "wiki": null,
     "sources": ["https://www.carwale.com/citroen-cars/basalt-ev/"]
-  },
-  {
-    "id": "maruti-fronx-facelift", "brand": "Maruti Suzuki", "model": "Fronx facelift", "body": "compact-suv",
-    "expected": "2026-Q4", "price": { "min": 700000, "max": 1200000 },
-    "fuels": ["petrol", "cng"], "status": "testing",
-    "rivals": ["tata-nexon", "hyundai-venue", "kia-sonet", "toyota-urban-cruiser-taisor", "maruti-brezza"],
-    "waitAdvice": "If you're about to buy a Fronx, the facelift is listed for Nov 2026 and is due by Mar 2027 at the latest. Wait, or demand a big discount on current stock.",
-    "notes": "Maruti had not announced a date as of 30 Oct 2026 (91wheels). Listings say Nov 2026; IndiaTV/Carlelo say by Mar 2027. Expected ADAS and styling updates. The strong hybrid follows separately (see maruti-fronx-hybrid).",
-    "wiki": "Suzuki Fronx",
-    "sources": ["https://www.v3cars.com/upcoming-cars", "https://www.91wheels.com/news/maruti-fronx-facelift-coming-soon-3-cylinder-engine-updated-features-and-more", "https://www.indiatvnews.com/auto/maruti-suzuki-brezza-fronx-and-grand-vitara-facelifts-to-launch-by-march-2027-what-to-expect-2026-06-12-1044623"]
   },
   {
     "id": "maruti-fronx-hybrid", "brand": "Maruti Suzuki", "model": "Fronx Strong Hybrid", "body": "compact-suv",
@@ -461,31 +431,6 @@
     "wiki": null,
     "sources": [
       "https://www.team-bhp.com/news/jlr-launch-its-first-evs-key-growth-market-india-2027"
-    ]
-  },
-  {
-    "id": "audi-rs5-sportback",
-    "brand": "Audi",
-    "model": "RS5 Sportback",
-    "body": "sedan",
-    "expected": "2026-11",
-    "price": {
-      "min": 10400000,
-      "max": null
-    },
-    "fuels": [
-      "petrol"
-    ],
-    "status": "confirmed",
-    "rivals": [
-      "bmw-3-series-lwb",
-      "mercedes-benz-c-class"
-    ],
-    "waitAdvice": "The Audi RS5 Sportback is now available for purchase.",
-    "notes": "The Audi RS5 Sportback was launched in India on November 13, 2026, for ₹1.04 crore.",
-    "wiki": "Audi RS 5",
-    "sources": [
-      "https://www.evoindia.com/article/ford-mustang-cobra-returns-for-2027-what-we-know"
     ]
   }
 ]
