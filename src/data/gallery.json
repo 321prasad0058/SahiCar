@@ -27,6 +27,10 @@
    "src": "/cars/gallery/tata-curvv/1-motion.webp",
    "video": "/cars/gallery/tata-curvv/1-motion.mp4",
    "caption": "In motion: the full-width light bar switching on"
+  },
+  {
+   "src": "/cars/gallery/tata-curvv/2-city-sunset.webp",
+   "caption": "On a city flyover at sunset"
   }
  ],
  "mercedes-benz-glc-electric": [
@@ -67,6 +71,74 @@
   {
    "src": "/cars/gallery/mercedes-benz-glc-electric/8-boot.webp",
    "caption": "570-litre boot"
+  },
+  {
+   "src": "/cars/gallery/mercedes-benz-glc-electric/9-mumbai-night.webp",
+   "caption": "By the sea at night, Mumbai skyline behind"
+  },
+  {
+   "src": "/cars/gallery/mercedes-benz-glc-electric/10-charging.webp",
+   "caption": "Plugged in at a DC fast charger"
+  },
+  {
+   "src": "/cars/gallery/mercedes-benz-glc-electric/11-sea-link.webp",
+   "caption": "Crossing the Bandra–Worli Sea Link at sunset"
+  }
+ ],
+ "honda-0-alpha": [
+  {
+   "src": "/cars/gallery/honda-0-alpha/1-motion.webp",
+   "video": "/cars/gallery/honda-0-alpha/1-motion.mp4",
+   "caption": "The full-width light bar and the new illuminated H emblem"
+  },
+  {
+   "src": "/cars/gallery/honda-0-alpha/2-drive-motion.webp",
+   "video": "/cars/gallery/honda-0-alpha/2-drive-motion.mp4",
+   "caption": "Built in Tapukara, Rajasthan, Honda's first made-in-India EV"
+  },
+  {
+   "src": "/cars/gallery/honda-0-alpha/4-rear.webp",
+   "caption": "Rear: U-shaped LED tail lamps and HONDA lettering on the glass"
+  },
+  {
+   "src": "/cars/gallery/honda-0-alpha/5-colours.webp",
+   "caption": "Seven colours, including Nordic Forest Pearl green"
+  },
+  {
+   "src": "/cars/gallery/honda-0-alpha/6-dashboard.webp",
+   "caption": "Dashboard: 12.9-inch touchscreen and 10.25-inch digital cluster"
+  },
+  {
+   "src": "/cars/gallery/honda-0-alpha/7-boot.webp",
+   "caption": "548-litre boot, 1,220 litres with the rear seats folded"
+  },
+  {
+   "src": "/cars/gallery/honda-0-alpha/8-charging.webp",
+   "caption": "90 kW DC fast charging: 15–80% in about 32 minutes"
+  }
+ ],
+ "tata-harrier-ev": [
+  {
+   "src": "/cars/gallery/tata-harrier-ev/1-city-sunset.webp",
+   "caption": "On a city flyover at sunset"
+  }
+ ],
+ "tata-sierra": [
+  {
+   "src": "/cars/gallery/tata-sierra/1-marine-drive.webp",
+   "caption": "On Mumbai's Marine Drive at sunset"
+  }
+ ],
+ "tata-sierra-ev": [
+  {
+   "src": "/cars/gallery/tata-sierra-ev/1-marine-drive.webp",
+   "caption": "On Mumbai's Marine Drive at sunset"
+  }
+ ],
+ "tata-nexon": [
+  {
+   "src": "/cars/gallery/tata-nexon/1-highway-night.webp",
+   "caption": "On the highway at night"
   }
  ]
 }

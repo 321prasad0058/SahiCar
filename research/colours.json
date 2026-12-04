@@ -5682,5 +5682,47 @@
   "source": "https://www.motorbeam.com/mercedes-benz-glc-electric-launched-india-price-range-specifications/",
   "sourceType": "aggregator",
   "checked": "2026-11-14"
+ },
+ "honda-0-alpha": {
+  "colours": [
+   {
+    "name": "Moonlit White Pearl",
+    "hex": "#f4f4f2",
+    "hexEstimated": true
+   },
+   {
+    "name": "Crystal Black Pearl",
+    "hex": "#000000"
+   },
+   {
+    "name": "Meteoroid Gray Metallic",
+    "hex": "#535c61"
+   },
+   {
+    "name": "Lunar Silver Metallic",
+    "hex": "#afafae"
+   },
+   {
+    "name": "Obsidian Blue Pearl",
+    "hex": "#424f83"
+   },
+   {
+    "name": "Nordic Forest Pearl",
+    "hex": "#3a645f"
+   },
+   {
+    "name": "Radiant Red Metallic",
+    "hex": "#ed121b"
+   },
+   {
+    "name": "Moonlit White Pearl with Crystal Black Pearl Roof",
+    "hex": "#f4f4f2",
+    "roof": "#000000",
+    "hexEstimated": true
+   }
+  ],
+  "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/All%20New%20Electric%20SUV%20Honda%20ALPHA_2Dec26_new.pdf",
+  "sourceType": "maker",
+  "checked": "2026-12-04"
  }
 }

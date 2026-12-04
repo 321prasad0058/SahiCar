@@ -260,16 +260,6 @@
     "sources": ["https://www.carlelo.com/news/kia-to-launch-two-new-suvs-in-2027-next-sonet-and-seltos-hybrid", "https://autocarpro.in/feature/exclusive-kia-india-plans-six-new-models-including-a-c-segment-suv-by-2027-124406"]
   },
   {
-    "id": "honda-0-alpha", "brand": "Honda", "model": "Alpha (0 Alpha) EV", "body": "suv",
-    "expected": "2027-Q1", "price": { "min": 1700000, "max": 2200000 },
-    "fuels": ["ev"], "status": "confirmed",
-    "rivals": ["hyundai-creta-electric", "maruti-e-vitara", "tata-curvv-ev", "mahindra-be-6", "mg-windsor-ev"],
-    "waitAdvice": "If you're a Honda loyalist eyeing a mid-size EV, the production model is revealed on 2 Dec 2026, with sales expected in 2027. Wait for its battery, range and price before you commit to a rival.",
-    "notes": "Honda Cars India confirmed the name 'Alpha' and a 2 Dec 2026 world premiere in India. It is built in India for domestic sales and export. The reveal is not a price announcement; bookings, battery and range are not yet announced. Price is an aggregator estimate.",
-    "wiki": "Honda 0 Series",
-    "sources": ["https://www.autocarindia.com/car-news/honda-0-alpha-india-debut-on-december-2-441046", "https://www.electrive.com/2026/11/04/honda-announces-alpha-ev-in-india-effectively-scrapping-0-series/", "https://www.businesstoday.in/auto/story/honda-0-alpha-ev-coming-in-2027-new-details-about-range-size-and-features-560858-2026-10-11"]
-  },
-  {
     "id": "nissan-7-seater-suv", "brand": "Nissan", "model": "Tekton-based 7-seater SUV", "body": "suv",
     "expected": "2027-Q1", "price": { "min": null, "max": null },
     "fuels": ["petrol", "strong-hybrid"], "status": "confirmed",
