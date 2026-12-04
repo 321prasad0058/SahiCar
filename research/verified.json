@@ -6923,5 +6923,15 @@
    "reason": "Only variant: 106kWh dual-motor AWD with 625km WLTP range, 9 airbags, ADAS and 14.5-inch touchscreen",
    "source": "https://ackodrive.com/news/volvo-ex-90-electric-three-row-suv-launched-in-india-at-1-26-crore/"
   }
+ },
+ "honda-0-alpha": {
+  "valueVariant": {
+   "name": "Pro",
+   "fuel": "ev",
+   "transmission": "AT",
+   "price": 1999000,
+   "reason": "For ₹1 lakh over Core it adds the 360° camera, blind-spot information, rear cross-traffic alert, front parking sensors, leatherette seats and an auto-dimming mirror; Ultra's extras (ventilated seats, V2L, wireless charger, kick-open tailgate) are nice but not essential",
+   "source": "https://www.hondacarindia.com/web-data/brochures/pdfs/All%20New%20Electric%20SUV%20Honda%20ALPHA_2Dec26_new.pdf"
+  }
  }
 }

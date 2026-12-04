@@ -348,10 +348,9 @@
   "ai": true
  },
  "tata-punch-ev": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/4th_International_Auto_Show%2C_Bangalore_%282025%29_107.jpg/960px-4th_International_Auto_Show%2C_Bangalore_%282025%29_107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_107.jpg",
-  "artist": "Gpkp",
-  "license": "CC BY-SA 4.0"
+  "src": "/cars/ai/tata-punch-ev.webp",
+  "page": "",
+  "ai": true
  },
  "tata-nexon-ev": {
   "src": "/cars/ai/tata-nexon-ev.webp",
@@ -790,5 +789,10 @@
  "audi-rs5-sportback": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Audi_A5_B10_DSC_7314.jpg/960px-Audi_A5_B10_DSC_7314.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "page": "https://en.wikipedia.org/wiki/Audi_A5"
+ },
+ "honda-0-alpha": {
+  "src": "/cars/ai/honda-0-alpha.webp",
+  "page": "",
+  "ai": true
  }
 }

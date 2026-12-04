@@ -11821,5 +11821,115 @@
    "https://auto.hindustantimes.com/auto/cars/audi-rs-5-sportback-launched-at-rs-1-04-crore-check-out-details-here-41628487785796.html"
   ],
   "verifiedOn": "2026-11"
+ },
+ {
+  "id": "honda-0-alpha",
+  "brand": "Honda",
+  "model": "Alpha",
+  "body": "suv",
+  "segment": "C",
+  "launched": "2026-12",
+  "lastUpdate": null,
+  "price": {
+   "min": 1899000,
+   "max": 2099000
+  },
+  "seats": [
+   5
+  ],
+  "dims": {
+   "length": 4359,
+   "width": 1810,
+   "height": 1585,
+   "wheelbase": 2660,
+   "groundClearance": 220,
+   "boot": 548,
+   "kerbWeight": 1625,
+   "fuelTank": null,
+   "turningRadius": 5.5
+  },
+  "safety": {
+   "agency": "none",
+   "adult": null,
+   "child": null,
+   "year": null,
+   "airbagsStd": 6,
+   "airbagsMax": 6,
+   "esc": true,
+   "adas": "L2"
+  },
+  "powertrains": [
+   {
+    "fuel": "ev",
+    "engine": "Front PMSM, 51.3 kWh LFP",
+    "cc": null,
+    "powerPs": 165,
+    "torqueNm": 196,
+    "transmissions": [
+     "single-speed"
+    ],
+    "efficiency": 502,
+    "batteryKwh": 51.3,
+    "priceFrom": 1899000
+   }
+  ],
+  "variants": [
+   {
+    "name": "Core",
+    "fuel": "ev",
+    "transmission": "AT",
+    "price": 1899000
+   },
+   {
+    "name": "Pro",
+    "fuel": "ev",
+    "transmission": "AT",
+    "price": 1999000
+   },
+   {
+    "name": "Ultra",
+    "fuel": "ev",
+    "transmission": "AT",
+    "price": 2099000
+   }
+  ],
+  "features": [
+   "6-airbags",
+   "adas",
+   "cruise",
+   "wireless-carplay",
+   "360-camera",
+   "ventilated-seats",
+   "v2l",
+   "wireless-charger",
+   "powered-tailgate",
+   "connected-car",
+   "electronic-parking-brake",
+   "rear-ac-vents",
+   "isofix"
+  ],
+  "highlights": [
+   "Level 2 ADAS on every variant, even the base Core",
+   "548-litre boot, 220 mm ground clearance",
+   "502 km claimed range (ARAI), 15–80% DC charge in about 32 min",
+   "10-year / 2 lakh km transferable battery warranty"
+  ],
+  "weaknesses": [
+   "No sunroof, powered seats or dual-zone AC",
+   "Single 51.3 kWh battery, smaller than most rivals",
+   "Not crash-tested yet",
+   "No spare wheel (puncture kit)"
+  ],
+  "serviceCost": 2,
+  "resale": 3,
+  "network": 3,
+  "wiki": "Honda 0 Series",
+  "oemUrl": "https://www.hondacarindia.com/honda-alpha",
+  "sources": [
+   "https://www.hondacarindia.com/web-data/brochures/pdfs/All%20New%20Electric%20SUV%20Honda%20ALPHA_2Dec26_new.pdf",
+   "https://www.hondacarindia.com/honda-alpha",
+   "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472"
+  ],
+  "verifiedOn": "2026-12"
  }
 ]
