@@ -18,6 +18,14 @@ export function sampleAnswer(prompt) {
       wiki: 'Denza D9', sources: ['https://www.autocarpro.in/news/byds-luxury-brand-denza-to-debut-in-india-on-november-13-135455'],
     }
   }
+  if (prompt.includes('launch news story')) {
+    return {
+      title: 'Denza D9 launched in India at ₹85 lakh: price, range and what you get',
+      description: "BYD's luxury brand Denza has launched the D9 electric MPV in India at ₹85–90 lakh (ex-showroom), with a 103 kWh battery and seven seats.",
+      body: [{ p: 'Denza launched the D9 electric MPV in India on 13 November 2026.' }, { h2: 'Denza D9 price' }, { ul: ['Premium: ₹85 lakh', 'Flagship: ₹90 lakh'] }, { h2: 'Battery and range' }, { p: '103 kWh battery, 520 km claimed range.' }],
+      sources: ['https://www.autocarpro.in/news/byds-luxury-brand-denza-to-debut-in-india-on-november-13-135455'],
+    }
+  }
   if (prompt.includes('officially announced')) {
     return [
       { id: 'sample-motors-aurora', brand: 'Sample Motors', model: 'Aurora EV', body: 'suv', expected: '2027-03', price: { min: 1500000, max: 2200000 }, fuels: ['ev'], status: 'confirmed', rivals: ['hyundai-creta-electric', 'tata-curvv-ev'], waitAdvice: 'If you are shopping for a Creta Electric, it may be worth seeing this first.', notes: 'A made-up car, to show how a new announcement without photos looks in the report.', wiki: null, sources: ['https://www.carwale.com/upcoming-cars/'] },

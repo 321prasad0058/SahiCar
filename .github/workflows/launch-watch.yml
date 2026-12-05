@@ -1,0 +1,118 @@
+# Every morning: has a tracked upcoming car launched? If so, move it into the car list, draft its launch news story,
+# rebuild and check the data, open a pull request and email it. Merging publishes everything at once (deploy.yml):
+# the car page, the news story, its comparisons, the push alert, Google/Bing notifications and the "just launched"
+# links. Nothing goes live until a person merges. Days with no launch send nothing.
+name: Launch watch
+
+on:
+  schedule:
+    # 07:37 IST, with a backup at 12:19 IST in case GitHub drops the first (odd minutes: round times are busiest)
+    - cron: '7 2 * * *'
+    - cron: '49 6 * * *'
+  workflow_dispatch: # "Run workflow" button
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: launch-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HAS_MAIL: ${{ secrets.MAIL_USERNAME != '' }}
+    steps:
+      # a launch pull request already waiting for review: don't redraft it (that would overwrite any edits)
+      - name: Is a launch already waiting for approval?
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh pr list -R "$GITHUB_REPOSITORY" --head auto/launch-watch --state open --json number --jq length)
+          echo "waiting=$n" >> "$GITHUB_OUTPUT"
+          [ "$n" -gt 0 ] && echo "A launch pull request is already open: skipping today's check." || echo "No launch pull request open: checking."
+
+      - uses: actions/checkout@v4
+        if: steps.open.outputs.waiting == '0'
+
+      - uses: actions/setup-node@v4
+        if: steps.open.outputs.waiting == '0'
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+        if: steps.open.outputs.waiting == '0'
+
+      - name: Check for launches (Gemini + Google Search)
+        id: research
+        if: steps.open.outputs.waiting == '0'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -o pipefail
+          node scripts/weekly-update.mjs --launch-only | tee research.log
+          echo "changes=$(grep -o 'weekly-update: [0-9]*' research.log | grep -o '[0-9]*$')" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild the site data and check it
+        if: steps.research.outputs.changes != '' && steps.research.outputs.changes != '0'
+        run: |
+          npm run data
+          npm run test:engine
+          npx tsc -b
+          node scripts/build-sitemap.mjs
+
+      - name: Open the pull request
+        id: pr
+        if: steps.research.outputs.changes != '' && steps.research.outputs.changes != '0'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/launch-watch
+          delete-branch: true
+          title: 'New launch: ready to publish'
+          body-path: weekly-summary.md
+          commit-message: 'launch: new car and launch story'
+          author: Prasad Alai <110602321+321prasad0058@users.noreply.github.com>
+          committer: Prasad Alai <110602321+321prasad0058@users.noreply.github.com>
+          add-paths: |
+            research/*.json
+            src/data/*.json
+            public/sitemap.xml
+          assignees: 321prasad0058
+          labels: launch
+
+      - name: Check the mail login
+        if: steps.pr.outputs.pull-request-url != '' && env.HAS_MAIL == 'true'
+        env:
+          RAW_USER: ${{ secrets.MAIL_USERNAME }}
+          RAW_PASS: ${{ secrets.MAIL_PASSWORD }}
+          RAW_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          u="$(printf '%s' "$RAW_USER" | tr -d '[:space:]')"
+          p="$(printf '%s' "$RAW_PASS" | LC_ALL=C tr -cd 'A-Za-z')"
+          t="$(printf '%s' "$RAW_TO" | tr -d '[:space:]')"
+          echo "::add-mask::$p"
+          { echo "MAIL_USER=$u"; echo "MAIL_PASS=$p"; echo "MAIL_DEST=$t"; } >> "$GITHUB_ENV"
+
+      - name: Email it
+        if: steps.pr.outputs.pull-request-url != '' && env.HAS_MAIL == 'true'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ env.MAIL_USER }}
+          password: ${{ env.MAIL_PASS }}
+          to: ${{ env.MAIL_DEST }}
+          from: SahiCar launch watch <${{ env.MAIL_USER }}>
+          subject: 'SahiCar: a new car launched, approve to publish'
+          body: |
+            A tracked car has launched. Its car page and launch story are ready:
+            ${{ steps.pr.outputs.pull-request-url }}
+
+            Read the story in the pull request, then merge to publish. Merging also tells Google and Bing,
+            points the Instagram and YouTube links at the story for 7 days and sends the push alert.

@@ -52,6 +52,20 @@ jobs:
         continue-on-error: true
         run: node scripts/indexnow.mjs
 
+      # launch stories: ping the WebSub hub for our RSS feed (feed readers and Google hear about a new story at once)
+      - name: Ping the news feed hub
+        if: env.HAS_SA == 'true' && github.event_name == 'push'
+        continue-on-error: true
+        run: curl -fsS -o /dev/null -w "WebSub: %{http_code}\n" -d hub.mode=publish -d hub.url=https://sahicar-in.web.app/news.xml https://pubsubhubbub.appspot.com/
+
+      # Google: re-submit the sitemaps through the Search Console API (skips itself until the GSC_SA secret is set)
+      - name: Re-submit sitemaps to Google
+        if: env.HAS_SA == 'true' && github.event_name == 'push'
+        continue-on-error: true
+        env:
+          GSC_SA: ${{ secrets.GSC_SA }}
+        run: node scripts/gsc-sitemaps.mjs
+
       # alerts: once the new data is live, tell subscribers about price changes on their saved cars and new launches
       # (skips itself when the car data didn't change, or when the push secrets aren't set)
       - name: Send alerts about what changed

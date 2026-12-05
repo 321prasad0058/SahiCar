@@ -7,3 +7,4 @@ Disallow: /dev/
 Disallow: /shell.html
 
 Sitemap: https://sahicar-in.web.app/sitemap.xml
+Sitemap: https://sahicar-in.web.app/news-sitemap.xml

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>SahiCar: new car launches, explained honestly</title>
+  <link>https://sahicar-in.web.app/news</link>
+  <description>New car launches in India: price, on-road cost, real range or mileage and the variant worth buying.</description>
+  <language>en-in</language>
+  <atom:link href="https://sahicar-in.web.app/news.xml" rel="self" type="application/rss+xml" />
+  <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <item><title>Honda ALPHA launched in India at ₹18.99 lakh: price, range, battery rent and which variant to buy</title><link>https://sahicar-in.web.app/news/honda-alpha-launched-price-range-battery-rent</link><guid isPermaLink="true">https://sahicar-in.web.app/news/honda-alpha-launched-price-range-battery-rent</guid><pubDate>Wed, 02 Dec 2026 03:30:00 GMT</pubDate><description>Honda's first EV in India, the ALPHA, is launched at ₹18.99–20.99 lakh (introductory, ex-showroom), or ₹10.89 lakh with battery rent at about ₹3.89/km. Range, charging, variants, on-road price and our pick.</description></item>
+</channel>
+</rss>

@@ -10,7 +10,9 @@
 // Everything it changed, with sources, goes to weekly-summary.md, which becomes the pull request description.
 // Nothing reaches the live site until a person reads that pull request and merges it.
 //
-// Flags: --dry-run  ask Gemini and print the summary, but write nothing
+// Flags: --launch-only  only step 1 (launches), and draft a news story for each launched car (src/data/news.json).
+//                       Run every morning by .github/workflows/launch-watch.yml, so a launch is ready to publish the same day.
+//        --dry-run  ask Gemini and print the summary, but write nothing
 //        --sample   use built-in sample answers instead of Gemini (implies --dry-run): a test of the report and email
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -22,6 +24,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const R = (p) => join(root, p)
 const SAMPLE = process.argv.includes('--sample')
 const DRY = SAMPLE || process.argv.includes('--dry-run')
+const LAUNCH_ONLY = process.argv.includes('--launch-only')
 const KEY = process.env.GEMINI_API_KEY?.trim() // a pasted secret often carries a newline or a space
 if (!KEY && !SAMPLE) {
   console.error('weekly-update: GEMINI_API_KEY is not set')
@@ -205,10 +208,10 @@ Answer: \`\`\`json { ...the entry... } \`\`\``).catch((e) => (summary.review.pus
   }
 }
 
-// 2. new announcements not tracked yet
-await sleep(6000)
+// 2. new announcements not tracked yet (not in a launch-only run)
+if (!LAUNCH_ONLY) await sleep(6000)
 const known = [...upcoming.map(upId), ...allCars().map(carId)].join(', ')
-const news = await ask(`${RULES}
+const news = LAUNCH_ONLY ? [] : await ask(`${RULES}
 Which NEW cars were officially announced, confirmed or revealed for an Indian launch in the last 7 days? Leave out anything whose id is already in this list: ${known}
 Answer: \`\`\`json
 [{"id": "brand-model", "brand": "", "model": "", "body": "suv", "expected": "YYYY-MM", "price": {"min": 0, "max": null}, "fuels": ["petrol"], "status": "confirmed|testing|rumoured", "rivals": ["<ids from the list above>"], "waitAdvice": "one sentence for a buyer", "notes": "what was announced, with dates", "wiki": "<exact English Wikipedia article title for this model, or null>", "sources": ["<url>"]}]
@@ -229,14 +232,14 @@ for (const n of Array.isArray(news) ? news : []) {
   summary.announced.push({ id, name: `${n.brand} ${n.model}`, expected: entry.expected, status: entry.status, price: entry.price, notes: entry.notes, advice: entry.waitAdvice, wiki: entry.wiki, sources: entry.sources })
 }
 
-// 3. prices: this week's slice of the car list
-await sleep(6000)
+// 3. prices: this week's slice of the car list (not in a launch-only run)
+if (!LAUNCH_ONLY) await sleep(6000)
 const cars = allCars()
 const week = Math.floor(Date.now() / (7 * 864e5))
 const per = 15
 const start = (week * per) % cars.length
-const slice = [...cars, ...cars].slice(start, start + per)
-const priced = await ask(`${RULES}
+const slice = LAUNCH_ONLY ? [] : [...cars, ...cars].slice(start, start + per)
+const priced = LAUNCH_ONLY ? [] : await ask(`${RULES}
 What is the current ex-showroom price range (lowest and highest variant) in India of each car below?
 ${slice.map((c) => `${carId(c)}: ${c.brand} ${c.model} (we have ${c.price.min}–${c.price.max})`).join('\n')}
 Answer: \`\`\`json
@@ -309,6 +312,37 @@ for (const a of summary.announced) {
 }
 for (const l of summary.launched) l.photo = photoOf(l.id) // already a car: a Wikimedia photo may show the old design
 for (const p of summary.prices) p.photo = photoOf(p.id)
+
+// ── launch stories: a short, factual news story for each car that launched, published with the car's page
+
+const newsPath = 'src/data/news.json'
+const newsList = JSON.parse(readFileSync(R(newsPath), 'utf8'))
+const drafted = []
+for (const l of [...summary.launched, ...summary.newCars]) {
+  if (newsList.some((n) => n.car === l.id)) continue
+  const car = allCars().find((c) => carId(c) === l.id)
+  await sleep(6000)
+  const story = await ask(`${RULES}
+Write a short, factual launch news story in plain English for Indian car buyers about the ${l.name}, launched in India on ${l.date ?? today}. Use only facts you found (launch date, ex-showroom prices per variant, engine or battery, claimed mileage or range, key features, what is missing, deliveries). No hype, no guesses; leave out anything you could not confirm. 350-550 words.
+Answer: \`\`\`json
+{"title": "<70-110 chars: '<Brand Model> launched in India at ₹X lakh: price, …'>", "description": "<one sentence, 140-170 chars>", "body": [{"p": "<opening paragraph>"}, {"h2": "<Brand Model> price"}, {"ul": ["<Variant>: ₹X lakh"]}, {"h2": "…"}, {"p": "…"}], "sources": ["<url>"]}
+\`\`\``).catch((e) => (summary.review.push(`Couldn't draft the launch story for ${l.name}: ${e.message}`), null))
+  const ok = story && typeof story.title === 'string' && story.title.length > 20 && typeof story.description === 'string' && Array.isArray(story.body) && story.body.length >= 3 && story.sources?.some(isUrl)
+    && story.body.every((b) => (typeof b.p === 'string') || (typeof b.h2 === 'string') || (Array.isArray(b.ul) && b.ul.every((x) => typeof x === 'string')))
+  if (!ok) { summary.review.push(`Launch story for ${l.name} needs writing by hand (Gemini's draft was unusable).`); continue }
+  const img = images[l.id]
+  const entry = {
+    slug: slug(`${l.name} launched price`).slice(0, 80), title: story.title, description: story.description,
+    date: (l.date ?? today).slice(0, 10), updated: today, car: l.id,
+    image: img?.ai ? img.src : null, youtube: null,
+    rivals: [], body: story.body.map((b) => (b.ul ? { ul: b.ul } : b.h2 ? { h2: b.h2 } : { p: b.p })), sources: story.sources.filter(isUrl),
+  }
+  if (car && !entry.body.some((b) => b.p?.includes('SahiCar'))) entry.body.push({ p: `See the ${l.name}'s on-road price for your city, its best-value variant and our verdict on SahiCar.` })
+  newsList.unshift(entry)
+  drafted.push(entry)
+  summary.review.push(`New launch story drafted, read it before merging: "${entry.title}" (/news/${entry.slug})`)
+}
+if (drafted.length && !DRY) writeFileSync(R(newsPath), JSON.stringify(newsList, null, 1) + '\n')
 
 // ── write
 

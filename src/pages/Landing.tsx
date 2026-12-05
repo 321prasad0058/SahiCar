@@ -11,6 +11,7 @@ import { setupCounts, setupReveals } from '../lib/motion'
 import { sharedMatch } from '../lib/entry'
 import { afterHero, canRun3D, markHeroDone, reducedMotion, whenIdle } from '../lib/perf'
 import { SplitText, gsap, startScroll } from '../lib/scroll'
+import { LaunchStrip } from '../components/LaunchStrip'
 import { useStore } from '../state/store'
 import type { HeroWorld } from '../webgl/HeroWorld'
 
@@ -341,7 +342,8 @@ export default function Landing() {
       </section>
 
       {/* how it works */}
-      <section className="how">
+      <LaunchStrip />
+        <section className="how">
         <div className="wrap">
           <div className="eyebrow" data-reveal>How SahiScore works</div>
           <h2 className="section-title" data-split>A car advisor that does the math.</h2>

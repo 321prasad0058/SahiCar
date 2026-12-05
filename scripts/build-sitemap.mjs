@@ -88,6 +88,45 @@ ${pages.map(([p, pr, lm]) => `  <url><loc>${SITE}${p}</loc><lastmod>${lm ?? toda
 writeFileSync(new URL('../public/sitemap.xml', import.meta.url), xml)
 writeFileSync(
   new URL('../public/robots.txt', import.meta.url),
-  `User-agent: *\nAllow: /\nDisallow: /garage\nDisallow: /login\nDisallow: /results\nDisallow: /dev/\nDisallow: /shell.html\n\nSitemap: ${SITE}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\nDisallow: /garage\nDisallow: /login\nDisallow: /results\nDisallow: /dev/\nDisallow: /shell.html\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n`,
 )
+
+// ── launch stories, for fast discovery: a Google News sitemap (stories from the last 2 days, as Google asks) and an
+// RSS feed that names a WebSub hub (deploy.yml pings the hub, so feed readers and Google hear about a story at once)
+const x = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+const sorted = [...news].sort((a, b) => (a.date < b.date ? 1 : -1))
+const fresh = sorted.filter((n) => Date.now() - Date.parse(`${n.date}T00:00:00+05:30`) < 2 * 864e5)
+writeFileSync(new URL('../public/news-sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+${fresh.map((n) => `  <url><loc>${SITE}/news/${n.slug}</loc><news:news><news:publication><news:name>SahiCar</news:name><news:language>en</news:language></news:publication><news:publication_date>${n.date}</news:publication_date><news:title>${x(n.title)}</news:title></news:news></url>`).join('\n')}
+</urlset>
+`)
+const rfc = (d) => new Date(`${d}T09:00:00+05:30`).toUTCString()
+writeFileSync(new URL('../public/news.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>SahiCar: new car launches, explained honestly</title>
+  <link>${SITE}/news</link>
+  <description>New car launches in India: price, on-road cost, real range or mileage and the variant worth buying.</description>
+  <language>en-in</language>
+  <atom:link href="${SITE}/news.xml" rel="self" type="application/rss+xml" />
+  <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+${sorted.slice(0, 30).map((n) => `  <item><title>${x(n.title)}</title><link>${SITE}/news/${n.slug}</link><guid isPermaLink="true">${SITE}/news/${n.slug}</guid><pubDate>${rfc(n.date)}</pubDate><description>${x(n.description)}</description></item>`).join('\n')}
+</channel>
+</rss>
+`)
+
+// ── smart links for bios and video descriptions: /ig (Instagram bio) and /ytv (YouTube descriptions) open the newest
+// launch story for 7 days after its launch date, then the home page. Decided in the visitor's browser, so the switch
+// back happens on time even without a deploy. Counted in analytics with the same utm tags as before.
+const smart = (src, medium, campaign, content) => {
+  const utm = `utm_source=${src}&utm_medium=${medium}&utm_campaign=${campaign}&utm_content=${content}`
+  const list = JSON.stringify(sorted.slice(0, 5).map((n) => ({ s: n.slug, d: n.date })))
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SahiCar</title>
+<script>(function(){var L=${list},t='/?${utm}',n=Date.now();for(var i=0;i<L.length;i++){var d=Date.parse(L[i].d+'T00:00:00+05:30');if(n>=d&&n<d+7*864e5){t='/news/'+L[i].s+'?${utm}&utm_term=launch';break}}location.replace(t)})()</script>
+<noscript><meta http-equiv="refresh" content="0;url=/?${utm}"></noscript></head><body></body></html>
+`
+}
+writeFileSync(new URL('../public/ig.html', import.meta.url), smart('instagram', 'social', 'profile', 'bio_link'))
+writeFileSync(new URL('../public/ytv.html', import.meta.url), smart('youtube', 'social', 'video', 'description_link'))
 console.log(`sitemap: ${pages.length} urls (${brands.length} brands, ${budgets.length} budget guides, ${pairs.length} comparisons, ${news.length} news) → public/sitemap.xml, robots.txt, src/data/guides.json`)
