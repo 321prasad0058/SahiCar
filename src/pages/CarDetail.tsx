@@ -20,7 +20,7 @@ import { toggleCompareGated, toggleSave } from '../lib/gate'
 import { track } from '../lib/track'
 import { useStore } from '../state/store'
 import { FaqList, faqLd, type Faq } from '../components/GuideBits'
-import { brandSlug, efficiencyText, onRoadFrom, otherIn, pairsFor, safetyText } from '../lib/guides'
+import { brandSlug, efficiencyText, fitDesc, fitTitle, guides, hasCityPages, onRoadFrom, otherIn, pairsFor, safetyText } from '../lib/guides'
 import type { CarSpec } from '../webgl/cars/build'
 import type { Studio } from '../webgl/Studio'
 
@@ -211,8 +211,8 @@ export default function CarDetail() {
       const name = `${car.brand} ${car.model}`, p = car.price, vv = car.valueVariant, sf = car.safety
       const stars = sf?.adult ? `${sf.adult}-star ${sf.agency === 'BNCAP' ? 'Bharat NCAP' : sf.agency ?? 'NCAP'} safety` : 'safety rating'
       setSeo({
-        title: `${name} price, on-road cost, variants and verdict · SahiCar`,
-        description: `${name} price in India: ${priceRange(p)} (ex-showroom). On-road price, ${vv ? `best-value variant (${vv.name}), ` : ''}5-year running cost, ${stars} and SahiCar's honest verdict.`,
+        title: fitTitle(`${name} price in India, on-road & best variant`),
+        description: fitDesc(`${name} price: ${priceRange(p)} ex-showroom. On-road price for your state${vv ? `, best-value variant (${vv.name})` : ''}, 5-year cost, ${stars} and our honest verdict.`),
         path: `/car/${car.id}`,
         image: car.image?.src,
         ld: [
@@ -488,6 +488,20 @@ export default function CarDetail() {
           </section>
         )}
 
+        {hasCityPages(car.id) && (
+          <section className="g-links">
+            <h2 className="h-sec">{car.model} on-road price by city</h2>
+            <div className="g-chips">{guides.cities.map((c) => <Link key={c.slug} to={`/car/${car.id}/on-road-price-in-${c.slug}`} className="chip">{c.name}</Link>)}</div>
+          </section>
+        )}
+
+        {budgetLinks(car).length > 0 && (
+          <section className="g-links">
+            <h2 className="h-sec">See how it stacks up</h2>
+            <div className="g-chips">{budgetLinks(car).map((b) => <Link key={b.slug} to={`/${b.slug}`} className="chip">Best {b.label} under ₹{b.cap} lakh</Link>)}</div>
+          </section>
+        )}
+
         <FaqList items={carFaqs(car)} title={`${car.brand} ${car.model}: questions buyers ask`} />
         <p className="small"><Link to={`/brand/${brandSlug(car.brand)}`} className="link-arrow">All {car.brand} cars and prices</Link></p>
 
@@ -516,4 +530,10 @@ function carFaqs(car: Car): Faq[] {
     { q: `Is the ${name} safe?`, a: `It is ${safetyText(car)}, with ${car.safety.airbagsStd ?? 'an unknown number of'} airbags as standard${car.safety.adas !== 'none' ? ` and Level ${car.safety.adas.slice(1)} ADAS` : ''}.` },
     ...(rivals.length ? [{ q: `What are the ${name}'s rivals?`, a: `${rivals.map((r) => `${r.brand} ${r.model}`).join(', ')}. See the side-by-side comparisons below.` }] : []),
   ]
+}
+
+/** the budget guides this car belongs in: its type, at the first budgets its cheapest version fits */
+function budgetLinks(car: Car) {
+  const kinds = ['all', ...(car.body === 'suv' || car.body === 'compact-suv' ? ['suv'] : car.body === 'hatchback' ? ['hatchback'] : car.body === 'sedan' ? ['sedan'] : []), ...(Math.max(...car.seats) >= 7 ? ['seven'] : []), ...(car.powertrains.some((p) => p.fuel === 'ev') ? ['ev'] : [])]
+  return kinds.flatMap((k) => guides.budgets.filter((b) => b.kind === k && b.cap * 1e5 >= car.price.min).sort((a, b) => a.cap - b.cap).slice(0, 2))
 }

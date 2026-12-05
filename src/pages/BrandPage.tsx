@@ -5,7 +5,7 @@ import { CarCard } from '../components/CarCard'
 import { FaqList, LinkChips, Missing, faqLd, useNoindex, type Faq } from '../components/GuideBits'
 import { cars, upcoming } from '../data'
 import { BODY_LABEL, FUEL_LABEL } from '../data/types'
-import { brandBySlug, dataMonth, guides, neutralScores, onRoadFrom, PROFILE_NOTE } from '../lib/guides'
+import { brandBySlug, dataMonth, fitDesc, guides, neutralScores, onRoadFrom, PROFILE_NOTE } from '../lib/guides'
 import { lakh, priceRange } from '../lib/format'
 import { SITE, crumbs, setSeo } from '../lib/seo'
 
@@ -32,7 +32,7 @@ export default function BrandPage() {
     const title = `${brand.name} cars price list in India (${dataMonth}) · SahiCar`
     setSeo({
       title,
-      description: `${brand.name} car prices in India: ${list.length} models from ${lakh(cheap.price.min)} to ${lakh(dear.price.max)} ex-showroom. On-road price, best-value variant, safety rating and which ${brand.name} to buy.`,
+      description: fitDesc(`${brand.name} car prices in India: ${list.length} models from ${lakh(cheap.price.min)} to ${lakh(dear.price.max)} ex-showroom, with on-road price, best-value variant, safety and which to buy.`),
       path: `/brand/${brand.slug}`,
       image: list.find((c) => c.image?.src)?.image?.src,
       ld: [

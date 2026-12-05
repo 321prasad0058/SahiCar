@@ -1151,5 +1151,105 @@
    "a": "hyundai-alcazar",
    "b": "mg-hector-plus"
   }
+ ],
+ "cities": [
+  {
+   "slug": "mumbai",
+   "name": "Mumbai",
+   "state": "MH"
+  },
+  {
+   "slug": "delhi",
+   "name": "Delhi",
+   "state": "DL"
+  },
+  {
+   "slug": "bengaluru",
+   "name": "Bengaluru",
+   "state": "KA"
+  },
+  {
+   "slug": "hyderabad",
+   "name": "Hyderabad",
+   "state": "TS"
+  },
+  {
+   "slug": "chennai",
+   "name": "Chennai",
+   "state": "TN"
+  },
+  {
+   "slug": "kolkata",
+   "name": "Kolkata",
+   "state": "WB"
+  },
+  {
+   "slug": "ahmedabad",
+   "name": "Ahmedabad",
+   "state": "GJ"
+  },
+  {
+   "slug": "lucknow",
+   "name": "Lucknow",
+   "state": "UP"
+  },
+  {
+   "slug": "jaipur",
+   "name": "Jaipur",
+   "state": "RJ"
+  },
+  {
+   "slug": "gurugram",
+   "name": "Gurugram",
+   "state": "HR"
+  }
+ ],
+ "cityCars": [
+  "honda-0-alpha",
+  "honda-amaze",
+  "honda-city",
+  "honda-elevate",
+  "hyundai-aura",
+  "hyundai-creta",
+  "hyundai-creta-electric",
+  "hyundai-exter",
+  "hyundai-i20",
+  "hyundai-venue",
+  "hyundai-verna",
+  "kia-carens-clavis",
+  "kia-seltos",
+  "kia-sonet",
+  "mahindra-be-6",
+  "mahindra-scorpio-n",
+  "mahindra-thar-roxx",
+  "mahindra-xuv-3xo",
+  "mahindra-xuv-7xo",
+  "maruti-alto-k10",
+  "maruti-baleno",
+  "maruti-brezza",
+  "maruti-dzire",
+  "maruti-ertiga",
+  "maruti-fronx",
+  "maruti-grand-vitara",
+  "maruti-swift",
+  "maruti-victoris",
+  "maruti-wagon-r",
+  "mg-windsor-ev",
+  "renault-kwid",
+  "skoda-kylaq",
+  "tata-curvv",
+  "tata-curvv-ev",
+  "tata-harrier",
+  "tata-nexon",
+  "tata-nexon-ev",
+  "tata-punch",
+  "tata-punch-ev",
+  "tata-safari",
+  "tata-sierra-ev",
+  "tata-tiago",
+  "toyota-fortuner",
+  "toyota-innova-hycross",
+  "toyota-urban-cruiser-hyryder",
+  "toyota-urban-cruiser-taisor"
  ]
 }

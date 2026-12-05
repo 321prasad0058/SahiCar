@@ -6,7 +6,7 @@ import { FaqList, LinkChips, Missing, faqLd, useNoindex, type Faq } from '../com
 import { onroad } from '../data'
 import { FUEL_LABEL } from '../data/types'
 import { onRoad } from '../engine/costs'
-import { budgetBySlug, budgetTitle, dataMonth, guides, PROFILE_NOTE, rankBudget, type BudgetGuide } from '../lib/guides'
+import { budgetBySlug, budgetTitle, dataMonth, fitDesc, fitTitle, guides, PROFILE_NOTE, rankBudget, type BudgetGuide } from '../lib/guides'
 import { lakh } from '../lib/format'
 import { SITE, crumbs, setSeo } from '../lib/seo'
 
@@ -30,8 +30,8 @@ function Budget({ g }: { g: BudgetGuide }) {
 
   useEffect(() => {
     setSeo({
-      title: `${title} · SahiCar`,
-      description: `The ${Math.min(10, ranked.length)} best ${g.label} under ₹${g.cap} lakh, ranked honestly on 5-year cost, safety, space and features. Best variant within budget, on-road price and why each one made the list.`,
+      title: fitTitle(title),
+      description: fitDesc(`The ${Math.min(10, ranked.length)} best ${g.label} under ₹${g.cap} lakh, ranked on 5-year cost, safety, space and features, with the best variant and on-road price for each.`),
       path: `/${g.slug}`,
       image: ranked[0]?.car.image?.src,
       ld: [
@@ -43,6 +43,8 @@ function Budget({ g }: { g: BudgetGuide }) {
   }, [g, ranked])
 
   const same = guides.budgets.filter((b) => b.kind === g.kind && b.slug !== g.slug)
+  const banded = ranked.length > 0 && ranked.every((s) => s.price >= g.cap * 1e5 * 0.6)
+  const cheaper = same.filter((b) => b.cap < g.cap).sort((a, b) => b.cap - a.cap)[0]
   const other = guides.budgets.filter((b) => b.kind !== g.kind && b.cap === g.cap)
   return (
     <div className="page guide">
@@ -50,7 +52,7 @@ function Budget({ g }: { g: BudgetGuide }) {
         <div className="crumbs small dim"><Link to="/guides">Guides</Link> / <span className="muted">Under ₹{g.cap} lakh</span></div>
         <div className="eyebrow">Buying guide · {dataMonth}</div>
         <h1>Best {g.label} under ₹{g.cap} lakh</h1>
-        <p className="g-lede">The {ranked.length} best {g.label} you can buy for ₹{g.cap} lakh or less (ex-showroom), each with the best trim inside that budget. No sponsored spots. {PROFILE_NOTE}</p>
+        <p className="g-lede">The {ranked.length} best {g.label} you can buy for ₹{g.cap} lakh or less (ex-showroom){banded ? <>, each with the best version priced between <b>₹{(g.cap * 0.6).toFixed(g.cap * 0.6 % 1 ? 1 : 0)} lakh and ₹{g.cap} lakh</b>, so you see what this budget really gets you</> : ', each with the best version inside that budget'}. No sponsored spots. {PROFILE_NOTE}{cheaper && <> Spending less? See the <Link to={`/${cheaper.slug}`}>best {g.label} under ₹{cheaper.cap} lakh</Link>.</>}</p>
 
         <ol className="g-rank">
           {ranked.map((s, i) => {

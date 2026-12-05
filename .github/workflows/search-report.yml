@@ -1,0 +1,55 @@
+# Every Friday morning: SahiCar's Google Search numbers (clicks, impressions, top queries, pages close to page 1, index
+# status of key pages, sitemap status) from the Search Console API, as the job summary and an email.
+name: Search report
+
+on:
+  schedule:
+    - cron: '41 3 * * 5' # Friday 09:11 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAS_MAIL: ${{ secrets.MAIL_USERNAME != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build the report
+        env:
+          GSC_SA: ${{ secrets.GSC_SA }}
+        run: |
+          node scripts/search-report.mjs > /dev/null
+          cat search-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the mail login
+        if: env.HAS_MAIL == 'true'
+        env:
+          RAW_USER: ${{ secrets.MAIL_USERNAME }}
+          RAW_PASS: ${{ secrets.MAIL_PASSWORD }}
+          RAW_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          u="$(printf '%s' "$RAW_USER" | tr -d '[:space:]')"
+          p="$(printf '%s' "$RAW_PASS" | LC_ALL=C tr -cd 'A-Za-z')"
+          t="$(printf '%s' "$RAW_TO" | tr -d '[:space:]')"
+          echo "::add-mask::$p"
+          { echo "MAIL_USER=$u"; echo "MAIL_PASS=$p"; echo "MAIL_DEST=$t"; } >> "$GITHUB_ENV"
+      - name: Email it
+        if: env.HAS_MAIL == 'true'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ env.MAIL_USER }}
+          password: ${{ env.MAIL_PASS }}
+          to: ${{ env.MAIL_DEST }}
+          from: SahiCar search report <${{ env.MAIL_USER }}>
+          subject: 'SahiCar search report'
+          body: file://search-report.md
+          convert_markdown: true

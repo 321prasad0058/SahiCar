@@ -11,7 +11,7 @@ const KIND_TITLE: Record<string, string> = { all: 'Best cars', suv: 'Best SUVs',
 export default function GuidesHub() {
   useEffect(() => {
     setSeo({
-      title: 'Car buying guides India: price lists, best cars by budget, comparisons · SahiCar',
+      title: 'Car buying guides: price lists & best cars by budget · SahiCar',
       description: `Honest car buying guides for India (${dataMonth}): every brand's price list, the best cars, SUVs, 7-seaters, EVs and automatics under each budget, and head-to-head comparisons.`,
       path: '/guides',
       ld: [crumbs([['Home', '/'], ['Guides', '/guides']])],

@@ -13,9 +13,12 @@ export interface BudgetGuide { slug: string; kind: BudgetKind; cap: number; labe
 export interface Pair { slug: string; a: string; b: string }
 export interface BrandInfo { slug: string; name: string; count: number }
 export type Block = { p: string } | { h2: string } | { ul: string[] }
-export interface Article { slug: string; title: string; description: string; date: string; updated?: string; car?: string; image?: string; youtube?: string | null; rivals?: string[]; body: Block[] }
+export interface Article { slug: string; title: string; seoTitle?: string; description: string; date: string; updated?: string; car?: string; image?: string; youtube?: string | null; rivals?: string[]; body: Block[] }
 
-export const guides = guidesJson as unknown as { updated: string; dataMonth: string; brands: BrandInfo[]; budgets: BudgetGuide[]; pairs: Pair[] }
+export interface City { slug: string; name: string; state: string }
+export const guides = guidesJson as unknown as { updated: string; dataMonth: string; brands: BrandInfo[]; budgets: BudgetGuide[]; pairs: Pair[]; cities: City[]; cityCars: string[] }
+export const cityBySlug = new Map(guides.cities.map((c) => [c.slug, c]))
+export const hasCityPages = (id: string) => guides.cityCars.includes(id)
 export const news = newsJson as unknown as Article[]
 export const brandSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 export const brandBySlug = new Map(guides.brands.map((b) => [b.slug, b]))
@@ -53,10 +56,17 @@ export function rankBudget(g: BudgetGuide): Scored[] {
     charging: g.kind === 'ev' ? 'home' : DEFAULT_ANSWERS.charging,
     avoidFuels: g.kind === 'ev' ? (['petrol', 'diesel', 'cng', 'mild-hybrid', 'strong-hybrid'] as Fuel[]) : [],
   }
-  const pool = cars.filter((c) => c.price.min <= cap)
-  return sahiScore(pool, a, onroad).ranked
-    .filter((s) => s.price <= cap && (g.kind !== 'automatic' || isAuto(s.gear)) && (g.kind !== 'ev' || s.pt.fuel === 'ev'))
-    .slice(0, 10)
+  const keep = (s: Scored) => s.price <= cap && (g.kind !== 'automatic' || isAuto(s.gear)) && (g.kind !== 'ev' || s.pt.fuel === 'ev')
+  // Each car limited to its versions from 60% of the cap up to the cap, so every budget shows the best trim that
+  // actually uses that budget (not the same ₹8 lakh cars on every page). Too few cars in the band: all versions count.
+  const band = cars.flatMap((c) => {
+    const vs = c.variants.filter((v) => v.price >= cap * 0.6 && v.price <= cap)
+    const pts = c.powertrains.filter((p) => vs.some((v) => v.fuel === p.fuel)).map((p) => ({ ...p, priceFrom: Math.min(...vs.filter((v) => v.fuel === p.fuel).map((v) => v.price)) }))
+    return vs.length && pts.length ? [{ ...c, variants: vs, powertrains: pts, price: { min: Math.min(...vs.map((v) => v.price)), max: Math.max(...vs.map((v) => v.price)) } }] : []
+  })
+  const inBand = sahiScore(band, a, onroad).ranked.filter(keep)
+  if (inBand.length >= 5) return inBand.slice(0, 10).map((s) => ({ ...s, car: cars.find((c) => c.id === s.car.id)! }))
+  return sahiScore(cars.filter((c) => c.price.min <= cap), a, onroad).ranked.filter(keep).slice(0, 10)
 }
 
 export const budgetTitle = (g: BudgetGuide) => `Best ${g.label} under ₹${g.cap} lakh in India (${dataMonth})`
@@ -80,3 +90,8 @@ export const safetyText = (c: Car) => {
   if (s.adult) return `${s.adult}-star adult and ${s.child ?? '–'}-star child rating from ${s.agency === 'BNCAP' ? 'Bharat NCAP' : s.agency === 'GNCAP' ? 'Global NCAP' : s.agency}${s.year ? ` (${s.year})` : ''}${s.preFacelift ? ', tested before the latest facelift' : s.oldProtocol || (s.agency === 'GNCAP' && (s.year ?? 2023) < 2022) ? ' under an older, less strict protocol' : ''}`
   return 'not crash-tested yet'
 }
+
+/** a title that fits Google's ~60-character display: the brand suffix only when there is room */
+export const fitTitle = (main: string, max = 60) => (main.length + 10 <= max ? `${main} · SahiCar` : main)
+/** a meta description cut to ~155 characters at a word boundary */
+export const fitDesc = (d: string, max = 155) => (d.length <= max ? d : d.slice(0, d.lastIndexOf(' ', max - 1)).replace(/[,;:·–-]\s*$/, '') + '…')

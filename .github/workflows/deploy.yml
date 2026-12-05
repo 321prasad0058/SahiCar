@@ -19,7 +19,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40 # ~840 pre-rendered pages
     env:
       HAS_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_SAHICAR_IN != '' }}
     steps:
