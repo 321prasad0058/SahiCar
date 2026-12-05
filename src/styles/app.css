@@ -570,7 +570,7 @@
   z-index: 200;
   visibility: hidden;
   overflow: hidden;
-  font-family: 'Instrument Sans', system-ui, sans-serif;
+  font-family: 'Instrument Sans', 'Instrument Sans Fallback', 'Instrument Sans Fallback R', system-ui, sans-serif;
 }
 .rv-night {
   position: absolute;

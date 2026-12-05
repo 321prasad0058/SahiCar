@@ -19,6 +19,14 @@
 /* SahiCar — light theme.
    Warm paper background, ink text, hairline borders, one brand colour (the deep green of the logo's tick)
    used sparingly. Black primary buttons, white cards, soft shadows. One typeface. */
+/* Stand-ins sized to Instrument Sans (measured in Chrome: width, ascent 0.97 em, descent 0.25 em), so the text box
+   doesn't grow when the real font arrives a moment after the first paint on a slow phone. Arial on iPhone, Mac and
+   Windows; Roboto on Android. Sized ~1.5% larger than an exact match, so the swap can only shrink a box, never grow it. */
+@font-face { font-family: 'Instrument Sans Fallback'; src: local('Arial'), local('ArialMT'); font-weight: 400; size-adjust: 102.1%; ascent-override: 95%; descent-override: 24.5%; line-gap-override: 0%; }
+@font-face { font-family: 'Instrument Sans Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'); font-weight: 700; size-adjust: 99.3%; ascent-override: 97.7%; descent-override: 25.2%; line-gap-override: 0%; }
+@font-face { font-family: 'Instrument Sans Fallback R'; src: local('Roboto'), local('Roboto-Regular'); font-weight: 400; size-adjust: 102.8%; ascent-override: 94.4%; descent-override: 24.3%; line-gap-override: 0%; }
+@font-face { font-family: 'Instrument Sans Fallback R'; src: local('Roboto Bold'), local('Roboto-Bold'); font-weight: 700; size-adjust: 110.5%; ascent-override: 87.8%; descent-override: 22.6%; line-gap-override: 0%; }
+
 :root {
   --bg: #f5f3ee;
   --bg-2: #ebe8e1;
@@ -57,9 +65,9 @@
   --shadow-md: 0 1px 2px rgba(21, 23, 27, 0.05), 0 10px 28px -14px rgba(21, 23, 27, 0.22);
   --shadow-lg: 0 2px 4px rgba(21, 23, 27, 0.04), 0 30px 70px -32px rgba(21, 23, 27, 0.32);
 
-  --display: 'Instrument Sans', 'Helvetica Neue', Arial, system-ui, sans-serif;
-  --body: 'Instrument Sans', 'Helvetica Neue', Arial, system-ui, sans-serif;
-  --mono: 'Instrument Sans', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --display: 'Instrument Sans', 'Instrument Sans Fallback', 'Instrument Sans Fallback R', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --body: 'Instrument Sans', 'Instrument Sans Fallback', 'Instrument Sans Fallback R', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --mono: 'Instrument Sans', 'Instrument Sans Fallback', 'Instrument Sans Fallback R', 'Helvetica Neue', Arial, system-ui, sans-serif;
   --gutter: clamp(16px, 4vw, 56px);
   --radius: 14px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
