@@ -1477,7 +1477,7 @@ button.v-row:hover {
 .g-article { max-width: 780px; }
 .g-article p, .g-article .g-ul { font-size: 17px; line-height: 1.65; color: var(--ink-2); }
 .g-article h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; }
-.g-hero { width: 100%; border-radius: 16px; margin: 18px 0 6px; aspect-ratio: 16/10; object-fit: cover; }
+.g-hero { width: 100%; height: auto; border-radius: 16px; margin: 18px 0 6px; aspect-ratio: 16/10; object-fit: cover; object-position: 50% 55%; display: block; }
 .g-video { position: relative; aspect-ratio: 16/9; margin: 18px 0 6px; border-radius: 16px; overflow: hidden; background: #000; }
 .g-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 @media (max-width: 720px) {
