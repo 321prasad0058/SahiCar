@@ -68,7 +68,7 @@ export default function About() {
             <ul className="src-list">
               <li><b>Specs and prices:</b> carmakers’ own websites, brochures and price lists, cross-checked against public listings. Ex-showroom Delhi prices after the September 2025 GST change, verified October 2026.</li>
               <li><b>Crash ratings:</b> Bharat NCAP (bharatncap.gov.in) and Global NCAP published results.</li>
-              <li><b>On-road price:</b> state road tax rules for {states.length} states by fuel and price slab, the 1% TCS above ₹10 lakh, registration, FASTag, and typical first-year insurance.</li>
+              <li><b>On-road price:</b> road tax rules for all {states.length} states and union territories by fuel and price slab (on the pre-GST price where a state charges it that way), state cesses where confirmed, the 1% TCS above ₹10 lakh, registration, FASTag, and typical first-year insurance.</li>
               <li><b>Fuel and power prices:</b> public city prices for petrol, diesel and CNG (PPAC and the oil companies), and state electricity tariffs.</li>
               <li><b>Real-world mileage:</b> correction factors from claimed (ARAI/MIDC) figures by fuel type and city/highway mix.</li>
               <li><b>Upcoming launches:</b> carmaker announcements and well-sourced automotive news. Each one is marked confirmed, testing or rumoured.</li>

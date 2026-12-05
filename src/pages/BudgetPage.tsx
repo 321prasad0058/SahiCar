@@ -56,7 +56,7 @@ function Budget({ g }: { g: BudgetGuide }) {
 
         <ol className="g-rank">
           {ranked.map((s, i) => {
-            const or = onRoad(onroad, 'MH', s.car.body, s.pt.fuel, s.price, s.pt.cc).total
+            const or = onRoad(onroad, 'MH', s.car.body, s.pt.fuel, s.price, s.pt.cc, s.car.dims.length).total
             return (
               <li key={s.car.id} className="card">
                 <span className="g-n">{i + 1}</span>

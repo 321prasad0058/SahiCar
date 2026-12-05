@@ -115,9 +115,17 @@ export interface TimingEvent {
 export interface StateTax {
   code: string
   name: string
-  roadTax: { fuel: string; upTo: number | null; ccUpTo?: number | null; pct: number }[]
+  /** upTo: price ceiling (on the tax base); exUpTo: ceiling on the GST-inclusive ex-showroom price; ccUpTo: engine size */
+  roadTax: { fuel: string; upTo: number | null; exUpTo?: number | null; ccUpTo?: number | null; pct: number }[]
+  /** 'preGst': road tax and its slabs apply to the price before GST (ex-showroom / (1 + GST)) */
+  taxBase?: 'preGst' | 'exShowroom'
   /** most road tax a state charges on one car, in ₹ */
   taxCap?: number
+  /** one-time flat charges outside road tax (green cess, infrastructure cess), by fuel and ex-showroom slab */
+  extraCharges?: { label: string; fuels?: string[]; slabs: { upTo: number | null; amount: number }[] }[]
+  evExpiry?: string
+  /** fuels whose price is unknown for this state and uses the national average instead */
+  fuelEstimated?: string[]
   city?: string
   confidence?: string
   notes?: string

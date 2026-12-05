@@ -75,7 +75,7 @@ export const budgetTitle = (g: BudgetGuide) => `Best ${g.label} under ₹${g.cap
 export function onRoadFrom(c: Car, state = 'MH') {
   const v = [...c.variants].sort((x, y) => x.price - y.price)[0]
   const pt = c.powertrains.find((p) => p.fuel === v?.fuel) ?? c.powertrains[0]
-  return v ? onRoad(onroad, state, c.body, v.fuel, v.price, pt?.cc ?? null).total : null
+  return v ? onRoad(onroad, state, c.body, v.fuel, v.price, pt?.cc ?? null, c.dims.length).total : null
 }
 
 /** a car's claimed efficiency in words: "502 km range" / "20.9 kmpl" */

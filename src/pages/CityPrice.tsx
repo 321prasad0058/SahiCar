@@ -6,7 +6,7 @@ import { CarImage } from '../components/CarImage'
 import { FaqList, LinkChips, Missing, faqLd, useNoindex, type Faq } from '../components/GuideBits'
 import { carById, onroad } from '../data'
 import { FUEL_LABEL, type Car, type Variant } from '../data/types'
-import { emi, onRoad, stateOf } from '../engine/costs'
+import { emi, onRoad, onRoadNote, stateOf } from '../engine/costs'
 import { brandSlug, cityBySlug, dataMonth, fitDesc, fitTitle, guides, otherIn, pairsFor, type City } from '../lib/guides'
 import { inr, lakh } from '../lib/format'
 import { SITE, crumbs, setSeo } from '../lib/seo'
@@ -26,16 +26,19 @@ function View({ car, city }: { car: Car; city: City }) {
   const st = stateOf(onroad, city.state)
   const rows = useMemo(() => [...car.variants].sort((a, b) => a.price - b.price).map((v: Variant) => {
     const pt = car.powertrains.find((p) => p.fuel === v.fuel) ?? car.powertrains[0]
-    return { v, o: onRoad(onroad, city.state, car.body, v.fuel, v.price, pt?.cc ?? null) }
+    return { v, o: onRoad(onroad, city.state, car.body, v.fuel, v.price, pt?.cc ?? null, car.dims.length) }
   }), [car, city])
   const lo = rows[0], hi = rows[rows.length - 1]
   const vv = car.valueVariant ? rows.find((r) => r.v.name === car.valueVariant!.name) : undefined
   const loanEmi = (total: number) => emi(total * 0.8, 9.25, 5)
   const others = guides.cities.filter((c) => c.slug !== city.slug).map((c) => {
     const pt = car.powertrains.find((p) => p.fuel === lo.v.fuel) ?? car.powertrains[0]
-    return { c, total: onRoad(onroad, c.state, car.body, lo.v.fuel, lo.v.price, pt?.cc ?? null).total }
+    return { c, total: onRoad(onroad, c.state, car.body, lo.v.fuel, lo.v.price, pt?.cc ?? null, car.dims.length).total }
   }).sort((a, b) => a.total - b.total)
   const evNote = car.powertrains.every((p) => p.fuel === 'ev') && st.evNote
+  // state levies outside road tax (green cess, infrastructure cess) get their own column when any version pays one
+  const extraLabel = [...new Set(rows.flatMap((r) => r.o.extras.map((e) => e.label)))].join(' + ')
+  const note = rows.map((r) => onRoadNote(onroad, city.state, r.o)).find(Boolean)
   const faqs: Faq[] = [
     { q: `What is the on-road price of the ${name} in ${city.name}?`, a: `From about ${lakh(lo.o.total)} for the ${lo.v.name} to ${lakh(hi.o.total)} for the ${hi.v.name}, including road tax (${lo.o.roadTaxPct}%), registration, first-year insurance and FASTag${lo.o.tcs ? ', plus 1% TCS you can claim back in your income tax return' : ''}.` },
     ...(vv ? [{ q: `Which ${name} variant is the best value in ${city.name}?`, a: `The ${vv.v.name}: ${lakh(vv.v.price)} ex-showroom, about ${lakh(vv.o.total)} on-road in ${city.name}. ${car.valueVariant!.reason}` }] : []),
@@ -67,19 +70,21 @@ function View({ car, city }: { car: Car; city: City }) {
           <div className="g-city-img"><CarImage official={car.official} image={car.image} wiki={car.wiki} body={car.body} alt={name} eager /></div>
           <p className="g-lede">
             The {name} costs <b>{lakh(lo.o.total)}</b> to <b>{lakh(hi.o.total)}</b> on-road in {city.name}, across {rows.length} versions.
-            That includes {st.name} road tax of {lo.o.roadTaxPct}% for the cheapest version, registration, first-year insurance and FASTag.
+            That includes {st.name} road tax of {lo.o.roadTaxPct}%{lo.o.preGst ? ' of the price before GST' : ''} for the cheapest version, registration, first-year insurance{extraLabel ? `, ${extraLabel.toLowerCase()}` : ''} and FASTag.
             {vv ? ` Our pick is the ${vv.v.name} at about ${lakh(vv.o.total)} on-road.` : ''}
             {evNote ? ` ${evNote}` : ''}
           </p>
         </div>
 
-        <div className="g-table card g-city" role="table">
-          <div className="g-tr g-th" role="row"><span>Version</span><span>Ex-showroom</span><span>Road tax</span><span>Registration</span><span>Insurance</span><span>On-road</span></div>
+        {note && <p className="small dim">{note}</p>}
+        <div className={`g-table card g-city${extraLabel ? ' g-extra' : ''}`} role="table">
+          <div className="g-tr g-th" role="row"><span>Version</span><span>Ex-showroom</span><span>Road tax</span>{extraLabel && <span>{extraLabel}</span>}<span>Registration</span><span>Insurance</span><span>On-road</span></div>
           {rows.map(({ v, o }) => (
             <div key={v.name + v.fuel + v.transmission} className={`g-tr${vv && vv.v === v ? ' g-pick' : ''}`} role="row">
               <span><b>{v.name}</b><span className="dim small"> · {FUEL_LABEL[v.fuel]} · {v.transmission}</span>{vv && vv.v === v && <span className="chip amber small"> Best value</span>}</span>
               <span>{lakh(v.price)}</span>
               <span>{inr(o.roadTax)}</span>
+              {extraLabel && <span>{inr(o.extras.reduce((s, e) => s + e.amount, 0))}</span>}
               <span>{inr(o.registration)}</span>
               <span>{inr(o.insurance)}</span>
               <span><b>{lakh(o.total)}</b></span>

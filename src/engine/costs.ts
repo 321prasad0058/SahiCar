@@ -7,10 +7,18 @@ export interface OnRoad {
   exShowroom: number
   roadTax: number
   roadTaxPct: number
+  /** true when the state charges road tax on the price before GST */
+  preGst: boolean
+  /** GST rate assumed for the car (GST 2.0), used to find the pre-GST price */
+  gstPct: number
   registration: number
   insurance: number
   tcs: number
   fastag: number
+  /** state levies outside road tax, e.g. Goa's infrastructure cess, Uttarakhand's green cess */
+  extras: { label: string; amount: number }[]
+  /** low-confidence state data, or a fuel the state lists no rate for */
+  uncertain: boolean
   total: number
 }
 
@@ -24,22 +32,62 @@ const FALLBACK_STATE: StateTax = {
 
 export const stateOf = (data: OnRoadData, code: string) => data.states.find((s) => s.code === code) ?? data.states[0] ?? FALLBACK_STATE
 
-/** States levy road tax by fuel and price slab; CNG and hybrids fall back to the petrol ("any") rate when not listed. */
-/** Fuel-specific rows win over "any" rows; a few states (Rajasthan) slab by engine size instead of price. */
-export function roadTaxPct(state: StateTax, fuel: Fuel, price: number, cc: number | null = null) {
-  const key = fuel === 'mild-hybrid' || fuel === 'strong-hybrid' ? 'petrol' : fuel
-  const pick = (f: string) =>
-    state.roadTax.filter((r) => r.fuel === f).sort((a, b) => (a.upTo ?? Infinity) - (b.upTo ?? Infinity) || (a.ccUpTo ?? Infinity) - (b.ccUpTo ?? Infinity))
-  let rows = pick(key)
-  if (!rows.length) rows = pick('any')
-  const row = rows.find((r) => (r.upTo == null || price <= r.upTo) && (r.ccUpTo == null || (cc ?? 1200) <= r.ccUpTo)) ?? rows[rows.length - 1]
-  return row?.pct ?? 10
+/** GST 2.0 (from 22 Sep 2025): EVs 5%; small cars 18% (under 4 m, petrol/CNG/hybrid up to 1200 cc or diesel up to 1500 cc);
+ *  the rest 40%. An unknown length or engine size counts as 40%. */
+export function gstPct(fuel: Fuel, lengthMm: number | null = null, cc: number | null = null) {
+  if (fuel === 'ev') return 5
+  if (lengthMm == null || cc == null || lengthMm >= 4000) return 40
+  return cc <= (fuel === 'diesel' ? 1500 : 1200) ? 18 : 40
 }
 
-export function onRoad(data: OnRoadData, stateCode: string, body: Body, fuel: Fuel, exShowroom: number, cc: number | null = null): OnRoad {
+/** States levy road tax by fuel and price slab. Fuel-specific rows win over "any" rows; strong hybrids use "hybrid" rows
+ *  where a state has them, otherwise hybrids count as petrol. A fuel with neither its own nor an "any" row falls back to
+ *  the petrol rate and is flagged. A few states (Rajasthan) slab by engine size instead of price; `exUpTo` is a ceiling
+ *  on the GST-inclusive ex-showroom price in states whose slabs are otherwise on the pre-GST price. */
+function taxRow(state: StateTax, fuel: Fuel, price: number, cc: number | null, exShowroom: number) {
+  const hybrid = fuel === 'mild-hybrid' || fuel === 'strong-hybrid'
+  const key = fuel === 'strong-hybrid' && state.roadTax.some((r) => r.fuel === 'hybrid') ? 'hybrid' : hybrid ? 'petrol' : fuel
+  const pick = (f: string) =>
+    state.roadTax
+      .filter((r) => r.fuel === f)
+      .sort((a, b) => (a.exUpTo ?? Infinity) - (b.exUpTo ?? Infinity) || (a.upTo ?? Infinity) - (b.upTo ?? Infinity) || (a.ccUpTo ?? Infinity) - (b.ccUpTo ?? Infinity))
+  let rows = pick(key)
+  let fallback = false
+  if (!rows.length) rows = pick('any')
+  if (!rows.length && key !== 'petrol') {
+    rows = pick('petrol')
+    fallback = true
+  }
+  if (!rows.length) return { pct: 10, fallback: true }
+  const row =
+    rows.find((r) => (r.upTo == null || price <= r.upTo) && (r.exUpTo == null || exShowroom <= r.exUpTo) && (r.ccUpTo == null || (cc ?? 1200) <= r.ccUpTo)) ??
+    rows[rows.length - 1]
+  return { pct: row.pct, fallback }
+}
+
+/** Road tax % for a price on the state's tax base (the pre-GST price in 'preGst' states). */
+export function roadTaxPct(state: StateTax, fuel: Fuel, price: number, cc: number | null = null, exShowroom = price) {
+  return taxRow(state, fuel, price, cc, exShowroom).pct
+}
+
+/** Flat one-time state charges outside road tax, matched by fuel and ex-showroom slab. */
+export function extraCharges(state: StateTax, fuel: Fuel, exShowroom: number) {
+  const key = fuel === 'mild-hybrid' || fuel === 'strong-hybrid' ? 'hybrid' : fuel
+  return (state.extraCharges ?? []).flatMap((c) => {
+    if (c.fuels && !c.fuels.includes(key)) return []
+    const slab = [...c.slabs].sort((a, b) => (a.upTo ?? Infinity) - (b.upTo ?? Infinity)).find((s) => s.upTo == null || exShowroom <= s.upTo)
+    return slab && slab.amount > 0 ? [{ label: c.label, amount: slab.amount }] : []
+  })
+}
+
+/** `cc` and `lengthMm` set the GST rate, which matters where road tax is charged on the pre-GST price. */
+export function onRoad(data: OnRoadData, stateCode: string, body: Body, fuel: Fuel, exShowroom: number, cc: number | null = null, lengthMm: number | null = null): OnRoad {
   const st = stateOf(data, stateCode)
-  const pct = roadTaxPct(st, fuel, exShowroom, cc)
-  const roadTax = Math.round(Math.min((exShowroom * pct) / 100, st.taxCap ?? Infinity))
+  const preGst = st.taxBase === 'preGst'
+  const gst = gstPct(fuel, lengthMm, cc)
+  const base = preGst ? exShowroom / (1 + gst / 100) : exShowroom
+  const { pct, fallback } = taxRow(st, fuel, base, cc, exShowroom)
+  const roadTax = Math.round(Math.min((base * pct) / 100, st.taxCap ?? Infinity))
   const pctOf = (k: string) => (typeof data.insurancePct[k] === 'number' ? (data.insurancePct[k] as number) : undefined)
   const insPct = fuel === 'ev' ? pctOf('ev') ?? 3.6 : exShowroom > 4000000 ? pctOf('luxury') ?? 2.8 : pctOf(body) ?? 3.4
   const insurance = Math.round((exShowroom * insPct) / 100)
@@ -47,7 +95,21 @@ export function onRoad(data: OnRoadData, stateCode: string, body: Body, fuel: Fu
   // battery cars pay no registration fee anywhere in India (MoRTH G.S.R. 525(E), 2 Aug 2021)
   const registration = fuel === 'ev' ? 0 : st.registrationFee ?? 600
   const fastag = data.fastag ?? 500
-  return { exShowroom, roadTax, roadTaxPct: pct, registration, insurance, tcs, fastag, total: exShowroom + roadTax + registration + insurance + tcs + fastag }
+  const extras = extraCharges(st, fuel, exShowroom)
+  const extra = extras.reduce((s, e) => s + e.amount, 0)
+  return {
+    exShowroom, roadTax, roadTaxPct: pct, preGst, gstPct: gst, registration, insurance, tcs, fastag, extras,
+    uncertain: fallback || st.confidence === 'low',
+    total: exShowroom + roadTax + registration + insurance + tcs + fastag + extra,
+  }
+}
+
+/** "Road tax (9%)", or "Road tax (10% of price before GST)" where the state taxes the pre-GST price */
+export const roadTaxLabel = (o: OnRoad) => `Road tax (${o.roadTaxPct}%${o.preGst ? ' of price before GST' : ''})`
+
+/** The caveat shown under an on-road figure when the state's rules are not fully confirmed. */
+export function onRoadNote(data: OnRoadData, stateCode: string, o: OnRoad) {
+  return o.uncertain ? `Estimate: road tax rules for ${stateOf(data, stateCode).name} couldn't be fully confirmed; check with the RTO or dealer.` : null
 }
 
 // ── real-world efficiency
@@ -70,7 +132,10 @@ const FALLBACK_EFF: Record<Fuel, number> = { petrol: 16, 'mild-hybrid': 18, dies
 export function energyPerKm(pt: Powertrain, a: Answers, st: StateTax) {
   const claimed = pt.efficiency ?? (pt.fuel === 'ev' && pt.batteryKwh ? pt.batteryKwh * 6.5 : FALLBACK_EFF[pt.fuel])
   const real = claimed * realFactor(pt.fuel, a.highwayShare)
-  const p = st.fuel
+  // a fuel price the state data lacks falls back to the national average
+  const ok = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v)
+  const p = { ...FALLBACK_STATE.fuel }
+  for (const k of ['petrol', 'diesel', 'cng', 'electricity'] as const) if (ok(st.fuel?.[k])) p[k] = st.fuel[k]
   switch (pt.fuel) {
     case 'ev': {
       const kwhPerKm = ((pt.batteryKwh ?? claimed / 6.5) / real) * 1.12 // charging losses
@@ -148,7 +213,7 @@ export function tco(car: Car, pt: Powertrain, exShowroom: number, a: Answers, da
   const years = Math.max(1, a.years)
   const annualKm = a.dailyKm * 330
   const totalKm = annualKm * years
-  const or = onRoad(data, a.state, car.body, pt.fuel, exShowroom, pt.cc)
+  const or = onRoad(data, a.state, car.body, pt.fuel, exShowroom, pt.cc, car.dims?.length ?? null)
 
   const e = energyPerKm(pt, a, st)
   const energy = e.perKm * totalKm
