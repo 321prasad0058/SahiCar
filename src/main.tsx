@@ -28,6 +28,8 @@ if (pre.dataset.pre) {
   pre.after(mount)
   const swap = () => {
     if (!pre.isConnected) return
+    // the pre-rendered page already played the opening animation: the app's copy shows in its final place
+    document.documentElement.classList.add('pre-swapped')
     pre.remove()
     mount.id = 'root'
     mount.style.display = ''
