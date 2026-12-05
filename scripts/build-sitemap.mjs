@@ -116,17 +116,4 @@ ${sorted.slice(0, 30).map((n) => `  <item><title>${x(n.title)}</title><link>${SI
 </rss>
 `)
 
-// ── smart links for bios and video descriptions: /ig (Instagram bio) and /ytv (YouTube descriptions) open the newest
-// launch story for 7 days after its launch date, then the home page. Decided in the visitor's browser, so the switch
-// back happens on time even without a deploy. Counted in analytics with the same utm tags as before.
-const smart = (src, medium, campaign, content) => {
-  const utm = `utm_source=${src}&utm_medium=${medium}&utm_campaign=${campaign}&utm_content=${content}`
-  const list = JSON.stringify(sorted.slice(0, 5).map((n) => ({ s: n.slug, d: n.date })))
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SahiCar</title>
-<script>(function(){var L=${list},t='/?${utm}',n=Date.now();for(var i=0;i<L.length;i++){var d=Date.parse(L[i].d+'T00:00:00+05:30');if(n>=d&&n<d+7*864e5){t='/news/'+L[i].s+'?${utm}&utm_term=launch';break}}location.replace(t)})()</script>
-<noscript><meta http-equiv="refresh" content="0;url=/?${utm}"></noscript></head><body></body></html>
-`
-}
-writeFileSync(new URL('../public/ig.html', import.meta.url), smart('instagram', 'social', 'profile', 'bio_link'))
-writeFileSync(new URL('../public/ytv.html', import.meta.url), smart('youtube', 'social', 'video', 'description_link'))
 console.log(`sitemap: ${pages.length} urls (${brands.length} brands, ${budgets.length} budget guides, ${pairs.length} comparisons, ${news.length} news) → public/sitemap.xml, robots.txt, src/data/guides.json`)

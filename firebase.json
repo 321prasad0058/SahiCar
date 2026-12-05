@@ -5,6 +5,16 @@
     "cleanUrls": true,
     "redirects": [
       {
+        "source": "/ig",
+        "destination": "/?utm_source=instagram&utm_medium=social&utm_campaign=profile&utm_content=bio_link",
+        "type": 302
+      },
+      {
+        "source": "/ytv",
+        "destination": "/?utm_source=youtube&utm_medium=social&utm_campaign=video&utm_content=description_link",
+        "type": 302
+      },
+      {
         "source": "/li",
         "destination": "/?utm_source=linkedin&utm_medium=social&utm_campaign=company_page&utm_content=website",
         "type": 302
