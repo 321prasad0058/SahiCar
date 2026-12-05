@@ -59,9 +59,16 @@ for (const a of pool) {
 }
 const pairs = [...seen.values()].sort((p, q) => p.d - q.d).slice(0, 150).map(({ slug, a, b }) => ({ slug, a, b }))
 
-const updated = cars.map((c) => c.verifiedOn ?? '').filter((v) => /^\d{4}-\d{2}/.test(v)).sort().pop() ?? today.slice(0, 7)
-writeFileSync(new URL('../src/data/guides.json', import.meta.url), JSON.stringify({ updated: today, dataMonth: updated.slice(0, 7), brands, budgets, pairs }, null, 1) + '\n')
+// ── on-road price by city: the most-searched cars (every car in a classic rivalry) × one reference city per state
+const CITIES = [['mumbai', 'Mumbai', 'MH'], ['delhi', 'Delhi', 'DL'], ['bengaluru', 'Bengaluru', 'KA'], ['hyderabad', 'Hyderabad', 'TS'], ['chennai', 'Chennai', 'TN'], ['kolkata', 'Kolkata', 'WB'], ['ahmedabad', 'Ahmedabad', 'GJ'], ['lucknow', 'Lucknow', 'UP'], ['jaipur', 'Jaipur', 'RJ'], ['gurugram', 'Gurugram', 'HR']].map(([slug, name, state]) => ({ slug, name, state }))
+const cityCars = [...new Set(CLASSIC.flat())].filter((id) => ids.has(id)).sort()
+const cityPages = cityCars.flatMap((id) => CITIES.map((c) => `/car/${id}/on-road-price-in-${c.slug}`))
 
+const updated = cars.map((c) => c.verifiedOn ?? '').filter((v) => /^\d{4}-\d{2}/.test(v)).sort().pop() ?? today.slice(0, 7)
+writeFileSync(new URL('../src/data/guides.json', import.meta.url), JSON.stringify({ updated: today, dataMonth: updated.slice(0, 7), brands, budgets, pairs, cities: CITIES, cityCars }, null, 1) + '\n')
+
+const dataDay = `${updated.slice(0, 7)}-01`   // guide pages change when the data does, not on every build
+const verified = (id) => { const v = cars.find((c) => c.id === id)?.verifiedOn ?? ''; return /^\d{4}-\d{2}$/.test(v) ? `${v}-01` : dataDay }
 const pages = [
   ['/', '1.0'],
   ['/sahifit', '0.9'],
@@ -75,9 +82,10 @@ const pages = [
   ['/about', '0.5'],
   ['/app', '0.5'],
   ...cars.map((c) => [`/car/${c.id}`, '0.8', /^\d{4}-\d{2}$/.test(c.verifiedOn ?? '') ? `${c.verifiedOn}-01` : today]),
-  ...brands.map((b) => [`/brand/${b.slug}`, '0.7']),
-  ...budgets.map((b) => [`/${b.slug}`, '0.7']),
-  ...pairs.map((p) => [`/compare/${p.slug}`, '0.6']),
+  ...brands.map((b) => [`/brand/${b.slug}`, '0.7', dataDay]),
+  ...budgets.map((b) => [`/${b.slug}`, '0.7', dataDay]),
+  ...pairs.map((p) => [`/compare/${p.slug}`, '0.6', [verified(p.a), verified(p.b)].sort().pop()]),
+  ...cityPages.map((u) => [u, '0.6', verified(u.split('/')[2])]),
   ...news.map((n) => [`/news/${n.slug}`, '0.7', n.updated ?? n.date]),
 ]
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -116,4 +124,4 @@ ${sorted.slice(0, 30).map((n) => `  <item><title>${x(n.title)}</title><link>${SI
 </rss>
 `)
 
-console.log(`sitemap: ${pages.length} urls (${brands.length} brands, ${budgets.length} budget guides, ${pairs.length} comparisons, ${news.length} news) → public/sitemap.xml, robots.txt, src/data/guides.json`)
+console.log(`sitemap: ${pages.length} urls (${brands.length} brands, ${budgets.length} budget guides, ${pairs.length} comparisons, ${cityPages.length} city prices, ${news.length} news) → public/sitemap.xml, robots.txt, src/data/guides.json`)

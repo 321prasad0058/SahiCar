@@ -3,7 +3,7 @@ import { useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { LinkChips, Missing, useNoindex } from '../components/GuideBits'
 import { carById } from '../data'
-import { guides, news, newsBySlug, type Article } from '../lib/guides'
+import { fitDesc, fitTitle, guides, news, newsBySlug, type Article } from '../lib/guides'
 import { ORG, SITE, crumbs, setSeo } from '../lib/seo'
 
 const day = (d: string) => new Date(d + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })
@@ -49,8 +49,8 @@ function Story({ n: story }: { n: Article }) {
   const n = { ...story, image: story.image ?? car?.image?.src ?? undefined }
   useEffect(() => {
     setSeo({
-      title: `${n.title} · SahiCar`,
-      description: n.description,
+      title: fitTitle(n.seoTitle ?? n.title),
+      description: fitDesc(n.description),
       path: `/news/${n.slug}`,
       image: n.image,
       ld: [
@@ -70,7 +70,7 @@ function Story({ n: story }: { n: Article }) {
         <div className="crumbs small dim"><Link to="/news">News</Link></div>
         <h1>{n.title}</h1>
         <div className="small dim">By SahiCar · {day(n.date)}{n.updated && n.updated !== n.date ? ` · updated ${day(n.updated)}` : ''}</div>
-        {n.youtube ? <div className="g-video"><iframe src={`https://www.youtube-nocookie.com/embed/${n.youtube}`} title={n.title} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen /></div> : n.image && <img className="g-hero" src={n.image} alt={car ? `${car.brand} ${car.model}` : ''} />}
+        {n.youtube ? <div className="g-video"><iframe src={`https://www.youtube-nocookie.com/embed/${n.youtube}`} title={n.title} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen /></div> : n.image && <img className="g-hero" src={n.image} alt={car ? `${car.brand} ${car.model}` : ''} fetchPriority="high" decoding="async" width={1280} height={800} />}
         {n.body.map((b, i) => ('h2' in b ? <h2 key={i}>{b.h2}</h2> : 'ul' in b ? <ul key={i} className="g-ul">{b.ul.map((x) => <li key={x}>{x}</li>)}</ul> : <p key={i}>{b.p}</p>))}
         {car && (
           <div className="g-cta card"><b>{car.brand} {car.model}: on-road price for your city</b> <span className="muted">Variants, 5-year cost and our verdict.</span> <Link to={`/car/${car.id}`} className="btn btn-primary btn-sm">See the {car.model}</Link></div>

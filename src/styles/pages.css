@@ -1492,3 +1492,9 @@ button.v-row:hover {
 .launch-strip .ls-title { flex: 1; font-weight: 600; font-size: 15px; line-height: 1.35; }
 .launch-strip:hover { box-shadow: var(--shadow-md); }
 @media (max-width: 720px) { .launch-strip { flex-wrap: wrap; gap: 8px; } }
+.g-city-head { display: grid; grid-template-columns: 280px 1fr; gap: 24px; align-items: center; margin-bottom: 18px; }
+.g-city-img { border-radius: 16px; overflow: hidden; }
+.g-city .g-tr { grid-template-columns: 1.8fr 1fr 1fr 0.9fr 1fr 1fr; }
+.g-tr.g-pick { background: var(--amber-soft); }
+.g-tr .chip.small { font-size: 11px; padding: 2px 8px; margin-left: 6px; }
+@media (max-width: 720px) { .g-city-head { grid-template-columns: 1fr; } }

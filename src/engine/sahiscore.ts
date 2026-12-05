@@ -415,7 +415,7 @@ function explain(sc: Omit<Scored, 'reasons' | 'caveats' | 'badges'>, a: Answers,
     }
     push('fuel', why[pt.fuel])
   }
-  if (dims.space >= 75) push('space', `${car.dims.boot ?? '—'} L boot and ${car.dims.wheelbase ?? '—'} mm wheelbase fit ${a.people} ${a.people === 1 ? 'person' : 'people'}${a.elders ? ' with easy ingress for elders' : ''}`)
+  if (dims.space >= 75) push('space', `${[car.dims.boot ? `${car.dims.boot} L boot` : '', car.dims.wheelbase ? `${car.dims.wheelbase} mm wheelbase` : ''].filter(Boolean).join(' and ') || 'Cabin and boot'} fit ${a.people} ${a.people === 1 ? 'person' : 'people'}${a.elders ? ' with easy ingress for elders' : ''}`)
   if (dims.terrain >= 80 && weights.terrain > 6) push('terrain', `${extra.gc} mm ground clearance clears your roads (we look for ${extra.T} mm+)`)
   if (dims.drive >= 80 && weights.drive > 7) push('drive', `${GEAR_LABEL[sc.gear]} ${a.traffic === 'heavy' ? 'takes the pain out of traffic' : 'is easy to live with'}${a.parking === 'tight' ? '; compact enough for tight parking' : ''}`)
   if (dims.performance >= 70) push('performance', `${pt.powerPs ?? '—'} PS / ${pt.torqueNm ?? '—'} Nm — effortless overtakes`)

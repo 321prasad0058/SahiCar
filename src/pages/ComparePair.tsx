@@ -5,7 +5,7 @@ import { CarImage } from '../components/CarImage'
 import { FaqList, LinkChips, Missing, faqLd, useNoindex, type Faq } from '../components/GuideBits'
 import { carById } from '../data'
 import { BODY_LABEL, FUEL_LABEL, type Car } from '../data/types'
-import { brandSlug, dataMonth, efficiencyText, neutralScores, onRoadFrom, pairBySlug, pairsFor, PROFILE_NOTE, safetyText, type Pair } from '../lib/guides'
+import { brandSlug, dataMonth, efficiencyText, fitDesc, fitTitle, neutralScores, onRoadFrom, pairBySlug, pairsFor, PROFILE_NOTE, safetyText, type Pair } from '../lib/guides'
 import { lakh } from '../lib/format'
 import { SITE, crumbs, setSeo } from '../lib/seo'
 
@@ -77,8 +77,8 @@ function PairView({ p, A, B }: { p: Pair; A: Car; B: Car }) {
 
   useEffect(() => {
     setSeo({
-      title: `${nA} vs ${nB}: price, on-road, safety and which to buy · SahiCar`,
-      description: `${nA} vs ${nB} compared: ${lakh(A.price.min)} vs ${lakh(B.price.min)} starting price, on-road cost, crash rating, boot, power and resale, with an honest verdict on which to buy.`,
+      title: fitTitle(`${A.model} vs ${B.model}: price, safety & which to buy`),
+      description: fitDesc(`${nA} vs ${nB}: ${lakh(A.price.min)} vs ${lakh(B.price.min)} to start, on-road cost, crash rating, boot, power and resale, and which one to buy.`),
       path: `/compare/${p.slug}`,
       image: A.image?.src ?? B.image?.src,
       ld: [

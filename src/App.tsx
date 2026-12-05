@@ -40,6 +40,7 @@ const ComparePair = lazyPage(() => import('./pages/ComparePair'))
 const NewsPage = lazyPage(() => import('./pages/NewsPage'))
 const NewsList = lazyPage(() => import('./pages/NewsPage').then((m) => ({ default: m.NewsList })))
 const GuidesHub = lazyPage(() => import('./pages/GuidesHub'))
+const CityPrice = lazyPage(() => import('./pages/CityPrice'))
 const FeedbackSheet = lazyPage(() => import('./components/Feedback'))
 const GetApp = lazyPage(() => import('./components/GetApp'))
 const AppCoach = lazyPage(() => import('./components/AppCoach'))
@@ -104,6 +105,7 @@ export default function App() {
             <Route path="/sahifit" element={<Wizard />} />
             <Route path="/results" element={<Results />} />
             <Route path="/car/:id" element={<CarDetail />} />
+            <Route path="/car/:id/:sub" element={<CityPrice />} />
             <Route path="/explore" element={<Explore />} />
             <Route path="/compare" element={<Compare />} />
             <Route path="/upcoming" element={<Upcoming />} />
