@@ -1,0 +1,1155 @@
+{
+ "updated": "2026-12-05",
+ "dataMonth": "2026-12",
+ "brands": [
+  {
+   "slug": "audi",
+   "name": "Audi",
+   "count": 3
+  },
+  {
+   "slug": "bmw",
+   "name": "BMW",
+   "count": 4
+  },
+  {
+   "slug": "byd",
+   "name": "BYD",
+   "count": 4
+  },
+  {
+   "slug": "citroen",
+   "name": "Citroen",
+   "count": 5
+  },
+  {
+   "slug": "denza",
+   "name": "Denza",
+   "count": 2
+  },
+  {
+   "slug": "honda",
+   "name": "Honda",
+   "count": 6
+  },
+  {
+   "slug": "hyundai",
+   "name": "Hyundai",
+   "count": 14
+  },
+  {
+   "slug": "jeep",
+   "name": "Jeep",
+   "count": 4
+  },
+  {
+   "slug": "kia",
+   "name": "Kia",
+   "count": 10
+  },
+  {
+   "slug": "mg",
+   "name": "MG",
+   "count": 11
+  },
+  {
+   "slug": "mahindra",
+   "name": "Mahindra",
+   "count": 13
+  },
+  {
+   "slug": "maruti-suzuki",
+   "name": "Maruti Suzuki",
+   "count": 18
+  },
+  {
+   "slug": "mercedes-benz",
+   "name": "Mercedes-Benz",
+   "count": 4
+  },
+  {
+   "slug": "mini",
+   "name": "Mini",
+   "count": 1
+  },
+  {
+   "slug": "nissan",
+   "name": "Nissan",
+   "count": 4
+  },
+  {
+   "slug": "renault",
+   "name": "Renault",
+   "count": 4
+  },
+  {
+   "slug": "skoda",
+   "name": "Skoda",
+   "count": 5
+  },
+  {
+   "slug": "tata",
+   "name": "Tata",
+   "count": 15
+  },
+  {
+   "slug": "tesla",
+   "name": "Tesla",
+   "count": 1
+  },
+  {
+   "slug": "toyota",
+   "name": "Toyota",
+   "count": 13
+  },
+  {
+   "slug": "vinfast",
+   "name": "VinFast",
+   "count": 3
+  },
+  {
+   "slug": "volkswagen",
+   "name": "Volkswagen",
+   "count": 5
+  },
+  {
+   "slug": "volvo",
+   "name": "Volvo",
+   "count": 1
+  }
+ ],
+ "budgets": [
+  {
+   "slug": "best-cars-under-5-lakh",
+   "kind": "all",
+   "cap": 5,
+   "label": "cars",
+   "count": 7
+  },
+  {
+   "slug": "best-cars-under-6-lakh",
+   "kind": "all",
+   "cap": 6,
+   "label": "cars",
+   "count": 22
+  },
+  {
+   "slug": "best-cars-under-7-lakh",
+   "kind": "all",
+   "cap": 7,
+   "label": "cars",
+   "count": 26
+  },
+  {
+   "slug": "best-cars-under-8-lakh",
+   "kind": "all",
+   "cap": 8,
+   "label": "cars",
+   "count": 36
+  },
+  {
+   "slug": "best-cars-under-10-lakh",
+   "kind": "all",
+   "cap": 10,
+   "label": "cars",
+   "count": 49
+  },
+  {
+   "slug": "best-cars-under-12-lakh",
+   "kind": "all",
+   "cap": 12,
+   "label": "cars",
+   "count": 66
+  },
+  {
+   "slug": "best-cars-under-15-lakh",
+   "kind": "all",
+   "cap": 15,
+   "label": "cars",
+   "count": 81
+  },
+  {
+   "slug": "best-cars-under-20-lakh",
+   "kind": "all",
+   "cap": 20,
+   "label": "cars",
+   "count": 97
+  },
+  {
+   "slug": "best-cars-under-25-lakh",
+   "kind": "all",
+   "cap": 25,
+   "label": "cars",
+   "count": 105
+  },
+  {
+   "slug": "best-cars-under-30-lakh",
+   "kind": "all",
+   "cap": 30,
+   "label": "cars",
+   "count": 109
+  },
+  {
+   "slug": "best-suv-under-8-lakh",
+   "kind": "suv",
+   "cap": 8,
+   "label": "SUVs",
+   "count": 13
+  },
+  {
+   "slug": "best-suv-under-10-lakh",
+   "kind": "suv",
+   "cap": 10,
+   "label": "SUVs",
+   "count": 22
+  },
+  {
+   "slug": "best-suv-under-12-lakh",
+   "kind": "suv",
+   "cap": 12,
+   "label": "SUVs",
+   "count": 34
+  },
+  {
+   "slug": "best-suv-under-15-lakh",
+   "kind": "suv",
+   "cap": 15,
+   "label": "SUVs",
+   "count": 48
+  },
+  {
+   "slug": "best-suv-under-20-lakh",
+   "kind": "suv",
+   "cap": 20,
+   "label": "SUVs",
+   "count": 61
+  },
+  {
+   "slug": "best-suv-under-25-lakh",
+   "kind": "suv",
+   "cap": 25,
+   "label": "SUVs",
+   "count": 68
+  },
+  {
+   "slug": "best-suv-under-30-lakh",
+   "kind": "suv",
+   "cap": 30,
+   "label": "SUVs",
+   "count": 70
+  },
+  {
+   "slug": "best-hatchback-under-5-lakh",
+   "kind": "hatchback",
+   "cap": 5,
+   "label": "hatchbacks",
+   "count": 7
+  },
+  {
+   "slug": "best-hatchback-under-6-lakh",
+   "kind": "hatchback",
+   "cap": 6,
+   "label": "hatchbacks",
+   "count": 12
+  },
+  {
+   "slug": "best-hatchback-under-7-lakh",
+   "kind": "hatchback",
+   "cap": 7,
+   "label": "hatchbacks",
+   "count": 14
+  },
+  {
+   "slug": "best-hatchback-under-8-lakh",
+   "kind": "hatchback",
+   "cap": 8,
+   "label": "hatchbacks",
+   "count": 15
+  },
+  {
+   "slug": "best-hatchback-under-10-lakh",
+   "kind": "hatchback",
+   "cap": 10,
+   "label": "hatchbacks",
+   "count": 16
+  },
+  {
+   "slug": "best-sedan-under-8-lakh",
+   "kind": "sedan",
+   "cap": 8,
+   "label": "sedans",
+   "count": 5
+  },
+  {
+   "slug": "best-sedan-under-10-lakh",
+   "kind": "sedan",
+   "cap": 10,
+   "label": "sedans",
+   "count": 6
+  },
+  {
+   "slug": "best-sedan-under-12-lakh",
+   "kind": "sedan",
+   "cap": 12,
+   "label": "sedans",
+   "count": 9
+  },
+  {
+   "slug": "best-sedan-under-15-lakh",
+   "kind": "sedan",
+   "cap": 15,
+   "label": "sedans",
+   "count": 9
+  },
+  {
+   "slug": "best-7-seater-under-10-lakh",
+   "kind": "seven",
+   "cap": 10,
+   "label": "7-seaters",
+   "count": 7
+  },
+  {
+   "slug": "best-7-seater-under-12-lakh",
+   "kind": "seven",
+   "cap": 12,
+   "label": "7-seaters",
+   "count": 8
+  },
+  {
+   "slug": "best-7-seater-under-15-lakh",
+   "kind": "seven",
+   "cap": 15,
+   "label": "7-seaters",
+   "count": 13
+  },
+  {
+   "slug": "best-7-seater-under-20-lakh",
+   "kind": "seven",
+   "cap": 20,
+   "label": "7-seaters",
+   "count": 18
+  },
+  {
+   "slug": "best-7-seater-under-30-lakh",
+   "kind": "seven",
+   "cap": 30,
+   "label": "7-seaters",
+   "count": 25
+  },
+  {
+   "slug": "best-electric-car-under-15-lakh",
+   "kind": "ev",
+   "cap": 15,
+   "label": "electric cars",
+   "count": 8
+  },
+  {
+   "slug": "best-electric-car-under-20-lakh",
+   "kind": "ev",
+   "cap": 20,
+   "label": "electric cars",
+   "count": 19
+  },
+  {
+   "slug": "best-electric-car-under-25-lakh",
+   "kind": "ev",
+   "cap": 25,
+   "label": "electric cars",
+   "count": 26
+  },
+  {
+   "slug": "best-electric-car-under-30-lakh",
+   "kind": "ev",
+   "cap": 30,
+   "label": "electric cars",
+   "count": 27
+  },
+  {
+   "slug": "best-automatic-car-under-7-lakh",
+   "kind": "automatic",
+   "cap": 7,
+   "label": "automatic cars",
+   "count": 11
+  },
+  {
+   "slug": "best-automatic-car-under-8-lakh",
+   "kind": "automatic",
+   "cap": 8,
+   "label": "automatic cars",
+   "count": 21
+  },
+  {
+   "slug": "best-automatic-car-under-10-lakh",
+   "kind": "automatic",
+   "cap": 10,
+   "label": "automatic cars",
+   "count": 33
+  },
+  {
+   "slug": "best-automatic-car-under-12-lakh",
+   "kind": "automatic",
+   "cap": 12,
+   "label": "automatic cars",
+   "count": 39
+  },
+  {
+   "slug": "best-automatic-car-under-15-lakh",
+   "kind": "automatic",
+   "cap": 15,
+   "label": "automatic cars",
+   "count": 69
+  }
+ ],
+ "pairs": [
+  {
+   "slug": "hyundai-creta-vs-kia-seltos",
+   "a": "hyundai-creta",
+   "b": "kia-seltos"
+  },
+  {
+   "slug": "hyundai-creta-vs-maruti-grand-vitara",
+   "a": "hyundai-creta",
+   "b": "maruti-grand-vitara"
+  },
+  {
+   "slug": "hyundai-creta-vs-tata-curvv",
+   "a": "hyundai-creta",
+   "b": "tata-curvv"
+  },
+  {
+   "slug": "honda-elevate-vs-hyundai-creta",
+   "a": "honda-elevate",
+   "b": "hyundai-creta"
+  },
+  {
+   "slug": "kia-seltos-vs-maruti-victoris",
+   "a": "kia-seltos",
+   "b": "maruti-victoris"
+  },
+  {
+   "slug": "maruti-brezza-vs-tata-nexon",
+   "a": "maruti-brezza",
+   "b": "tata-nexon"
+  },
+  {
+   "slug": "hyundai-venue-vs-kia-sonet",
+   "a": "hyundai-venue",
+   "b": "kia-sonet"
+  },
+  {
+   "slug": "mahindra-xuv-3xo-vs-tata-nexon",
+   "a": "mahindra-xuv-3xo",
+   "b": "tata-nexon"
+  },
+  {
+   "slug": "hyundai-venue-vs-maruti-brezza",
+   "a": "hyundai-venue",
+   "b": "maruti-brezza"
+  },
+  {
+   "slug": "skoda-kylaq-vs-tata-nexon",
+   "a": "skoda-kylaq",
+   "b": "tata-nexon"
+  },
+  {
+   "slug": "maruti-fronx-vs-toyota-urban-cruiser-taisor",
+   "a": "maruti-fronx",
+   "b": "toyota-urban-cruiser-taisor"
+  },
+  {
+   "slug": "hyundai-i20-vs-maruti-baleno",
+   "a": "hyundai-i20",
+   "b": "maruti-baleno"
+  },
+  {
+   "slug": "hyundai-exter-vs-maruti-swift",
+   "a": "hyundai-exter",
+   "b": "maruti-swift"
+  },
+  {
+   "slug": "hyundai-exter-vs-tata-punch",
+   "a": "hyundai-exter",
+   "b": "tata-punch"
+  },
+  {
+   "slug": "maruti-swift-vs-tata-punch",
+   "a": "maruti-swift",
+   "b": "tata-punch"
+  },
+  {
+   "slug": "maruti-wagon-r-vs-tata-tiago",
+   "a": "maruti-wagon-r",
+   "b": "tata-tiago"
+  },
+  {
+   "slug": "maruti-alto-k10-vs-renault-kwid",
+   "a": "maruti-alto-k10",
+   "b": "renault-kwid"
+  },
+  {
+   "slug": "honda-amaze-vs-maruti-dzire",
+   "a": "honda-amaze",
+   "b": "maruti-dzire"
+  },
+  {
+   "slug": "hyundai-aura-vs-maruti-dzire",
+   "a": "hyundai-aura",
+   "b": "maruti-dzire"
+  },
+  {
+   "slug": "honda-city-vs-hyundai-verna",
+   "a": "honda-city",
+   "b": "hyundai-verna"
+  },
+  {
+   "slug": "maruti-grand-vitara-vs-toyota-urban-cruiser-hyryder",
+   "a": "maruti-grand-vitara",
+   "b": "toyota-urban-cruiser-hyryder"
+  },
+  {
+   "slug": "mahindra-xuv-7xo-vs-tata-safari",
+   "a": "mahindra-xuv-7xo",
+   "b": "tata-safari"
+  },
+  {
+   "slug": "mahindra-xuv-7xo-vs-tata-harrier",
+   "a": "mahindra-xuv-7xo",
+   "b": "tata-harrier"
+  },
+  {
+   "slug": "mahindra-scorpio-n-vs-mahindra-xuv-7xo",
+   "a": "mahindra-scorpio-n",
+   "b": "mahindra-xuv-7xo"
+  },
+  {
+   "slug": "maruti-ertiga-vs-toyota-innova-hycross",
+   "a": "maruti-ertiga",
+   "b": "toyota-innova-hycross"
+  },
+  {
+   "slug": "kia-carens-clavis-vs-maruti-ertiga",
+   "a": "kia-carens-clavis",
+   "b": "maruti-ertiga"
+  },
+  {
+   "slug": "mahindra-scorpio-n-vs-mahindra-thar-roxx",
+   "a": "mahindra-scorpio-n",
+   "b": "mahindra-thar-roxx"
+  },
+  {
+   "slug": "mahindra-xuv-7xo-vs-toyota-fortuner",
+   "a": "mahindra-xuv-7xo",
+   "b": "toyota-fortuner"
+  },
+  {
+   "slug": "mahindra-xuv-3xo-vs-tata-nexon-ev",
+   "a": "mahindra-xuv-3xo",
+   "b": "tata-nexon-ev"
+  },
+  {
+   "slug": "tata-nexon-ev-vs-tata-punch-ev",
+   "a": "tata-nexon-ev",
+   "b": "tata-punch-ev"
+  },
+  {
+   "slug": "mg-windsor-ev-vs-tata-nexon-ev",
+   "a": "mg-windsor-ev",
+   "b": "tata-nexon-ev"
+  },
+  {
+   "slug": "hyundai-creta-electric-vs-tata-curvv-ev",
+   "a": "hyundai-creta-electric",
+   "b": "tata-curvv-ev"
+  },
+  {
+   "slug": "hyundai-creta-electric-vs-mahindra-be-6",
+   "a": "hyundai-creta-electric",
+   "b": "mahindra-be-6"
+  },
+  {
+   "slug": "honda-0-alpha-vs-hyundai-creta-electric",
+   "a": "honda-0-alpha",
+   "b": "hyundai-creta-electric"
+  },
+  {
+   "slug": "honda-0-alpha-vs-tata-curvv-ev",
+   "a": "honda-0-alpha",
+   "b": "tata-curvv-ev"
+  },
+  {
+   "slug": "honda-0-alpha-vs-mahindra-be-6",
+   "a": "honda-0-alpha",
+   "b": "mahindra-be-6"
+  },
+  {
+   "slug": "honda-0-alpha-vs-tata-sierra-ev",
+   "a": "honda-0-alpha",
+   "b": "tata-sierra-ev"
+  },
+  {
+   "slug": "hyundai-i20-vs-tata-altroz",
+   "a": "hyundai-i20",
+   "b": "tata-altroz"
+  },
+  {
+   "slug": "kia-sonet-vs-tata-nexon",
+   "a": "kia-sonet",
+   "b": "tata-nexon"
+  },
+  {
+   "slug": "maruti-victoris-vs-renault-duster",
+   "a": "maruti-victoris",
+   "b": "renault-duster"
+  },
+  {
+   "slug": "mahindra-xev-9e-vs-tata-harrier-ev",
+   "a": "mahindra-xev-9e",
+   "b": "tata-harrier-ev"
+  },
+  {
+   "slug": "maruti-grand-vitara-vs-skoda-kushaq",
+   "a": "maruti-grand-vitara",
+   "b": "skoda-kushaq"
+  },
+  {
+   "slug": "nissan-gravite-vs-renault-triber",
+   "a": "nissan-gravite",
+   "b": "renault-triber"
+  },
+  {
+   "slug": "hyundai-bayon-vs-tata-curvv",
+   "a": "hyundai-bayon",
+   "b": "tata-curvv"
+  },
+  {
+   "slug": "nissan-tekton-vs-renault-duster",
+   "a": "nissan-tekton",
+   "b": "renault-duster"
+  },
+  {
+   "slug": "kia-seltos-vs-tata-sierra",
+   "a": "kia-seltos",
+   "b": "tata-sierra"
+  },
+  {
+   "slug": "renault-duster-vs-skoda-kushaq",
+   "a": "renault-duster",
+   "b": "skoda-kushaq"
+  },
+  {
+   "slug": "skoda-kylaq-vs-toyota-urban-cruiser-taisor",
+   "a": "skoda-kylaq",
+   "b": "toyota-urban-cruiser-taisor"
+  },
+  {
+   "slug": "mg-zs-ev-vs-vinfast-vf6",
+   "a": "mg-zs-ev",
+   "b": "vinfast-vf6"
+  },
+  {
+   "slug": "maruti-grand-vitara-vs-volkswagen-taigun",
+   "a": "maruti-grand-vitara",
+   "b": "volkswagen-taigun"
+  },
+  {
+   "slug": "kia-sonet-vs-maruti-brezza",
+   "a": "kia-sonet",
+   "b": "maruti-brezza"
+  },
+  {
+   "slug": "hyundai-creta-vs-volkswagen-taigun",
+   "a": "hyundai-creta",
+   "b": "volkswagen-taigun"
+  },
+  {
+   "slug": "nissan-tekton-vs-skoda-kushaq",
+   "a": "nissan-tekton",
+   "b": "skoda-kushaq"
+  },
+  {
+   "slug": "maruti-brezza-vs-skoda-kylaq",
+   "a": "maruti-brezza",
+   "b": "skoda-kylaq"
+  },
+  {
+   "slug": "skoda-kushaq-vs-volkswagen-taigun",
+   "a": "skoda-kushaq",
+   "b": "volkswagen-taigun"
+  },
+  {
+   "slug": "maruti-victoris-vs-nissan-tekton",
+   "a": "maruti-victoris",
+   "b": "nissan-tekton"
+  },
+  {
+   "slug": "maruti-brezza-vs-toyota-urban-cruiser-taisor",
+   "a": "maruti-brezza",
+   "b": "toyota-urban-cruiser-taisor"
+  },
+  {
+   "slug": "maruti-victoris-vs-skoda-kushaq",
+   "a": "maruti-victoris",
+   "b": "skoda-kushaq"
+  },
+  {
+   "slug": "mahindra-be-6-vs-tata-sierra-ev",
+   "a": "mahindra-be-6",
+   "b": "tata-sierra-ev"
+  },
+  {
+   "slug": "maruti-baleno-vs-tata-altroz",
+   "a": "maruti-baleno",
+   "b": "tata-altroz"
+  },
+  {
+   "slug": "hyundai-verna-vs-volkswagen-virtus",
+   "a": "hyundai-verna",
+   "b": "volkswagen-virtus"
+  },
+  {
+   "slug": "nissan-magnite-vs-renault-kiger",
+   "a": "nissan-magnite",
+   "b": "renault-kiger"
+  },
+  {
+   "slug": "mahindra-scorpio-n-vs-tata-safari",
+   "a": "mahindra-scorpio-n",
+   "b": "tata-safari"
+  },
+  {
+   "slug": "hyundai-creta-vs-maruti-victoris",
+   "a": "hyundai-creta",
+   "b": "maruti-victoris"
+  },
+  {
+   "slug": "hyundai-venue-vs-kia-syros",
+   "a": "hyundai-venue",
+   "b": "kia-syros"
+  },
+  {
+   "slug": "hyundai-venue-vs-mahindra-xuv-3xo",
+   "a": "hyundai-venue",
+   "b": "mahindra-xuv-3xo"
+  },
+  {
+   "slug": "kia-sonet-vs-toyota-urban-cruiser-taisor",
+   "a": "kia-sonet",
+   "b": "toyota-urban-cruiser-taisor"
+  },
+  {
+   "slug": "nissan-tekton-vs-tata-curvv",
+   "a": "nissan-tekton",
+   "b": "tata-curvv"
+  },
+  {
+   "slug": "honda-0-alpha-vs-mg-zs-ev",
+   "a": "honda-0-alpha",
+   "b": "mg-zs-ev"
+  },
+  {
+   "slug": "hyundai-bayon-vs-nissan-tekton",
+   "a": "hyundai-bayon",
+   "b": "nissan-tekton"
+  },
+  {
+   "slug": "mahindra-xev-9s-vs-tata-harrier-ev",
+   "a": "mahindra-xev-9s",
+   "b": "tata-harrier-ev"
+  },
+  {
+   "slug": "renault-duster-vs-tata-curvv",
+   "a": "renault-duster",
+   "b": "tata-curvv"
+  },
+  {
+   "slug": "tata-nexon-vs-toyota-urban-cruiser-taisor",
+   "a": "tata-nexon",
+   "b": "toyota-urban-cruiser-taisor"
+  },
+  {
+   "slug": "mahindra-scorpio-n-vs-tata-harrier",
+   "a": "mahindra-scorpio-n",
+   "b": "tata-harrier"
+  },
+  {
+   "slug": "kia-sonet-vs-skoda-kylaq",
+   "a": "kia-sonet",
+   "b": "skoda-kylaq"
+  },
+  {
+   "slug": "honda-0-alpha-vs-vinfast-vf6",
+   "a": "honda-0-alpha",
+   "b": "vinfast-vf6"
+  },
+  {
+   "slug": "hyundai-creta-electric-vs-tata-sierra-ev",
+   "a": "hyundai-creta-electric",
+   "b": "tata-sierra-ev"
+  },
+  {
+   "slug": "tata-curvv-ev-vs-vinfast-vf6",
+   "a": "tata-curvv-ev",
+   "b": "vinfast-vf6"
+  },
+  {
+   "slug": "kia-sonet-vs-mahindra-xuv-3xo",
+   "a": "kia-sonet",
+   "b": "mahindra-xuv-3xo"
+  },
+  {
+   "slug": "mg-zs-ev-vs-tata-curvv-ev",
+   "a": "mg-zs-ev",
+   "b": "tata-curvv-ev"
+  },
+  {
+   "slug": "maruti-e-vitara-vs-tata-curvv-ev",
+   "a": "maruti-e-vitara",
+   "b": "tata-curvv-ev"
+  },
+  {
+   "slug": "skoda-slavia-vs-volkswagen-virtus",
+   "a": "skoda-slavia",
+   "b": "volkswagen-virtus"
+  },
+  {
+   "slug": "hyundai-creta-vs-tata-sierra",
+   "a": "hyundai-creta",
+   "b": "tata-sierra"
+  },
+  {
+   "slug": "kia-seltos-vs-volkswagen-taigun",
+   "a": "kia-seltos",
+   "b": "volkswagen-taigun"
+  },
+  {
+   "slug": "hyundai-bayon-vs-renault-duster",
+   "a": "hyundai-bayon",
+   "b": "renault-duster"
+  },
+  {
+   "slug": "skoda-kodiaq-vs-toyota-fortuner",
+   "a": "skoda-kodiaq",
+   "b": "toyota-fortuner"
+  },
+  {
+   "slug": "tata-sierra-vs-volkswagen-taigun",
+   "a": "tata-sierra",
+   "b": "volkswagen-taigun"
+  },
+  {
+   "slug": "tata-harrier-ev-vs-vinfast-vf7",
+   "a": "tata-harrier-ev",
+   "b": "vinfast-vf7"
+  },
+  {
+   "slug": "honda-elevate-vs-volkswagen-taigun",
+   "a": "honda-elevate",
+   "b": "volkswagen-taigun"
+  },
+  {
+   "slug": "hyundai-creta-electric-vs-mg-zs-ev",
+   "a": "hyundai-creta-electric",
+   "b": "mg-zs-ev"
+  },
+  {
+   "slug": "mahindra-xev-9e-vs-vinfast-vf7",
+   "a": "mahindra-xev-9e",
+   "b": "vinfast-vf7"
+  },
+  {
+   "slug": "kia-syros-vs-mahindra-xuv-3xo",
+   "a": "kia-syros",
+   "b": "mahindra-xuv-3xo"
+  },
+  {
+   "slug": "hyundai-verna-vs-skoda-slavia",
+   "a": "hyundai-verna",
+   "b": "skoda-slavia"
+  },
+  {
+   "slug": "hyundai-bayon-vs-mg-astor",
+   "a": "hyundai-bayon",
+   "b": "mg-astor"
+  },
+  {
+   "slug": "honda-elevate-vs-tata-sierra",
+   "a": "honda-elevate",
+   "b": "tata-sierra"
+  },
+  {
+   "slug": "maruti-celerio-vs-renault-kwid",
+   "a": "maruti-celerio",
+   "b": "renault-kwid"
+  },
+  {
+   "slug": "maruti-e-vitara-vs-mg-windsor-ev",
+   "a": "maruti-e-vitara",
+   "b": "mg-windsor-ev"
+  },
+  {
+   "slug": "citroen-aircross-vs-mg-astor",
+   "a": "citroen-aircross",
+   "b": "mg-astor"
+  },
+  {
+   "slug": "hyundai-alcazar-vs-mahindra-xuv-7xo",
+   "a": "hyundai-alcazar",
+   "b": "mahindra-xuv-7xo"
+  },
+  {
+   "slug": "hyundai-i20-vs-maruti-swift",
+   "a": "hyundai-i20",
+   "b": "maruti-swift"
+  },
+  {
+   "slug": "maruti-e-vitara-vs-mg-zs-ev",
+   "a": "maruti-e-vitara",
+   "b": "mg-zs-ev"
+  },
+  {
+   "slug": "honda-elevate-vs-skoda-kushaq",
+   "a": "honda-elevate",
+   "b": "skoda-kushaq"
+  },
+  {
+   "slug": "mahindra-scorpio-classic-vs-toyota-urban-cruiser-hyryder",
+   "a": "mahindra-scorpio-classic",
+   "b": "toyota-urban-cruiser-hyryder"
+  },
+  {
+   "slug": "citroen-c5-aircross-vs-skoda-kodiaq",
+   "a": "citroen-c5-aircross",
+   "b": "skoda-kodiaq"
+  },
+  {
+   "slug": "mg-comet-ev-vs-tata-tiago-ev",
+   "a": "mg-comet-ev",
+   "b": "tata-tiago-ev"
+  },
+  {
+   "slug": "maruti-swift-vs-tata-altroz",
+   "a": "maruti-swift",
+   "b": "tata-altroz"
+  },
+  {
+   "slug": "mg-astor-vs-tata-curvv",
+   "a": "mg-astor",
+   "b": "tata-curvv"
+  },
+  {
+   "slug": "citroen-c3-vs-tata-tiago",
+   "a": "citroen-c3",
+   "b": "tata-tiago"
+  },
+  {
+   "slug": "honda-elevate-vs-toyota-urban-cruiser-hyryder",
+   "a": "honda-elevate",
+   "b": "toyota-urban-cruiser-hyryder"
+  },
+  {
+   "slug": "hyundai-alcazar-vs-mahindra-scorpio-n",
+   "a": "hyundai-alcazar",
+   "b": "mahindra-scorpio-n"
+  },
+  {
+   "slug": "kia-syros-ev-vs-tata-nexon-ev",
+   "a": "kia-syros-ev",
+   "b": "tata-nexon-ev"
+  },
+  {
+   "slug": "maruti-celerio-vs-tata-tiago",
+   "a": "maruti-celerio",
+   "b": "tata-tiago"
+  },
+  {
+   "slug": "maruti-fronx-vs-skoda-kylaq",
+   "a": "maruti-fronx",
+   "b": "skoda-kylaq"
+  },
+  {
+   "slug": "tata-sierra-vs-toyota-urban-cruiser-hyryder",
+   "a": "tata-sierra",
+   "b": "toyota-urban-cruiser-hyryder"
+  },
+  {
+   "slug": "mahindra-xev-9s-vs-vinfast-vf7",
+   "a": "mahindra-xev-9s",
+   "b": "vinfast-vf7"
+  },
+  {
+   "slug": "honda-amaze-2nd-gen-vs-maruti-dzire",
+   "a": "honda-amaze-2nd-gen",
+   "b": "maruti-dzire"
+  },
+  {
+   "slug": "honda-elevate-vs-mahindra-scorpio-classic",
+   "a": "honda-elevate",
+   "b": "mahindra-scorpio-classic"
+  },
+  {
+   "slug": "tata-altroz-vs-toyota-glanza",
+   "a": "tata-altroz",
+   "b": "toyota-glanza"
+  },
+  {
+   "slug": "mg-windsor-ev-vs-tata-curvv-ev",
+   "a": "mg-windsor-ev",
+   "b": "tata-curvv-ev"
+  },
+  {
+   "slug": "maruti-fronx-vs-tata-nexon",
+   "a": "maruti-fronx",
+   "b": "tata-nexon"
+  },
+  {
+   "slug": "honda-city-vs-volkswagen-virtus",
+   "a": "honda-city",
+   "b": "volkswagen-virtus"
+  },
+  {
+   "slug": "hyundai-i20-vs-toyota-glanza",
+   "a": "hyundai-i20",
+   "b": "toyota-glanza"
+  },
+  {
+   "slug": "hyundai-grand-i10-nios-vs-maruti-wagon-r",
+   "a": "hyundai-grand-i10-nios",
+   "b": "maruti-wagon-r"
+  },
+  {
+   "slug": "kia-syros-vs-tata-nexon",
+   "a": "kia-syros",
+   "b": "tata-nexon"
+  },
+  {
+   "slug": "citroen-c3-vs-maruti-wagon-r",
+   "a": "citroen-c3",
+   "b": "maruti-wagon-r"
+  },
+  {
+   "slug": "kia-syros-ev-vs-mahindra-xuv-3xo-ev",
+   "a": "kia-syros-ev",
+   "b": "mahindra-xuv-3xo-ev"
+  },
+  {
+   "slug": "citroen-basalt-vs-mg-astor",
+   "a": "citroen-basalt",
+   "b": "mg-astor"
+  },
+  {
+   "slug": "hyundai-alcazar-vs-tata-safari",
+   "a": "hyundai-alcazar",
+   "b": "tata-safari"
+  },
+  {
+   "slug": "byd-atto-3-vs-mahindra-xev-9e",
+   "a": "byd-atto-3",
+   "b": "mahindra-xev-9e"
+  },
+  {
+   "slug": "mahindra-xev-9s-vs-mg-hector-tomahawk-ev",
+   "a": "mahindra-xev-9s",
+   "b": "mg-hector-tomahawk-ev"
+  },
+  {
+   "slug": "hyundai-aura-vs-tata-aeris",
+   "a": "hyundai-aura",
+   "b": "tata-aeris"
+  },
+  {
+   "slug": "byd-atto-3-vs-vinfast-vf7",
+   "a": "byd-atto-3",
+   "b": "vinfast-vf7"
+  },
+  {
+   "slug": "hyundai-grand-i10-nios-vs-tata-tiago",
+   "a": "hyundai-grand-i10-nios",
+   "b": "tata-tiago"
+  },
+  {
+   "slug": "mahindra-xuv-3xo-ev-vs-tata-nexon-ev",
+   "a": "mahindra-xuv-3xo-ev",
+   "b": "tata-nexon-ev"
+  },
+  {
+   "slug": "hyundai-alcazar-vs-tata-harrier",
+   "a": "hyundai-alcazar",
+   "b": "tata-harrier"
+  },
+  {
+   "slug": "byd-atto-3-vs-tata-harrier-ev",
+   "a": "byd-atto-3",
+   "b": "tata-harrier-ev"
+  },
+  {
+   "slug": "mg-hector-vs-tata-harrier",
+   "a": "mg-hector",
+   "b": "tata-harrier"
+  },
+  {
+   "slug": "maruti-baleno-vs-toyota-glanza",
+   "a": "maruti-baleno",
+   "b": "toyota-glanza"
+  },
+  {
+   "slug": "maruti-wagon-r-vs-renault-kwid",
+   "a": "maruti-wagon-r",
+   "b": "renault-kwid"
+  },
+  {
+   "slug": "jeep-meridian-vs-kia-sorento",
+   "a": "jeep-meridian",
+   "b": "kia-sorento"
+  },
+  {
+   "slug": "citroen-c5-aircross-vs-toyota-fortuner",
+   "a": "citroen-c5-aircross",
+   "b": "toyota-fortuner"
+  },
+  {
+   "slug": "kia-carens-clavis-vs-maruti-xl6",
+   "a": "kia-carens-clavis",
+   "b": "maruti-xl6"
+  },
+  {
+   "slug": "citroen-aircross-vs-hyundai-bayon",
+   "a": "citroen-aircross",
+   "b": "hyundai-bayon"
+  },
+  {
+   "slug": "hyundai-alcazar-vs-mg-hector",
+   "a": "hyundai-alcazar",
+   "b": "mg-hector"
+  },
+  {
+   "slug": "mg-windsor-ev-vs-vinfast-vf6",
+   "a": "mg-windsor-ev",
+   "b": "vinfast-vf6"
+  },
+  {
+   "slug": "citroen-c3-vs-hyundai-grand-i10-nios",
+   "a": "citroen-c3",
+   "b": "hyundai-grand-i10-nios"
+  },
+  {
+   "slug": "maruti-fronx-vs-nissan-magnite",
+   "a": "maruti-fronx",
+   "b": "nissan-magnite"
+  },
+  {
+   "slug": "hyundai-venue-n-line-vs-kia-syros",
+   "a": "hyundai-venue-n-line",
+   "b": "kia-syros"
+  },
+  {
+   "slug": "mahindra-scorpio-n-vs-mg-hector",
+   "a": "mahindra-scorpio-n",
+   "b": "mg-hector"
+  },
+  {
+   "slug": "hyundai-alcazar-vs-mg-hector-plus",
+   "a": "hyundai-alcazar",
+   "b": "mg-hector-plus"
+  }
+ ]
+}

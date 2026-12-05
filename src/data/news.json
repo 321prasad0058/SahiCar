@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "honda-alpha-launched-price-range-battery-rent",
+  "title": "Honda ALPHA launched in India at ₹18.99 lakh: price, range, battery rent and which variant to buy",
+  "description": "Honda's first EV in India, the ALPHA, is launched at ₹18.99–20.99 lakh (introductory, ex-showroom), or ₹10.89 lakh with battery rent at about ₹3.89/km. Range, charging, variants, on-road price and our pick.",
+  "date": "2026-12-02",
+  "updated": "2026-12-05",
+  "car": "honda-0-alpha",
+  "image": "/cars/ai/honda-0-alpha.webp",
+  "youtube": null,
+  "rivals": ["hyundai-creta-electric", "tata-curvv-ev", "mahindra-be-6", "tata-sierra-ev"],
+  "body": [
+   { "p": "Honda launched the ALPHA, its first electric car for India, on 2 December 2026. Bookings are open and deliveries start in January 2027. It is built at Honda's Tapukara plant in Rajasthan, which Honda says will be the model's global production base, and it is the first Honda in India to wear the new 'H' mark." },
+   { "h2": "Honda ALPHA price" },
+   { "ul": [
+     "Core: ₹18.99 lakh",
+     "Pro: ₹19.99 lakh",
+     "Ultra: ₹20.99 lakh"
+   ] },
+   { "p": "These are introductory ex-showroom prices. On-road in Mumbai, where electric cars pay no road tax, SahiCar estimates about ₹19.87 lakh for the Core, ₹20.91 lakh for the Pro and ₹21.96 lakh for the Ultra. In states that charge road tax on EVs the gap is bigger: about ₹21.01 lakh in Gujarat, ₹21.39 lakh in Karnataka and ₹21.77 lakh in Uttar Pradesh for the Core." },
+   { "h2": "What the ₹10.89 lakh price really means" },
+   { "p": "The headline ₹10.89 lakh is the battery-rental (Battery as a Service, BaaS) price of the Core: you buy the car but rent the battery, at about ₹3.89 for every kilometre you drive, for as long as you own it. The full price is ₹8.10 lakh higher, so renting only works out cheaper if you drive less than about 2.08 lakh km (₹8.10 lakh ÷ ₹3.89). At 15,000 km a year that rent alone is about ₹58,000 a year, and it takes roughly 14 years to reach the break-even point. Check the finance partner's terms before you sign: the rate is quoted for about 60 km a day." },
+   { "h2": "Battery, range and charging" },
+   { "ul": [
+     "One battery for every variant: 51.3 kWh LFP (lithium iron phosphate), liquid-cooled",
+     "Claimed range 502 km (ARAI). Expect roughly 370–390 km in mixed real-world driving (SahiCar estimate)",
+     "Front motor, 165 PS and 196 Nm, front-wheel drive",
+     "DC fast charging up to 90 kW: 15–80% in about 32 minutes",
+     "At home: about 5 hours on an 11 kW wallbox, about 16 hours on the 3.3 kW portable cable",
+     "Battery warranty: 10 years or 2 lakh km, transferable to the next owner"
+   ] },
+   { "p": "Pre-launch reports had expected a bigger 65–75 kWh battery. The single 51.3 kWh pack is smaller than most rivals', and the 196 Nm of torque is modest next to the Mahindra BE 6's 380 Nm." },
+   { "h2": "Size, cabin and features" },
+   { "p": "The ALPHA is 4,359 mm long with a 2,660 mm wheelbase and about 220 mm of ground clearance. The boot is 548 litres (1,220 litres with the rear seats folded), bigger than the Tata Curvv EV, Mahindra BE 6 and Hyundai Creta Electric. Inside there is a 12.9-inch touchscreen, a 10.25-inch digital instrument cluster and wireless Android Auto and Apple CarPlay. Level 2 ADAS and six airbags are standard on every variant. Missing at this price: a sunroof, powered seats, dual-zone climate control and a spare wheel (there is a puncture kit). The ALPHA has not been crash-tested yet." },
+   { "h2": "Which variant to buy" },
+   { "p": "Our pick is the Pro at ₹19.99 lakh (about ₹20.91 lakh on-road in Mumbai). For ₹1 lakh more than the Core it adds the 360° camera, blind-spot and rear cross-traffic alerts, front parking sensors and leatherette seats. The Ultra's extras (ventilated seats, wireless charger, kick-open tailgate, V2L socket) are nice but not essential." },
+   { "h2": "Should you buy it?" },
+   { "p": "Buy it if you drive a mix of city and highway every day, can install a home charger, and want Honda's reliability and safety tech. Wait if you want a sunroof, more range for long highway trips, or a crash-test rating before you commit. Check the on-road price for your own city on the ALPHA's page, and compare it side by side with its rivals." }
+  ]
+ }
+]

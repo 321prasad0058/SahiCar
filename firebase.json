@@ -35,6 +35,7 @@
       { "source": "/garage", "destination": "/shell.html" },
       { "source": "/login", "destination": "/shell.html" },
       { "source": "/car/**", "destination": "/shell.html" },
+      { "source": "/compare/**", "destination": "/shell.html" },
       { "source": "/dev/**", "destination": "/shell.html" }
     ],
     "headers": [
