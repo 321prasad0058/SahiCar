@@ -344,7 +344,7 @@ export default function Landing() {
       <section className="how">
         <div className="wrap">
           <div className="eyebrow" data-reveal>How SahiScore works</div>
-          <h2 className="section-title" data-split>A car advisor that does the maths.</h2>
+          <h2 className="section-title" data-split>A car advisor that does the math.</h2>
           <div className="how-grid" data-stagger>
             {STEPS.map((s, i) => (
               <div key={s.h} className="how-card card">

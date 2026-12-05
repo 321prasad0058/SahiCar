@@ -34,6 +34,12 @@ const About = lazyPage(() => import('./pages/About'))
 const Emi = lazyPage(() => import('./pages/Emi'))
 const AppPage = lazyPage(() => import('./pages/AppPage'))
 const HowWeScore = lazyPage(() => import('./pages/HowWeScore'))
+const BrandPage = lazyPage(() => import('./pages/BrandPage'))
+const BudgetPage = lazyPage(() => import('./pages/BudgetPage'))
+const ComparePair = lazyPage(() => import('./pages/ComparePair'))
+const NewsPage = lazyPage(() => import('./pages/NewsPage'))
+const NewsList = lazyPage(() => import('./pages/NewsPage').then((m) => ({ default: m.NewsList })))
+const GuidesHub = lazyPage(() => import('./pages/GuidesHub'))
 const FeedbackSheet = lazyPage(() => import('./components/Feedback'))
 const GetApp = lazyPage(() => import('./components/GetApp'))
 const AppCoach = lazyPage(() => import('./components/AppCoach'))
@@ -70,7 +76,7 @@ export default function App() {
   useEffect(() => {
     window.scrollTo(0, 0)
     const pg = PAGES[pathname]
-    if (pg) setSeo({ title: pg[0], description: pg[1], path: pathname, ld: pathname === '/' ? [{ '@type': 'WebSite', name: 'SahiCar', url: SITE + '/', publisher: { '@id': SITE + '/#org' } }] : [crumbs([['Home', '/'], [pg[0].split(' · ')[0], pathname]])] })
+    if (pg) setSeo({ title: pg[0], description: pg[1], path: pathname, ld: pathname === '/' ? [{ '@type': 'WebSite', '@id': SITE + '/#website', name: 'SahiCar', alternateName: ['Sahi Car', 'SahiCar India'], url: SITE + '/', inLanguage: 'en-IN', publisher: { '@id': SITE + '/#org' }, potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + '/explore?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }] : [crumbs([['Home', '/'], [pg[0].split(' · ')[0], pathname]])] })
   }, [pathname])
   const dev = pathname.startsWith('/dev/')
   const bare = pathname === '/sahifit' || dev
@@ -107,6 +113,13 @@ export default function App() {
             <Route path="/emi" element={<Emi />} />
             <Route path="/app" element={<AppPage />} />
             <Route path="/how-we-score" element={<HowWeScore />} />
+            <Route path="/guides" element={<GuidesHub />} />
+            <Route path="/brand/:slug" element={<BrandPage />} />
+            <Route path="/compare/:pair" element={<ComparePair />} />
+            <Route path="/news" element={<NewsList />} />
+            <Route path="/news/:slug" element={<NewsPage />} />
+            {/* best-…-under-N-lakh guides (unknown one-segment addresses fall through to the not-found page) */}
+            <Route path="/:guide" element={<BudgetPage />} />
             {DevCars && <Route path="/dev/cars" element={<DevCars />} />}
             <Route path="*" element={<NotFound />} />
           </Routes>

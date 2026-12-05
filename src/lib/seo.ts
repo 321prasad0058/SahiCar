@@ -10,9 +10,13 @@ export const ORG = {
   '@type': 'Organization',
   '@id': `${SITE}/#org`,
   name: 'SahiCar',
+  alternateName: 'Sahi Car',
   url: `${SITE}/`,
-  logo: `${SITE}/icon-192.png`,
-  description: "India's free, unbiased car advisor",
+  logo: { '@type': 'ImageObject', url: `${SITE}/app-icon/v4/any-512.png`, width: 512, height: 512 },
+  description: "India's free, unbiased car advisor: honest prices, on-road cost, safety and the right car for you",
+  slogan: 'The right car, honestly',
+  areaServed: { '@type': 'Country', name: 'India' },
+  // add the LinkedIn company page and X profile here once their exact addresses are confirmed
   sameAs: ['https://www.youtube.com/@SahiCar', 'https://www.instagram.com/sahicar.official/'],
 }
 

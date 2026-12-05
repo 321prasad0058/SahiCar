@@ -23,7 +23,8 @@ export default function Explore() {
   const answers = useStore((s) => s.answers)
   const done = useStore((s) => s.done)
   const [params] = useSearchParams()
-  const [q, setQ] = useState('')
+  // ?q= from search engines' site search box (WebSite SearchAction) and shared links
+  const [q, setQ] = useState(() => params.get('q') ?? '')
   // the list of names under the box: open while typing, closed once one is picked
   const [open, setOpen] = useState(false)
   const [hi, setHi] = useState(-1)

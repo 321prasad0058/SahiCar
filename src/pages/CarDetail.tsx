@@ -19,6 +19,8 @@ import { inr, lakh, priceRange } from '../lib/format'
 import { toggleCompareGated, toggleSave } from '../lib/gate'
 import { track } from '../lib/track'
 import { useStore } from '../state/store'
+import { FaqList, faqLd, type Faq } from '../components/GuideBits'
+import { brandSlug, efficiencyText, onRoadFrom, otherIn, pairsFor, safetyText } from '../lib/guides'
 import type { CarSpec } from '../webgl/cars/build'
 import type { Studio } from '../webgl/Studio'
 
@@ -220,7 +222,8 @@ export default function CarDetail() {
             ...(car.seats?.length ? { vehicleSeatingCapacity: Math.max(...car.seats) } : {}),
             ...(p.min ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'INR', lowPrice: p.min, highPrice: p.max || p.min, offerCount: car.variants?.length || 1 } } : {}),
           },
-          crumbs([['Home', '/'], ['Explore', '/explore'], [name, `/car/${car.id}`]]),
+          crumbs([['Home', '/'], [`${car.brand} cars`, `/brand/${brandSlug(car.brand)}`], [name, `/car/${car.id}`]]),
+          faqLd(carFaqs(car)),
         ],
       })
     }
@@ -274,7 +277,7 @@ export default function CarDetail() {
   return (
     <div className="page detail">
       <div className="wrap">
-        <div className="crumbs small dim"><Link to="/explore">Explore</Link> / {car.brand} / <span className="muted">{car.model}</span></div>
+        <div className="crumbs small dim"><Link to="/explore">Explore</Link> / <Link to={`/brand/${brandSlug(car.brand)}`}>{car.brand}</Link> / <span className="muted">{car.model}</span></div>
 
         <div className="detail-top">
           <div className="detail-media card">
@@ -303,8 +306,7 @@ export default function CarDetail() {
           </div>
 
           <div className="detail-head">
-            <div className="dim">{car.brand}</div>
-            <h1>{car.model}</h1>
+            <h1><span className="h1-brand">{car.brand}</span> {car.model}<span className="h1-tail"> price in India</span></h1>
             <div className="detail-price">{priceRange(car.price)} <span className="dim small">ex-showroom</span></div>
             <div className="chips">
               <span className="chip">{BODY_LABEL[car.body]}</span>
@@ -479,6 +481,16 @@ export default function CarDetail() {
           </section>
         )}
 
+        {pairsFor(car.id).length > 0 && (
+          <section className="g-links">
+            <h2 className="h-sec">{car.model} vs rivals</h2>
+            <div className="g-chips">{pairsFor(car.id).map((p) => { const o = carById.get(otherIn(p, car.id)); return o ? <Link key={p.slug} to={`/compare/${p.slug}`} className="chip">{car.model} vs {o.brand} {o.model}</Link> : null })}</div>
+          </section>
+        )}
+
+        <FaqList items={carFaqs(car)} title={`${car.brand} ${car.model}: questions buyers ask`} />
+        <p className="small"><Link to={`/brand/${brandSlug(car.brand)}`} className="link-arrow">All {car.brand} cars and prices</Link></p>
+
         <section className="sources dim small">
           Data verified {car.verifiedOn}. Sources:{' '}
           {car.sources.map((s, i) => (
@@ -488,4 +500,20 @@ export default function CarDetail() {
       </div>
     </div>
   )
+}
+
+/** the questions people search about a car, answered from its own data (shown on the page and as FAQPage data) */
+function carFaqs(car: Car): Faq[] {
+  const name = `${car.brand} ${car.model}`, vv = car.valueVariant
+  const mum = onRoadFrom(car, 'MH'), del = onRoadFrom(car, 'DL')
+  const eff = efficiencyText(car)
+  const rivals = pairsFor(car.id).slice(0, 4).map((p) => carById.get(otherIn(p, car.id))).filter(Boolean) as Car[]
+  return [
+    { q: `What is the price of the ${name}?`, a: `The ${name} costs ${priceRange(car.price)} ex-showroom across ${car.variants.length} versions.` },
+    ...(mum ? [{ q: `What is the on-road price of the ${name}?`, a: `About ${lakh(mum)} in Mumbai${del ? ` and ${lakh(del)} in Delhi` : ''} for the cheapest version (SahiCar estimate: road tax, registration, insurance and other charges). Pick your state above for your own figure.` }] : []),
+    ...(vv ? [{ q: `Which ${name} variant is the best value?`, a: `The ${vv.name} at ${lakh(vv.price)} ex-showroom. ${vv.reason}` }] : []),
+    ...(eff ? [{ q: `What is the ${car.powertrains.every((p) => p.fuel === 'ev') ? 'range' : 'mileage'} of the ${name}?`, a: `Claimed: ${eff}. Real-world figures are usually 15–30% lower; SahiCar's running-cost numbers use real-world estimates.` }] : []),
+    { q: `Is the ${name} safe?`, a: `It is ${safetyText(car)}, with ${car.safety.airbagsStd ?? 'an unknown number of'} airbags as standard${car.safety.adas !== 'none' ? ` and Level ${car.safety.adas.slice(1)} ADAS` : ''}.` },
+    ...(rivals.length ? [{ q: `What are the ${name}'s rivals?`, a: `${rivals.map((r) => `${r.brand} ${r.model}`).join(', ')}. See the side-by-side comparisons below.` }] : []),
+  ]
 }

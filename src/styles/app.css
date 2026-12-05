@@ -49,6 +49,11 @@
   font-size: 18px;
   margin: 0 0 12px;
 }
+/* a sub-heading that follows a card (not one inside it) needs room above */
+.card + .h-sub,
+.card + .h-sec {
+  margin-top: 32px;
+}
 .pad {
   padding: 22px;
 }
@@ -726,4 +731,8 @@
   display: flex;
   gap: 10px;
   margin-top: 8px;
+}
+/* the footnote under a card */
+.card + p.dim.small {
+  margin-top: 10px;
 }

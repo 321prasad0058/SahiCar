@@ -21,6 +21,15 @@ export function Footer() {
             {!standalone && <button className="footer-link" onClick={() => openGetApp('footer')}>Get the app</button>}
           </div>
           <div>
+            <h4>Guides</h4>
+            <Link to="/best-cars-under-10-lakh">Best cars under ₹10 lakh</Link>
+            <Link to="/best-suv-under-15-lakh">Best SUVs under ₹15 lakh</Link>
+            <Link to="/best-7-seater-under-20-lakh">Best 7-seaters under ₹20 lakh</Link>
+            <Link to="/best-electric-car-under-20-lakh">Best EVs under ₹20 lakh</Link>
+            <Link to="/news">New launches</Link>
+            <Link to="/guides">All guides and price lists</Link>
+          </div>
+          <div>
             <h4>Trust</h4>
             <Link to="/how-we-score">How we score</Link>
             <Link to="/about">How SahiScore works</Link>

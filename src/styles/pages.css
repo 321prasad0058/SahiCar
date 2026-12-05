@@ -421,6 +421,21 @@
 .detail-head h1 {
   margin: 2px 0 8px;
 }
+.detail-head h1 .h1-brand {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: var(--body, inherit);
+  letter-spacing: 0;
+  color: var(--dim);
+}
+.detail-head h1 .h1-tail {
+  font-size: 0.42em;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--dim);
+  white-space: nowrap;
+}
 .detail-price {
   font-family: var(--display);
   font-size: 24px;
@@ -1416,4 +1431,59 @@ button.v-row:hover {
   flex-wrap: wrap;
   gap: 8px;
   margin-top: 4px;
+}
+
+
+/* ── search-landing pages: guides, brand price lists, budget guides, comparisons, news, car FAQs ── */
+.guide .g-lede { font-size: 17px; line-height: 1.55; color: var(--ink-2); max-width: 760px; margin: 6px 0 22px; }
+.guide h2, .g-faq h2, .g-links h2 { font-size: 22px; margin: 34px 0 12px; }
+.g-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.g-chips .chip { text-decoration: none; color: var(--ink-2); }
+.g-chips .chip:hover { border-color: var(--accent); color: var(--accent); }
+.g-row { display: grid; grid-template-columns: 180px 1fr; gap: 12px; align-items: center; margin: 10px 0; }
+.g-ul { padding-left: 20px; line-height: 1.6; }
+.g-ul li { margin: 4px 0; }
+.g-table { padding: 0; overflow-x: auto; margin: 6px 0 8px; }
+.g-tr { display: grid; grid-template-columns: 1.6fr 1.3fr 1fr 0.9fr 0.9fr 1.3fr; gap: 12px; padding: 12px 18px; border-top: 1px solid var(--line); min-width: 760px; font-size: 14px; align-items: center; }
+.g-tr.g-th { border-top: 0; font-size: 12px; color: var(--dim); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.g-tr a { color: var(--ink); text-decoration: none; }
+.g-tr a:hover { color: var(--accent); }
+.guide .card-grid { margin-top: 24px; }
+.g-rank { list-style: none; padding: 0; margin: 8px 0 10px; display: grid; gap: 12px; }
+.g-rank li { display: grid; grid-template-columns: 34px 150px 1fr auto; gap: 16px; align-items: center; padding: 14px 18px; }
+.g-rank .g-n { font-family: var(--display); font-size: 26px; font-weight: 700; color: var(--accent); text-align: center; }
+.g-rank .g-img { display: block; border-radius: 12px; overflow: hidden; }
+.g-rank h2 { font-size: 19px; margin: 0 0 4px; }
+.g-rank h2 a { color: var(--ink); text-decoration: none; }
+.g-rank .g-body > div { margin: 3px 0; }
+.g-score { display: grid; justify-items: center; min-width: 64px; }
+.g-score b { font-family: var(--display); font-size: 28px; color: var(--accent); line-height: 1; }
+.g-score span { font-size: 11px; color: var(--dim); }
+.g-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 16px 20px; margin: 20px 0; }
+.g-two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.g-two .card { padding: 18px 20px; }
+.g-two h3 { margin: 0 0 8px; font-size: 17px; }
+.g-faq details { padding: 14px 18px; margin: 8px 0; }
+.g-faq summary { cursor: pointer; list-style: none; }
+.g-faq summary::-webkit-details-marker { display: none; }
+.g-faq summary h3 { display: inline; font-size: 16px; font-weight: 600; }
+.g-faq summary::after { content: '+'; float: right; color: var(--dim); font-size: 18px; line-height: 1; }
+.g-faq details[open] summary::after { content: '–'; }
+.g-faq details p { margin: 10px 0 0; color: var(--ink-2); line-height: 1.55; }
+.g-news { display: grid; gap: 14px; }
+.g-news-item { display: grid; grid-template-columns: 220px 1fr; gap: 18px; padding: 14px; text-decoration: none; color: var(--ink); }
+.g-news-item img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 10px; }
+.g-news-item h2 { font-size: 19px; margin: 4px 0 6px; }
+.g-article { max-width: 780px; }
+.g-article p, .g-article .g-ul { font-size: 17px; line-height: 1.65; color: var(--ink-2); }
+.g-article h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; }
+.g-hero { width: 100%; border-radius: 16px; margin: 18px 0 6px; aspect-ratio: 16/10; object-fit: cover; }
+.g-video { position: relative; aspect-ratio: 16/9; margin: 18px 0 6px; border-radius: 16px; overflow: hidden; background: #000; }
+.g-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (max-width: 720px) {
+  .g-rank li { grid-template-columns: 28px 1fr auto; }
+  .g-rank .g-img { display: none; }
+  .g-two { grid-template-columns: 1fr; }
+  .g-row { grid-template-columns: 1fr; gap: 6px; }
+  .g-news-item { grid-template-columns: 1fr; }
 }
