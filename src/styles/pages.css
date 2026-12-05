@@ -1487,3 +1487,8 @@ button.v-row:hover {
   .g-row { grid-template-columns: 1fr; gap: 6px; }
   .g-news-item { grid-template-columns: 1fr; }
 }
+
+.launch-strip { display: flex; align-items: center; gap: 14px; padding: 14px 20px; margin: 22px 0; text-decoration: none; color: var(--ink); border-color: var(--accent); }
+.launch-strip .ls-title { flex: 1; font-weight: 600; font-size: 15px; line-height: 1.35; }
+.launch-strip:hover { box-shadow: var(--shadow-md); }
+@media (max-width: 720px) { .launch-strip { flex-wrap: wrap; gap: 8px; } }

@@ -1,6 +1,7 @@
 // /guides — every brand price list, budget guide, comparison and news story in one place (also how crawlers find them).
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { LaunchStrip } from '../components/LaunchStrip'
 import { carById } from '../data'
 import { dataMonth, guides, news } from '../lib/guides'
 import { crumbs, setSeo } from '../lib/seo'
@@ -23,6 +24,9 @@ export default function GuidesHub() {
         <div className="eyebrow">Guides · {dataMonth}</div>
         <h1>Car buying guides</h1>
         <p className="g-lede">Price lists, the best cars for every budget and head-to-head comparisons. Ranked by SahiScore, with no sponsored spots.</p>
+      </div>
+      <LaunchStrip />
+      <div className="wrap">
 
         <section className="g-links"><h2>Best cars by budget</h2>
           {kinds.map((k) => (

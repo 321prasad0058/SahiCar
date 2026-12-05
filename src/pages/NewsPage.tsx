@@ -43,8 +43,10 @@ export default function NewsPage() {
   return <Story key={n.slug} n={n} />
 }
 
-function Story({ n }: { n: Article }) {
-  const car = n.car ? carById.get(n.car) : undefined
+function Story({ n: story }: { n: Article }) {
+  const car = story.car ? carById.get(story.car) : undefined
+  // a drafted story without its own picture uses the car's
+  const n = { ...story, image: story.image ?? car?.image?.src ?? undefined }
   useEffect(() => {
     setSeo({
       title: `${n.title} · SahiCar`,
@@ -60,7 +62,7 @@ function Story({ n }: { n: Article }) {
         crumbs([['Home', '/'], ['News', '/news'], [n.title, `/news/${n.slug}`]]),
       ],
     })
-  }, [n])
+  }, [story])
   const pairs = car ? guides.pairs.filter((p) => (p.a === car.id || p.b === car.id)) : []
   return (
     <div className="page guide article">
