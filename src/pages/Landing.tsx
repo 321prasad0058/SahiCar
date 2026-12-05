@@ -10,7 +10,7 @@ import { lakh } from '../lib/format'
 import { setupCounts, setupReveals } from '../lib/motion'
 import { sharedMatch } from '../lib/entry'
 import { afterHero, canRun3D, markHeroDone, reducedMotion, whenIdle } from '../lib/perf'
-import { SplitText, gsap, startScroll } from '../lib/scroll'
+import { gsap, startScroll } from '../lib/scroll'
 import { LaunchStrip } from '../components/LaunchStrip'
 import { useStore } from '../state/store'
 import type { HeroWorld } from '../webgl/HeroWorld'
@@ -95,23 +95,7 @@ export default function Landing() {
   const next = useCallback(() => go(active + 1, 1), [go, active])
   const prev = useCallback(() => go(active - 1, -1), [go, active])
 
-  // text first: the headline animates in immediately, whatever the 3D is doing
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      if (reducedMotion) {
-        gsap.set(['[data-hero]', '.hero-in'], { autoAlpha: 1 })
-        return
-      }
-      const tl = gsap.timeline({ delay: 0.1 })
-      root.current!.querySelectorAll<HTMLElement>('[data-hero]').forEach((line, i) => {
-        const split = SplitText.create(line, { type: 'chars', mask: 'chars' })
-        tl.from(split.chars, { yPercent: 120, duration: 1.2, ease: 'expo.out', stagger: 0.03, onComplete: () => split.revert() }, i * 0.12)
-      })
-      tl.set(['[data-hero]'], { autoAlpha: 1 }, 0)
-      tl.fromTo('.hero-in', { y: 24, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: 'power3.out', stagger: 0.07 }, 0.45)
-    }, root)
-    return () => ctx.revert()
-  }, [])
+  // the opening (headline, sub-line, buttons) is animated by CSS from the first paint: see .hero-title in landing.css
 
   // frame the car inside the stage rectangle, whatever the screen
   const frame = useCallback(() => {
