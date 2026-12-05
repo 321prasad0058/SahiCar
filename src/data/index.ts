@@ -12,4 +12,5 @@ export const onroad = onroadJson as unknown as OnRoadData
 
 export const carById = new Map(cars.map((c) => [c.id, c]))
 export const brands = [...new Set(cars.map((c) => c.brand))].sort()
-export const states = onroad.states.map((s) => ({ code: s.code, name: s.name }))
+// every state and union territory, A to Z for pickers (the default state comes from the answers, not this order)
+export const states = onroad.states.map((s) => ({ code: s.code, name: s.name })).sort((a, b) => a.name.localeCompare(b.name))

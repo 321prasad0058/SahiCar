@@ -5,7 +5,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { Icon } from '../components/Icon'
 import { carById, cars, onroad, states } from '../data'
 import { LENDERS, RATES_AS_OF, REPO, SCORE_LABEL, type ScoreBand } from '../data/loans'
-import { onRoad } from '../engine/costs'
+import { onRoad, onRoadNote } from '../engine/costs'
 import { quotes, schedule, sortQuotes, trustScore, trustTier, type SortBy } from '../engine/loan'
 import { inr, lakh } from '../lib/format'
 import { reducedMotion } from '../lib/perf'
@@ -98,7 +98,7 @@ export default function Emi() {
   const road = useMemo(() => {
     if (mode !== 'car' || !car || !variant) return null
     const pt = car.powertrains.find((p) => p.fuel === variant.fuel) ?? car.powertrains[0]
-    return onRoad(onroad, st, car.body, variant.fuel, variant.price, pt.cc)
+    return onRoad(onroad, st, car.body, variant.fuel, variant.price, pt.cc, car.dims.length)
   }, [mode, car, variant, st])
   // a typed price below ₹1 lakh (or a cleared box) is still being typed: work it out on ₹1 lakh until it's done
   const MIN_PRICE = 100000, MAX_PRICE = 50000000
@@ -197,6 +197,7 @@ export default function Emi() {
                 {road && (
                   <p className="road small">
                     On-road <b>{lakh(road.total)}</b> <span className="dim">= {lakh(road.exShowroom)} ex-showroom + {lakh(road.total - road.exShowroom)} tax, registration and insurance</span>
+                    {onRoadNote(onroad, st, road) && <span className="dim"><br />{onRoadNote(onroad, st, road)}</span>}
                   </p>
                 )}
               </div>

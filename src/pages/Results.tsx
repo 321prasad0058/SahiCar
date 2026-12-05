@@ -406,7 +406,7 @@ export default function Results() {
         </p>
         <p className="dim small fine">
           Costs use {st.name} road tax and fuel prices (petrol ₹{st.fuel.petrol}/L, diesel ₹{st.fuel.diesel}/L, CNG ₹{st.fuel.cng}/kg,
-          power ₹{st.fuel.electricity}/kWh), real-world mileage rather than ARAI claims, and estimated resale after {answers.years} years.
+          power ₹{st.fuel.electricity}/kWh{st.fuelEstimated?.length ? `; ${st.fuelEstimated.map((f) => (f === 'electricity' ? 'power' : f === 'cng' ? 'CNG' : f)).join(', ')} at the national average` : ''}), real-world mileage rather than ARAI claims, and estimated resale after {answers.years} years.
           Prices are ex-showroom Delhi; confirm with the dealer. <Link to="/about" className="link-arrow">How SahiScore works</Link>
         </p>
       </div>

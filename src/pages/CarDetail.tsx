@@ -12,7 +12,7 @@ import { ScoreRing } from '../components/ScoreRing'
 import { toast } from '../components/Toast'
 import { carById, cars, onroad, states, upcoming } from '../data'
 import { BODY_LABEL, FUEL_LABEL, type Car, type Fuel, type Variant } from '../data/types'
-import { onRoad, tco } from '../engine/costs'
+import { onRoad, onRoadNote, roadTaxLabel, tco } from '../engine/costs'
 import { GEAR_LABEL, gearKind, sahiScore } from '../engine/sahiscore'
 import { expectedLabel } from '../engine/timing'
 import { inr, lakh, priceRange } from '../lib/format'
@@ -252,7 +252,7 @@ export default function CarDetail() {
   const sel = picked ?? ladder[Math.floor(ladder.length / 2)] ?? null
   const pt = car.powertrains.find((p) => p.fuel === (sel?.fuel ?? activeFuel)) ?? car.powertrains[0]
   const price = sel?.price ?? pt.priceFrom ?? car.price.min
-  const or = onRoad(onroad, state, car.body, pt.fuel, price, pt.cc)
+  const or = onRoad(onroad, state, car.body, pt.fuel, price, pt.cc, car.dims.length)
   const cost = tco(car, pt, price, { ...answers, state }, onroad)
   const rivals = cars
     .filter((c) => c.id !== car.id && c.body === car.body && c.price.min <= car.price.max * 1.1 && c.price.max >= car.price.min * 0.9)
@@ -379,7 +379,7 @@ export default function CarDetail() {
               {ladder.length ? (
                 ladder.map((v) => {
                   const p = car.powertrains.find((x) => x.fuel === v.fuel)
-                  const o = onRoad(onroad, state, car.body, v.fuel, v.price, p?.cc ?? null)
+                  const o = onRoad(onroad, state, car.body, v.fuel, v.price, p?.cc ?? null, car.dims.length)
                   const best = car.valueVariant && v.name.toLowerCase() === car.valueVariant.name.toLowerCase() && (!car.valueVariant.fuel || car.valueVariant.fuel === v.fuel)
                   return (
                     <button key={`${v.name}-${v.transmission}-${v.price}`} className={`v-row ${sel === v ? 'on' : ''} ${best ? 'best' : ''}`} onClick={() => setPicked(v)}>
@@ -401,12 +401,14 @@ export default function CarDetail() {
             <h2 className="h-sec">{sel ? sel.name : 'Price'} — what you’ll really pay</h2>
             <div className="card pad">
               <div className="kv"><span>Ex-showroom</span><b>{inr(or.exShowroom)}</b></div>
-              <div className="kv"><span>Road tax ({or.roadTaxPct}%)</span><b>{inr(or.roadTax)}</b></div>
+              <div className="kv"><span>{roadTaxLabel(or)}</span><b>{inr(or.roadTax)}</b></div>
+              {or.extras.map((e) => <div key={e.label} className="kv"><span>{e.label}</span><b>{inr(e.amount)}</b></div>)}
               <div className="kv"><span>Registration</span><b>{inr(or.registration)}</b></div>
               <div className="kv"><span>Insurance (1st year)</span><b>{inr(or.insurance)}</b></div>
               {or.tcs > 0 && <div className="kv"><span>TCS 1% (claim back in ITR)</span><b>{inr(or.tcs)}</b></div>}
               <div className="kv"><span>FASTag</span><b>{inr(or.fastag)}</b></div>
               <div className="kv total"><span>On-road</span><b>{inr(or.total)}</b></div>
+              {onRoadNote(onroad, state, or) && <p className="dim small or-note">{onRoadNote(onroad, state, or)}</p>}
             </div>
 
             <h3 className="h-sub">{cost.years}-year cost of owning it</h3>

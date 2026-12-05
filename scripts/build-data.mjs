@@ -208,7 +208,18 @@ const upcoming = copy('upcoming.json', []).map((u) => ({
 writeFileSync(join(out, 'upcoming.json'), JSON.stringify(upcoming))
 writeFileSync(join(out, 'timing.json'), JSON.stringify(copy('timing-events.json', [])))
 const onroad = copy('onroad.json', null) ?? read(join(root, 'scripts/defaults/onroad.json'))
-writeFileSync(join(out, 'onroad.json'), JSON.stringify({ states: onroad.states, tcsPctAbove10L: onroad.tcsPctAbove10L, fastag: onroad.fastag, insurancePct: onroad.insurancePct, sources: onroad.sources ?? [] }))
+// unknown fuel prices (null in research) fall back to the average of the states that have one; the app lists which
+const PRICE_FUELS = ['petrol', 'diesel', 'cng', 'electricity']
+const fuelAvg = Object.fromEntries(PRICE_FUELS.map((f) => {
+  const known = onroad.states.map((s) => s.fuel?.[f]).filter((v) => typeof v === 'number')
+  return [f, Math.round((known.reduce((a, b) => a + b, 0) / Math.max(1, known.length)) * 100) / 100]
+}))
+const appStates = onroad.states.map(({ sources: _s, fuelNote: _f, ...s }) => {
+  const missing = PRICE_FUELS.filter((f) => typeof s.fuel?.[f] !== 'number')
+  if (!missing.length) return s
+  return { ...s, fuel: Object.fromEntries(PRICE_FUELS.map((f) => [f, missing.includes(f) ? fuelAvg[f] : s.fuel[f]])), fuelEstimated: missing }
+})
+writeFileSync(join(out, 'onroad.json'), JSON.stringify({ states: appStates, tcsPctAbove10L: onroad.tcsPctAbove10L, fastag: onroad.fastag, insurancePct: onroad.insurancePct, sources: onroad.sources ?? [] }))
 
 // a small summary for the landing page, so it never downloads the whole car database
 const STYLES = { hatchback: ['hatchback'], sedan: ['sedan'], suv: ['suv', 'compact-suv'], mpv: ['mpv'] }
