@@ -7,7 +7,7 @@
   "date": "2026-12-02",
   "updated": "2026-12-05",
   "car": "honda-0-alpha",
-  "image": "/cars/ai/honda-0-alpha.webp",
+  "image": "/cars/ai/honda-0-alpha.webp?v=studio",
   "youtube": null,
   "rivals": ["hyundai-creta-electric", "tata-curvv-ev", "mahindra-be-6", "tata-sierra-ev"],
   "body": [
